@@ -1,0 +1,365 @@
+{
+  "_meta": {
+    "brand": "Gibraltar",
+    "founded": 1980,
+    "hq": "Bloomfield, Connecticut, USA",
+    "parent": "Kaman Music Corporation",
+    "website": "https://gibraltarhardware.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in 1980, Gibraltar is a hardware-specialist brand known for building reliable, well-engineered stands and pedals at competitive prices. Particularly famous for the Road Series rack system — the most widely used drum rack on the market. Gibraltar hardware is standard on many mid-level kit brands and is a preferred upgrade for drummers who want professional-grade stability without drum-brand pricing."
+  },
+
+  "shellSeries": [],
+  "snareDrums": [],
+
+  "hardwareTechnology": {
+    "doubleBreacing": {
+      "name": "Double-Braced Legs",
+      "description": "All Gibraltar stands from the 5000 series upward use double-braced tripod legs — two steel tubes welded together per leg rather than one. Double bracing significantly increases lateral stability under heavy playing and prevents the stand from walking across the stage. Standard on all professional-tier Gibraltar stands."
+    },
+    "memoryLock": {
+      "name": "Memory Lock",
+      "description": "Memory locks are secondary clamps that fix a tube at a specific height position — even if the primary clutch loosens under vibration. Gibraltar introduced memory locks as a standard feature across their 8000 and 9000 series. Once set, the stand returns to exactly the same position every setup. Essential for consistent backline preparation."
+    },
+    "uniLockTilter": {
+      "name": "Uni-Lock Tilter",
+      "description": "Gibraltar's proprietary cymbal tilter mechanism. A single knurled knob controls both angle and rotation simultaneously — one motion to set, one motion to lock. Faster to adjust than separate bolt-and-washer systems. Standard on all 6000 series and above."
+    },
+    "roadSeriesRack": {
+      "name": "Road Series Rack System",
+      "description": "Gibraltar's defining product. The Road Series rack replaces traditional individual cymbal and tom stands with a single tubular steel frame. All mounting positions are fixed to the rack via clamps — the kit assembles identically every show with zero drift. The most widely used drum rack system in professional touring. Available in multiple configurations from small club setups to large arena rigs."
+    },
+    "chainDrive": {
+      "name": "Chain Drive (Pedals)",
+      "description": "Gibraltar's 4000–8000 series pedals use a standard single-chain or double-chain drive between the footboard and the cam. Chain drive provides a direct, predictable feel with minimal flex. Suitable for all playing styles."
+    },
+    "directDrive": {
+      "name": "Direct Drive (9000 Series)",
+      "description": "The 9000 series direct drive pedals replace the chain entirely with a rigid linkage bar connecting footboard to cam. Direct drive eliminates chain stretch entirely, producing an immediate, 1:1 feel with zero latency between foot movement and beater strike. Preferred by speed-focused players."
+    }
+  },
+
+  "hardware": {
+
+    "bassDrumPedals": [
+
+      {
+        "id": "sc-4423nb",
+        "name": "4000 Series Single Bass Drum Pedal",
+        "series": "4000",
+        "tier": "entry",
+        "type": "single",
+        "drive": "chain",
+        "footboard": "standard",
+        "notes": "Entry-level single chain-drive pedal. Solid construction for beginners and practice rooms. Reliable cam action, adjustable beater angle.",
+        "msrp": 69
+      },
+      {
+        "id": "sc-4423nbc",
+        "name": "4000 Series Double Bass Drum Pedal",
+        "series": "4000",
+        "tier": "entry",
+        "type": "double",
+        "drive": "chain",
+        "footboard": "standard",
+        "notes": "Entry double pedal. Same cam and chain mechanism as the 4000 single with a secondary pedal and linkage arm.",
+        "msrp": 119
+      },
+      {
+        "id": "sc-5500-f5b",
+        "name": "5500 Series Single Pedal",
+        "series": "5000",
+        "tier": "intermediate",
+        "type": "single",
+        "drive": "chain",
+        "footboard": "standard",
+        "notes": "Mid-range single pedal. Double-braced base plate, adjustable spring tension and beater angle. Step up in feel and durability from the 4000 series.",
+        "msrp": 99
+      },
+      {
+        "id": "sc-5500-f5bc",
+        "name": "5500 Series Double Pedal",
+        "series": "5000",
+        "tier": "intermediate",
+        "type": "double",
+        "drive": "chain",
+        "footboard": "standard",
+        "notes": "Mid-range double pedal with solid linkage arm. Good for intermediate players making the move to double kick.",
+        "msrp": 179
+      },
+      {
+        "id": "sc-8123mb",
+        "name": "8000 Series Pro Single Pedal",
+        "series": "8000",
+        "tier": "professional",
+        "type": "single",
+        "drive": "chain",
+        "footboard": "longboard",
+        "notes": "Professional single pedal. Dual-chain drive, longboard footboard, memory lock on beater shaft, fully adjustable cam. The most popular Gibraltar pedal among touring drummers.",
+        "msrp": 229
+      },
+      {
+        "id": "sc-8123mbc",
+        "name": "8000 Series Pro Double Pedal",
+        "series": "8000",
+        "tier": "professional",
+        "type": "double",
+        "drive": "chain",
+        "footboard": "longboard",
+        "notes": "Professional double pedal. Dual-chain on primary, solid linkage arm with lateral adjustment. Smooth, balanced feel across both beaters.",
+        "msrp": 349
+      },
+      {
+        "id": "sc-9210mb",
+        "name": "9000 Series Direct Drive Single Pedal",
+        "series": "9000",
+        "tier": "professional",
+        "type": "single",
+        "drive": "direct",
+        "footboard": "longboard",
+        "notes": "Gibraltar's flagship single pedal. Direct drive — no chain. Rigid linkage delivers immediate, 1:1 response. Fully adjustable cam profile, spring tension, footboard angle, and beater weight. Built for speed and precision.",
+        "msrp": 349
+      },
+      {
+        "id": "sc-9210mbc",
+        "name": "9000 Series Direct Drive Double Pedal",
+        "series": "9000",
+        "tier": "professional",
+        "type": "double",
+        "drive": "direct",
+        "footboard": "longboard",
+        "notes": "Flagship double pedal. Both primary and secondary use the direct drive mechanism. Laterally adjustable linkage for different bass drum positions. The most precise double pedal in Gibraltar's range.",
+        "msrp": 549
+      }
+
+    ],
+
+    "hiHatStands": [
+
+      {
+        "id": "sc-4706",
+        "name": "4000 Series Hi-Hat Stand",
+        "series": "4000",
+        "tier": "entry",
+        "notes": "Single-braced entry hi-hat stand. Adjustable clutch, standard pull-rod action. Reliable for practice and beginner gigging.",
+        "msrp": 59
+      },
+      {
+        "id": "sc-6707",
+        "name": "6000 Series Hi-Hat Stand",
+        "series": "6000",
+        "tier": "intermediate",
+        "notes": "Double-braced, smooth pull-rod action. Adjustable footboard angle and clutch. Stable for live gigging.",
+        "msrp": 99
+      },
+      {
+        "id": "sc-8709",
+        "name": "8000 Series Pro Hi-Hat Stand",
+        "series": "8000",
+        "tier": "professional",
+        "notes": "Professional double-braced hi-hat stand. Memory locks on all tubes, smooth-pull clutch, adjustable top and bottom felt positions. Excellent feel for fast hi-hat work. Widely used on touring rigs.",
+        "msrp": 179
+      },
+      {
+        "id": "sc-9709",
+        "name": "9000 Series Pro Hi-Hat Stand",
+        "series": "9000",
+        "tier": "professional",
+        "notes": "Gibraltar's premium hi-hat stand. Ball-joint tilter allows infinite angle adjustment on the top cymbal plate. Heavy-duty double-braced legs. Memory locks throughout. Extremely stable.",
+        "msrp": 259
+      },
+      {
+        "id": "sc-8769",
+        "name": "8000 Series Remote Hi-Hat Stand",
+        "series": "8000",
+        "tier": "professional",
+        "notes": "Remote hi-hat with cable-drive mechanism. Cymbal can be positioned anywhere on the kit — far left, between kit legs, or behind the kick drum. For players with unusual setups or those playing open-handed.",
+        "msrp": 299
+      }
+
+    ],
+
+    "snareStands": [
+
+      {
+        "id": "sc-4706s",
+        "name": "4000 Series Snare Stand",
+        "series": "4000",
+        "tier": "entry",
+        "notes": "Single-braced entry snare stand. Basket tilter, adjustable height. Suitable for practice and student use.",
+        "msrp": 39
+      },
+      {
+        "id": "sc-6706",
+        "name": "6000 Series Snare Stand",
+        "series": "6000",
+        "tier": "intermediate",
+        "notes": "Double-braced, three-point basket. Uni-Lock tilter for quick angle adjustment. Good stability for live performance.",
+        "msrp": 69
+      },
+      {
+        "id": "sc-8706",
+        "name": "8000 Series Pro Snare Stand",
+        "series": "8000",
+        "tier": "professional",
+        "notes": "Professional double-braced snare stand. Memory lock on upper tube, three-wing basket with individual finger-screw adjustment. Extremely stable and quick to set. Favourite of session and touring drummers.",
+        "msrp": 109
+      },
+      {
+        "id": "sc-9706",
+        "name": "9000 Series Pro Snare Stand",
+        "series": "9000",
+        "tier": "professional",
+        "notes": "Premium snare stand. Heavy-duty double bracing, fully adjustable three-point basket, ball-joint tilter. Memory locks on all tube sections. Built to stay perfectly in place under hard playing.",
+        "msrp": 149
+      }
+
+    ],
+
+    "cymbalStands": [
+
+      {
+        "id": "sc-4610",
+        "name": "4000 Series Boom Cymbal Stand",
+        "series": "4000",
+        "tier": "entry",
+        "notes": "Single-braced entry boom stand. Adjustable boom arm with counterweight. Tilter included. Good for practice and casual use.",
+        "msrp": 49
+      },
+      {
+        "id": "sc-6610",
+        "name": "6000 Series Boom Cymbal Stand",
+        "series": "6000",
+        "tier": "intermediate",
+        "notes": "Double-braced boom stand. Uni-Lock tilter, adjustable boom arm, counterweight. Stable for live gigging.",
+        "msrp": 79
+      },
+      {
+        "id": "sc-8610",
+        "name": "8000 Series Pro Boom Cymbal Stand",
+        "series": "8000",
+        "tier": "professional",
+        "notes": "Professional double-braced boom stand. Memory locks on main tube and boom arm, Uni-Lock tilter, heavy-duty counterweight. Standard on professional touring rigs worldwide.",
+        "msrp": 129
+      },
+      {
+        "id": "sc-8510",
+        "name": "8000 Series Straight Cymbal Stand",
+        "series": "8000",
+        "tier": "professional",
+        "notes": "Straight (non-boom) professional cymbal stand. Double-braced, memory lock, Uni-Lock tilter. For ride cymbals or situations where a straight stand provides better positioning.",
+        "msrp": 109
+      },
+      {
+        "id": "sc-9610",
+        "name": "9000 Series Pro Boom Cymbal Stand",
+        "series": "9000",
+        "tier": "professional",
+        "notes": "Gibraltar's premium boom stand. Extra-heavy double-braced legs, memory locks throughout, ball-joint tilter for infinite angle adjustment, heavy counterweight. Maximum stability for large cymbals and aggressive playing.",
+        "msrp": 179
+      },
+      {
+        "id": "sc-8610cl",
+        "name": "8000 Series Slant Leg Boom Stand",
+        "series": "8000",
+        "tier": "professional",
+        "notes": "Angled-leg boom stand. Legs splay at a shallower angle than standard, allowing the stand to be positioned closer to the bass drum without the legs conflicting with the pedal or hi-hat. Useful for tight stage setups.",
+        "msrp": 139
+      }
+
+    ],
+
+    "hardwarePacks": [
+
+      {
+        "id": "gp-4pc-set",
+        "name": "4000 Series 4-Piece Hardware Pack",
+        "series": "4000",
+        "tier": "entry",
+        "includes": ["SC-4423NB Single Pedal", "SC-4706 Hi-Hat Stand", "SC-4706S Snare Stand", "SC-4610 Boom Stand"],
+        "notes": "Complete entry-level hardware set. Everything needed for a beginner's first kit at a significant saving over individual pricing.",
+        "msrp": 179
+      },
+      {
+        "id": "gp-6pc-set",
+        "name": "6000 Series 5-Piece Hardware Pack",
+        "series": "6000",
+        "tier": "intermediate",
+        "includes": ["SC-5500 Single Pedal", "SC-6707 Hi-Hat Stand", "SC-6706 Snare Stand", "SC-6610 Boom Stand x2"],
+        "notes": "Mid-level hardware bundle. Double-braced throughout, good for regular gigging drummers.",
+        "msrp": 299
+      },
+      {
+        "id": "gp-8pc-set",
+        "name": "8000 Series Pro 4-Piece Hardware Pack",
+        "series": "8000",
+        "tier": "professional",
+        "includes": ["SC-8123MB Single Pedal", "SC-8709 Hi-Hat Stand", "SC-8706 Snare Stand", "SC-8610 Boom Stand"],
+        "notes": "Professional hardware set. Memory locks throughout, double-braced, Uni-Lock tilters. Ready for touring use. Strong value when bought as a set.",
+        "msrp": 549
+      }
+
+    ],
+
+    "thrones": [
+
+      {
+        "id": "gc-5070mb",
+        "name": "5000 Series Drum Throne",
+        "series": "5000",
+        "tier": "intermediate",
+        "seatStyle": "round",
+        "adjustment": "spin",
+        "notes": "Mid-level drum throne. Round cushion seat, double-braced legs, height-adjustable by spin. Comfortable for regular practice and gigging.",
+        "msrp": 79
+      },
+      {
+        "id": "gc-9608mb",
+        "name": "9000 Series Motorcycle Seat Throne",
+        "series": "9000",
+        "tier": "professional",
+        "seatStyle": "motorcycle",
+        "adjustment": "spin",
+        "notes": "Gibraltar's flagship throne. Motorcycle-style saddle seat with cut-out centre — reduces pressure on the legs and allows greater hip freedom of movement. Heavy-duty double-braced legs, height adjustment by spin. Used by many professional touring drummers for long set comfort.",
+        "msrp": 199
+      },
+      {
+        "id": "gc-9608rb",
+        "name": "9000 Series Round Throne",
+        "series": "9000",
+        "tier": "professional",
+        "seatStyle": "round",
+        "adjustment": "spin",
+        "notes": "Premium round-seat throne. Thick foam padding, double-braced heavy-duty base, stable at any height.",
+        "msrp": 159
+      }
+
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "roadRack": {
+      "name": "Road Series Rack System",
+      "description": "Gibraltar's most celebrated product. The Road Series rack is a tubular steel frame that mounts all toms, cymbals, and accessories without using floor-standing individual stands. The rack sits behind the bass drum and provides mounting points via clamps at any position along the horizontal tubes. The entire kit assembles to exactly the same position every show — once marked, setup time drops dramatically. The Road Series comes in straight, L-shaped, and full-circle configurations."
+    },
+    "memoryLock": {
+      "name": "Memory Lock System",
+      "description": "Secondary clamps that lock tube positions independently of the primary stand clutch. Gibraltar standardised memory locks across their 8000 and 9000 lines — once set at soundcheck, the stand cannot drift during a performance. Essential for consistent live setups."
+    },
+    "uniLockTilter": {
+      "name": "Uni-Lock Tilter",
+      "description": "Single-knob cymbal tilter that controls both tilt angle and rotation simultaneously. Faster to adjust than traditional wing-bolt tilters. Standard on all 6000 series and above."
+    },
+    "directDrivePedal": {
+      "name": "Direct Drive Pedal (9000 Series)",
+      "description": "The 9000 series direct drive pedals eliminate the chain entirely, replacing it with a rigid rocker linkage. The result is a pure 1:1 mechanical connection between foot and beater — no chain stretch, no give, immediate response. Preferred by technical players and those who play at very high speeds."
+    }
+  },
+
+  "hardwareFinishes": {
+    "chrome": { "name": "Chrome", "hex": "#C8C8D0", "roughness": 0.15, "metalness": 0.95 },
+    "black": { "name": "Black Chrome", "hex": "#2A2A2E", "roughness": 0.2, "metalness": 0.85 }
+  }
+}

@@ -1,0 +1,898 @@
+{
+  "_meta": {
+    "brand": "Yamaha",
+    "country": "Japan",
+    "founded": 1967,
+    "website": "https://usa.yamaha.com/products/musical_instruments/drums",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "priceRange": "entry → flagship"
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "rydeen",
+      "name": "Rydeen",
+      "tier": "entry",
+      "target": "Beginner / student",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 6,
+        "thickness_mm": null,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops": "1.5mm triple-flanged steel",
+        "lugs": "Standard steel",
+        "tomMount": "Ball & pipe clamp (22.2mm Yamaha system)",
+        "color": "chrome"
+      },
+      "finishes": [
+        { "id": "black_glitter",   "name": "Black Glitter",   "hex": "#1A1A1A", "type": "wrap"    },
+        { "id": "hot_red",         "name": "Hot Red",         "hex": "#CC2211", "type": "wrap"    },
+        { "id": "natural_wood",    "name": "Natural Wood",    "hex": "#C8956A", "type": "natural" },
+        { "id": "white",           "name": "White",           "hex": "#F2F0EC", "type": "lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "RDP0F5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["tom clamp CL940LB x2"],
+          "msrp": 529
+        },
+        {
+          "sku": "RDP2F5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["tom clamp CL940LB x2"],
+          "msrp": 549
+        }
+      ],
+      "notes": "Powerstroke P3-style bass drum head included. Matching steel BD hoops."
+    },
+
+    {
+      "id": "stage_custom_birch",
+      "name": "Stage Custom Birch",
+      "tier": "intermediate",
+      "target": "Serious amateur / gigging musician",
+      "madeIn": "China",
+      "shellConstruction": {
+        "toms_snare": {
+          "material": "100% Birch",
+          "plies": 6,
+          "thickness_mm": 5.6
+        },
+        "bassDrum": {
+          "material": "100% Birch",
+          "plies": 7,
+          "thickness_mm": 7.0
+        },
+        "bearingEdge": "45° rounded",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops": "1.6mm triple-flanged steel",
+        "lugs": "Absolute-style low-mass",
+        "bassDrumClaws": "Die-cast",
+        "tomMount": "YESS (Yamaha Enhanced Sustain System)",
+        "color": "chrome"
+      },
+      "finishes": [
+        { "id": "natural_wood",  "name": "Natural Wood",  "hex": "#C2916A", "type": "natural" },
+        { "id": "cranberry_red", "name": "Cranberry Red", "hex": "#8C2020", "type": "lacquer" },
+        { "id": "pure_white",    "name": "Pure White",    "hex": "#F0EDE8", "type": "lacquer" },
+        { "id": "honey",         "name": "Honey",         "hex": "#C8882A", "type": "lacquer" },
+        { "id": "silky_blue",    "name": "Silky Blue",    "hex": "#2A4A6C", "type": "lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "SBP0F5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["TH-945C tom holder"],
+          "msrp": 999
+        },
+        {
+          "sku": "SBP2F5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["TH-945C tom holder"],
+          "msrp": 1049
+        },
+        {
+          "sku": "SBP2F6",
+          "config": "6pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }, { "d": 16, "h": 15 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["TH-945C tom holder"],
+          "msrp": 1249
+        }
+      ],
+      "toneProfile": "Short decay, quick attack, tight with good separation. Classic birch character.",
+      "notes": "Hand-lacquered finish. Air Seal System shell formation."
+    },
+
+    {
+      "id": "tour_custom",
+      "name": "Tour Custom",
+      "tier": "professional",
+      "target": "Working / touring professional",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 5.6,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops": "2.3mm Inverse Dyna Hoop",
+        "lugs": "Absolute Lug (single-bolt, anti-loosening insert)",
+        "tomMount": "YESS III",
+        "color": "chrome"
+      },
+      "finishes": [
+        { "id": "butterscotch_satin", "name": "Butterscotch Satin", "hex": "#C8882A", "type": "satin_lacquer" },
+        { "id": "candy_apple_satin",  "name": "Candy Apple Satin",  "hex": "#AA1A1A", "type": "satin_lacquer" },
+        { "id": "caramel_satin",      "name": "Caramel Satin",      "hex": "#8C5A30", "type": "satin_lacquer" },
+        { "id": "chocolate_satin",    "name": "Chocolate Satin",    "hex": "#3C2010", "type": "satin_lacquer" },
+        { "id": "licorice_satin",     "name": "Licorice Satin",     "hex": "#151515", "type": "satin_lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "TMP8F3",
+          "config": "3pc (bop)",
+          "sizes": {
+            "bassDrum":  [{ "d": 18, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }],
+            "snare":     []
+          },
+          "includes": ["CL945LB tom clamp"],
+          "msrp": 1299
+        },
+        {
+          "sku": "TMP0F4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 15 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }],
+            "snare":     []
+          },
+          "includes": ["TH945C tom holder"],
+          "msrp": 1599
+        },
+        {
+          "sku": "TMP2F4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "includes": ["TH945C tom holder"],
+          "msrp": 1699
+        }
+      ],
+      "individualShells": {
+        "toms":      [8, 10, 12, 13],
+        "floorToms": [14, 16],
+        "bassDrums": [18, 20, 22],
+        "snares":    [{ "d": 14, "h": 5.5 }, { "d": 14, "h": 6.5 }]
+      },
+      "toneProfile": "Warm, bright maple. Excellent projection and expressiveness across all genres.",
+      "notes": "Most-requested touring backline kit worldwide. Satin lacquer extra-thin coating maximises shell resonance. New 2024: add-on 18\" BD, 8\" rack tom and individual shells available."
+    },
+
+    {
+      "id": "recording_custom",
+      "name": "Recording Custom",
+      "tier": "professional",
+      "target": "Studio / session professional",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "100% Birch",
+        "plies": 6,
+        "thickness_mm": 5.6,
+        "bearingEdge": "45°",
+        "interior": "Vintage Natural"
+      },
+      "hardware": {
+        "hoops": "Die-cast hoops (toms/snare), wooden BD hoops",
+        "lugs": "Low-mass lug",
+        "tomMount": "YESS III",
+        "color": "chrome"
+      },
+      "finishes": [
+        { "id": "real_wood",      "name": "Real Wood",      "hex": "#B8784A", "type": "natural"  },
+        { "id": "classic_walnut", "name": "Classic Walnut", "hex": "#4A2E18", "type": "lacquer"  },
+        { "id": "solid_black",    "name": "Solid Black",    "hex": "#181818", "type": "lacquer"  },
+        { "id": "surf_green",     "name": "Surf Green",     "hex": "#4A8C6A", "type": "lacquer"  },
+        { "id": "sparkling_gold", "name": "Sparkling Gold", "hex": "#C8A832", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "RCP0F4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "includes": ["TH-945C tom holder"],
+          "msrp": 2499
+        },
+        {
+          "sku": "RCP2F5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }, { "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "includes": ["TH-945C tom holder"],
+          "msrp": 2999
+        }
+      ],
+      "toneProfile": "Short decay, quick attack, tight. The Steve Gadd / studio birch standard. Punchy lows, crisp highs.",
+      "notes": "Successor to the iconic RC9000 series from the 1970s. Die-cast hoops standard on all sizes."
+    },
+
+    {
+      "id": "absolute_hybrid_maple",
+      "name": "Absolute Hybrid Maple",
+      "tier": "high_end",
+      "target": "High-end professional",
+      "madeIn": "China (Yamaha-owned facility)",
+      "shellConstruction": {
+        "toms_snare": {
+          "material": "Maple / Wenge / Maple hybrid",
+          "plies": 7,
+          "thickness_mm": 6.2,
+          "construction": "3-Maple / 1-Wenge / 3-Maple"
+        },
+        "bassDrum": {
+          "material": "Maple / Wenge / Maple hybrid",
+          "plies": 9,
+          "thickness_mm": 8.0,
+          "construction": "4-Maple / 1-Wenge / 4-Maple"
+        },
+        "bearingEdge": {
+          "toms": "45° / R1.5",
+          "bassDrum": "30° / R1.5"
+        },
+        "interior": "Vintage Natural lacquer"
+      },
+      "hardware": {
+        "hoops": "3.0mm chromed aluminium die-cast",
+        "lugs": "Hook Lug (PHX-derived, single-bolt, head change stays together)",
+        "bassDrumClaws": "Rubber-lined with quick-access handles",
+        "tomMount": "YESS III bracket",
+        "spurs": "Modern telescopic",
+        "color": "chrome"
+      },
+      "finishes": [
+        { "id": "vintage_natural",        "name": "Vintage Natural",        "hex": "#C49060", "type": "natural"  },
+        { "id": "solid_black",            "name": "Solid Black",            "hex": "#181818", "type": "lacquer"  },
+        { "id": "polar_white",            "name": "Polar White",            "hex": "#EEEAE4", "type": "lacquer"  },
+        { "id": "red_autumn",             "name": "Red Autumn",             "hex": "#8C2218", "type": "lacquer"  },
+        { "id": "gold_champagne_sparkle", "name": "Gold Champagne Sparkle", "hex": "#C8A832", "type": "sparkle"  },
+        { "id": "pink_champagne_sparkle", "name": "Pink Champagne Sparkle", "hex": "#E8A0A0", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "AM0JF40",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "msrp": 2799
+        },
+        {
+          "sku": "AM2JF40",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "msrp": 2999
+        },
+        {
+          "sku": "AM2JF50",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }, { "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "msrp": 3499
+        }
+      ],
+      "toneProfile": "Throaty, rich fundamental. Responsive to dynamics. Wenge adds density and complexity to maple's brightness.",
+      "notes": "Wenge (pronounced 'When-GAY') is a hard, dense African hardwood. Hook lugs make head changes fast. Remo heads included."
+    },
+
+    {
+      "id": "live_custom_hybrid_oak",
+      "name": "Live Custom Hybrid Oak",
+      "tier": "high_end",
+      "target": "High-end professional / live performance",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "Oak / Phenolic / Oak hybrid",
+        "description": "Phenolic sheet sandwiched between oak plies — borrowed from PHX concept",
+        "surfaceTreatment": "Uzukuri (traditional Japanese technique): soft grain sanded, black-painted, re-sanded to reveal natural wood pattern",
+        "bearingEdge": "45°",
+        "interior": "Vintage Natural"
+      },
+      "hardware": {
+        "hoops": "Aluminium die-cast",
+        "lugs": "Absolute Lug",
+        "tomMount": "YESS III",
+        "bassDrum": "Weight-studded at lug points for tight, focused BD tone",
+        "color": "chrome"
+      },
+      "finishes": [
+        { "id": "oak_sunburst",   "name": "Oak Sunburst",   "hex": "#9C6030", "type": "natural_uzukuri" },
+        { "id": "oak_wood",       "name": "Oak Wood",       "hex": "#A87840", "type": "natural_uzukuri" },
+        { "id": "oak_black",      "name": "Matte Black",    "hex": "#181818", "type": "lacquer"         }
+      ],
+      "shellPacks": [
+        {
+          "sku": "LCO0F4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "msrp": 3499
+        },
+        {
+          "sku": "LCO2F4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "msrp": 3699
+        }
+      ],
+      "toneProfile": "Strong attack and projection from oak. Phenolic adds sustain and evenness. Tight, focused bass drum.",
+      "notes": "Uzukuri finish gives each kit a unique wood-grain texture. Prized by touring professionals."
+    },
+
+    {
+      "id": "phx",
+      "name": "PHX (Phoenix)",
+      "tier": "flagship",
+      "target": "Elite professional",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "Maple / Kapur / Jatoba / Kapur / Maple hybrid",
+        "plies": 11,
+        "description": "Jatoba at core (hardest, sets fundamental pitch), surrounded by Kapur, maple outer/inner plies. The most complex Yamaha shell ever produced.",
+        "bearingEdge": "45°",
+        "interior": "Vintage Natural"
+      },
+      "hardware": {
+        "hoops": "Aluminium die-cast (toms), wooden BD hoops",
+        "lugs": "Hook Lug (PHX-exclusive, hoop/rod/washer all stay together)",
+        "tomMount": "YESS III",
+        "color": ["chrome", "gold"]
+      },
+      "finishes": [
+        {
+          "outerPly": "Maple",
+          "options": [
+            { "id": "phx_matte_natural",    "name": "Matte Natural",     "hex": "#C49060", "type": "natural" },
+            { "id": "phx_matte_black",      "name": "Matte Black",       "hex": "#181818", "type": "matte"   },
+            { "id": "phx_polar_white",      "name": "Polar White",       "hex": "#EEEAE4", "type": "gloss"   },
+            { "id": "phx_cherry_sunburst",  "name": "Cherry Sunburst",   "hex": "#7C2010", "type": "burst"   }
+          ]
+        },
+        {
+          "outerPly": "Burled Ash (discontinued)",
+          "options": [
+            { "id": "phx_amber_sunburst",   "name": "Amber Sunburst",    "hex": "#C07820", "type": "burst"   },
+            { "id": "phx_textured_natural", "name": "Textured Natural",  "hex": "#A87040", "type": "natural" }
+          ]
+        }
+      ],
+      "shellPacks": [
+        {
+          "sku": "PHX2F5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 13 }, { "d": 16, "h": 15 }],
+            "snare":     []
+          },
+          "msrp": 6999
+        }
+      ],
+      "toneProfile": "Loud, fat and highly sensitive. Unmatched dynamic range from pianissimo to fortissimo. The ultimate Yamaha.",
+      "notes": "Jatoba (South American hardwood) is positioned as core ply — responsible for the drum's fundamental note. Only available in gold or chrome hardware."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Recording Custom — Metal",
+      "designer": "Steve Gadd (co-designed)",
+      "shellMaterial_mm": 1.2,
+      "centerBead": "Outward (convex) — first in Yamaha history",
+      "strainer": "Q-type release side, DC3-type butt side",
+      "snareWires": ["20-strand SG type", "10-strand custom (included)"],
+      "bearingEdge": "45°",
+      "snarebed_mm": 2.4,
+      "heads": { "batter": "Remo Coated Ambassador", "reso": "Remo Ambassador Snare Side 3mm" },
+
+      "models": [
+        { "id": "ras_1455",  "name": "Recording Custom Aluminum 14×5.5",  "material": "Aluminium", "d": 14, "h": 5.5, "hoops": "3mm aluminium die-cast",     "tone": "Woody warmth, buttery rimshot, dry & focused. Lightest of the three metals.", "msrp": 599 },
+        { "id": "ras_1465",  "name": "Recording Custom Aluminum 14×6.5",  "material": "Aluminium", "d": 14, "h": 6.5, "hoops": "3mm aluminium die-cast",     "tone": "As 14×5.5 but deeper fundamental, fuller body.", "msrp": 649 },
+        { "id": "rss_1455",  "name": "Recording Custom Steel 14×5.5",     "material": "Steel",     "d": 14, "h": 5.5, "hoops": "2.3mm Dyna Hoop",            "tone": "Dark for steel. Effortless projection, cutting rimshot. More resonance than aluminium.", "msrp": 599 },
+        { "id": "rss_1470",  "name": "Recording Custom Steel 14×7",       "material": "Steel",     "d": 14, "h": 7.0, "hoops": "2.3mm Dyna Hoop",            "tone": "Deep, powerful. Very loud with aggressive mid/high accentuation.", "msrp": 649 },
+        { "id": "rbs_1355",  "name": "Recording Custom Brass 13×6.5",     "material": "Brass",     "d": 13, "h": 6.5, "hoops": "2.3mm Dyna Hoop (8 lugs)",   "tone": "Full, rich mid-range. Dark overtones, warm crack. Most wood-like of the metals.", "msrp": 649 },
+        { "id": "rbs_1455",  "name": "Recording Custom Brass 14×5.5",     "material": "Brass",     "d": 14, "h": 5.5, "hoops": "2.3mm Dyna Hoop",            "tone": "Full sound, rich mid-range. Dark articulate character.", "msrp": 649 },
+        { "id": "rbs_1465",  "name": "Recording Custom Brass 14×6.5",     "material": "Brass",     "d": 14, "h": 6.5, "hoops": "2.3mm Dyna Hoop",            "tone": "Deepest brass character. Maximum warmth and body.", "msrp": 699 }
+      ]
+    },
+
+    {
+      "series": "Recording Custom — Birch",
+      "shellMaterial": "Birch",
+      "shellPlies": 8,
+      "thickness_mm": 8.0,
+      "hoops": "Die-cast hoops",
+      "strainer": "Q-type",
+      "bearingEdge": "45°",
+      "heads": { "batter": "Remo Coated Ambassador", "reso": "Remo Ambassador Snare Side" },
+
+      "models": [
+        { "id": "rcb_1455_rw",  "name": "Recording Custom Birch 14×5.5 Real Wood",      "d": 14, "h": 5.5, "finish": "Real Wood",      "hex": "#B8784A", "tone": "Warm, natural birch. Wide tuning range, moderate attack.",     "msrp": 699 },
+        { "id": "rcb_1455_cw",  "name": "Recording Custom Birch 14×5.5 Classic Walnut", "d": 14, "h": 5.5, "finish": "Classic Walnut",  "hex": "#4A2E18", "tone": "Warm, natural birch. Wide tuning range, moderate attack.",     "msrp": 699 },
+        { "id": "rcb_1455_sb",  "name": "Recording Custom Birch 14×5.5 Solid Black",    "d": 14, "h": 5.5, "finish": "Solid Black",     "hex": "#181818", "tone": "Warm, natural birch. Wide tuning range, moderate attack.",     "msrp": 699 },
+        { "id": "rcb_1455_sg",  "name": "Recording Custom Birch 14×5.5 Surf Green",     "d": 14, "h": 5.5, "finish": "Surf Green",      "hex": "#4A8C6A", "tone": "Warm, natural birch. Wide tuning range, moderate attack.",     "msrp": 699 },
+        { "id": "rcb_1480_rw",  "name": "Recording Custom Birch 14×8 Real Wood",        "d": 14, "h": 8.0, "finish": "Real Wood",       "hex": "#B8784A", "tone": "Deep, punchy power snare. Huge crack, massive projection.",    "msrp": 749 },
+        { "id": "rcb_1480_cw",  "name": "Recording Custom Birch 14×8 Classic Walnut",   "d": 14, "h": 8.0, "finish": "Classic Walnut",  "hex": "#4A2E18", "tone": "Deep, punchy power snare. Huge crack, massive projection.",    "msrp": 749 },
+        { "id": "rcb_1480_sg",  "name": "Recording Custom Birch 14×8 Surf Green",       "d": 14, "h": 8.0, "finish": "Surf Green",      "hex": "#4A8C6A", "tone": "Deep, punchy power snare. Huge crack, massive projection.",    "msrp": 749 }
+      ]
+    },
+
+    {
+      "series": "Tour Custom Maple Snare",
+      "shellMaterial": "Maple",
+      "shellPlies": 6,
+      "thickness_mm": 5.6,
+      "hoops": "2.3mm Inverse Dyna Hoop",
+      "strainer": "Q-type",
+      "bearingEdge": "45°",
+      "finishes": ["Butterscotch Satin", "Candy Apple Satin", "Caramel Satin", "Chocolate Satin", "Licorice Satin"],
+
+      "models": [
+        { "id": "tms_1455_bts", "name": "Tour Custom Snare 14×5.5 Butterscotch Satin", "d": 14, "h": 5.5, "finish": "Butterscotch Satin", "hex": "#C8882A", "msrp": 399 },
+        { "id": "tms_1465_cas", "name": "Tour Custom Snare 14×6.5 Candy Apple Satin",  "d": 14, "h": 6.5, "finish": "Candy Apple Satin",  "hex": "#AA1A1A", "msrp": 399 },
+        { "id": "tms_1455_lcs", "name": "Tour Custom Snare 14×5.5 Licorice Satin",    "d": 14, "h": 5.5, "finish": "Licorice Satin",     "hex": "#151515", "msrp": 399 }
+      ]
+    },
+
+    {
+      "series": "Stage Custom Birch Snare",
+      "shellMaterial": "Birch",
+      "shellPlies": 6,
+      "hoops": "1.6mm triple-flanged steel",
+      "finishes": ["Natural Wood", "Cranberry Red", "Pure White", "Honey", "Silky Blue"],
+
+      "models": [
+        { "id": "sbs_1455_nw",  "name": "Stage Custom Birch Snare 14×5.5 Natural Wood", "d": 14, "h": 5.5, "finish": "Natural Wood", "hex": "#C2916A", "msrp": 249 },
+        { "id": "sbs_1455_cr",  "name": "Stage Custom Birch Snare 14×5.5 Cranberry Red", "d": 14, "h": 5.5, "finish": "Cranberry Red", "hex": "#8C2020", "msrp": 249 }
+      ]
+    },
+
+    {
+      "series": "Absolute Hybrid Maple Snare",
+      "shellMaterial": "Maple / Wenge / Maple",
+      "shellPlies": 7,
+      "thickness_mm": 6.2,
+      "hoops": "3.0mm aluminium die-cast",
+      "strainer": "Q-type",
+      "bearingEdge": "45°",
+      "finishes": ["Vintage Natural", "Solid Black", "Red Autumn", "Gold Champagne Sparkle"],
+
+      "models": [
+        { "id": "ams_1460_vn",  "name": "AHM Snare 14×6 Vintage Natural", "d": 14, "h": 6.0, "finish": "Vintage Natural", "hex": "#C49060", "msrp": 799 },
+        { "id": "ams_1460_sb",  "name": "AHM Snare 14×6 Solid Black",     "d": 14, "h": 6.0, "finish": "Solid Black",     "hex": "#181818", "msrp": 799 },
+        { "id": "ams_1460_ra",  "name": "AHM Snare 14×6 Red Autumn",      "d": 14, "h": 6.0, "finish": "Red Autumn",      "hex": "#8C2218", "msrp": 799 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "fp6110a",
+        "name": "FP-6110A",
+        "series": "600 Series",
+        "tier": "entry",
+        "type": "single",
+        "drive": "Single chain",
+        "features": ["Basic spring tension", "Standard felt beater"],
+        "weight_kg": 1.4,
+        "msrp": 89
+      },
+      {
+        "id": "fp7210a",
+        "name": "FP-7210A",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "type": "single",
+        "drive": "Double chain",
+        "features": ["Adjustable spring tension", "Dual-surface beater (felt/hard)", "Memory lock"],
+        "weight_kg": 1.6,
+        "msrp": 149
+      },
+      {
+        "id": "dfp7210",
+        "name": "DFP-7210",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "type": "double",
+        "drive": "Double chain",
+        "features": ["Adjustable spring tension", "Dual-surface beater x2", "Stabilising spikes"],
+        "msrp": 249
+      },
+      {
+        "id": "fp9c",
+        "name": "FP-9C",
+        "series": "FP9 Flagship",
+        "tier": "flagship",
+        "type": "single",
+        "drive": "Double chain (convertible to belt)",
+        "inspiration": "Yamaha YZF-R1 motorcycle",
+        "features": [
+          "Quick-Adjusting 3-position cam (C1/C2/C3)",
+          "Axle-Stabilising Bearing Chamber (patent pending)",
+          "Low-profile stabilising hinge with ball bearings",
+          "Auto-lock spring tension knob (upward-facing)",
+          "Weight-adjustable beater: aluminium 3g + brass 9g horseshoe weights",
+          "Independent footboard & beater angle adjustment",
+          "Mirror-polished aluminium footboard with chrome exterior",
+          "Anti-skid heel spikes (front & rear)",
+          "Includes semi-hard carrying case"
+        ],
+        "footboard": "Longboard, mirror-polished aluminium",
+        "accentColor": "Blue",
+        "weight_kg": 2.2,
+        "msrp": 499
+      },
+      {
+        "id": "dfp9c",
+        "name": "DFP-9C",
+        "series": "FP9 Flagship",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Double chain",
+        "features": [
+          "All FP-9C features on both sides",
+          "Streamlined lightweight pedal linkage with zero rotational play",
+          "Stabilising spikes on secondary side",
+          "3-position quick-adjust cam per side"
+        ],
+        "msrp": 749
+      },
+      {
+        "id": "dfp9d",
+        "name": "DFP-9D",
+        "series": "FP9 Flagship",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Direct drive",
+        "features": [
+          "All FP-9C features",
+          "Direct link: instantaneous 1:1 transfer",
+          "3-position link adjustment for feel tuning",
+          "Included with semi-hard case"
+        ],
+        "msrp": 799
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "hs650a",
+        "name": "HS-650A",
+        "series": "600 Series",
+        "tier": "entry",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Single",
+        "features": ["Lightweight", "Compact", "Basic spring tension"],
+        "msrp": 79
+      },
+      {
+        "id": "hs740a",
+        "name": "HS-740A",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": ["Rotating legs", "Adjustable spring tension", "Memory lock"],
+        "msrp": 119
+      },
+      {
+        "id": "hs1200",
+        "name": "HS-1200",
+        "series": "1200 Series",
+        "tier": "professional",
+        "legs": 3,
+        "legConfig": "Front two: single-braced (double-pedal clearance) | Rear: double-braced with retractable spike",
+        "drive": "Pull rod",
+        "features": [
+          "Two pull-rod lengths included (short for open-hand, long for high setup)",
+          "Self-locking cymbal seat angle adjustment",
+          "Reversible felt/rubber washer",
+          "Redesigned locking clutch with stronger rings"
+        ],
+        "msrp": 249
+      },
+      {
+        "id": "hs1200t",
+        "name": "HS-1200T",
+        "series": "1200 Series",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Toggle link",
+        "features": [
+          "Toggle-link feel: light at top, gradually stronger through stroke",
+          "Narrow footboard for multi-pedal placement",
+          "Spring tension & footboard height adjustable",
+          "Two pull-rod lengths included",
+          "Self-locking cymbal seat"
+        ],
+        "msrp": 299
+      },
+      {
+        "id": "hs1200d",
+        "name": "HS-1200D",
+        "series": "1200 Series",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Direct pull",
+        "features": [
+          "Strong, even feel throughout stroke — ideal for powerful players",
+          "Narrow footboard for multi-pedal placement",
+          "Spring tension & footboard height adjustable",
+          "Two pull-rod lengths included",
+          "Self-locking cymbal seat"
+        ],
+        "msrp": 299
+      },
+      {
+        "id": "hhs9d",
+        "name": "HHS9D",
+        "series": "HHS9 Flagship",
+        "tier": "flagship",
+        "legs": 2,
+        "drive": "Direct Link System with ball bearings",
+        "inspiration": "Shares DNA with FP9 flagship pedal series",
+        "features": [
+          "Ball bearings in upper, lower drive AND hinge sections",
+          "Mirror-polished footboard with blue accent elements",
+          "Individually free-moving double-braced legs (position-marked for repeat setup)",
+          "Self-locking cymbal angle adjustment",
+          "Multiple height & spring-tension adjustments"
+        ],
+        "footboard": "Mirror-polished with blue accents",
+        "msrp": 399
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "ss740a",
+        "name": "SS-740A",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "bracing": "Double",
+        "tilter": "Standard",
+        "heightRange_in": "15.7–21.3",
+        "features": ["3 rubber arms", "Double-braced legs", "Adjustable basket angle"],
+        "msrp": 69
+      },
+      {
+        "id": "ss950",
+        "name": "SS-950",
+        "series": "900 Series",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Ball & socket (centred)",
+        "heightRange_in": "17.72–24",
+        "features": [
+          "Centred ball & socket allows any tilt angle",
+          "Detachable basket",
+          "3 double-braced legs",
+          "Big rubber feet with adjustable spikes",
+          "3 rubber basket arms"
+        ],
+        "msrp": 129
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "cs755a",
+        "name": "CS-755A Straight",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "type": "straight",
+        "bracing": "Double",
+        "features": ["Memory lock", "Tilter"],
+        "msrp": 59
+      },
+      {
+        "id": "cs755b",
+        "name": "CS-755B Boom",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Memory lock", "Tilter", "Adjustable boom arm"],
+        "msrp": 69
+      },
+      {
+        "id": "cs950b",
+        "name": "CS-950B Boom",
+        "series": "900 Series",
+        "tier": "professional",
+        "type": "boom",
+        "bracing": "Double",
+        "features": [
+          "Memory lock",
+          "Tilter with felt washer",
+          "Heavy-duty boom arm with counterweight",
+          "Adjustable legs"
+        ],
+        "msrp": 109
+      }
+    ],
+
+    "tomHolders": [
+      {
+        "id": "th945c",
+        "name": "TH-945C",
+        "series": "900 Series",
+        "type": "Single tom holder / ball mount",
+        "compatibleWith": "22.2mm Yamaha system",
+        "features": ["Ball & socket mount", "Quick-release clamp", "Memory lock"],
+        "msrp": 49
+      },
+      {
+        "id": "cl945lb",
+        "name": "CL-945LB",
+        "series": "900 Series",
+        "type": "L-arm tom clamp",
+        "compatibleWith": "22.2mm Yamaha system",
+        "features": ["Attaches to bass drum rim or stand", "L-rod included"],
+        "msrp": 39
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "hw680w",
+        "name": "HW-680W",
+        "series": "600 Series",
+        "tier": "entry",
+        "includes": ["HS-650A hi-hat stand", "FP-6110A bass drum pedal", "SS-740A snare stand", "CS-655B boom stand x2"],
+        "msrp": 299
+      },
+      {
+        "id": "hw780w",
+        "name": "HW-780W",
+        "series": "700 Series",
+        "tier": "intermediate",
+        "includes": ["HS-740A hi-hat stand", "FP-7210A bass drum pedal", "SS-740A snare stand", "CS-755B boom stand x2"],
+        "msrp": 449
+      }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "YESS": {
+      "name": "Yamaha Enhanced Sustain System",
+      "description": "Single-point tom mount that minimises contact between shell and mount, maximising resonance and sustain. Allows toms to vibrate freely in all directions.",
+      "versions": ["YESS (original)", "YESS III (current — most rigid, smallest footprint)"]
+    },
+    "AbsoluteLug": {
+      "name": "Absolute Lug",
+      "description": "Single-bolt lug minimises shell holes. Internal insertion plate acts as a locking mechanism preventing tuning bolts from loosening. Used on Tour Custom, Recording Custom, Absolute Hybrid.",
+      "benefit": "Fewer holes = freer resonance. Accommodates high-tension tuning."
+    },
+    "HookLug": {
+      "name": "Hook Lug",
+      "description": "PHX and Absolute Hybrid Maple flagship lug. When removing a hoop, the tension rod, washer and lug mechanism all stay together as one unit — making head changes fast and foolproof.",
+      "usedOn": ["PHX", "Absolute Hybrid Maple"]
+    },
+    "InverseDynaHoop": {
+      "name": "Inverse Dyna Hoop",
+      "thickness_mm": 2.3,
+      "description": "Bends tip inward rather than outward. Adjusts overtones whilst playing — gives a tighter sound that lets the shell's original tone stand out.",
+      "usedOn": ["Tour Custom"]
+    },
+    "AirSealSystem": {
+      "name": "Air Seal System",
+      "description": "Shell formation process used on Stage Custom. Ensures dimensional integrity and durability under constant transport and playing stress.",
+      "usedOn": ["Stage Custom Birch"]
+    },
+    "YamahaSystemHardware": {
+      "name": "22.2mm Yamaha System",
+      "description": "Standardised 22.2mm tube diameter used across all Yamaha stands, clamps, tom holders and accessories. Ensures cross-compatibility across all Yamaha hardware series."
+    }
+  },
+
+  "finishTypes": {
+    "natural":         { "description": "Sealed natural wood grain, no colour coating. Shows full wood character.", "roughness": 0.88, "metalness": 0.00 },
+    "satin_lacquer":   { "description": "Thin satin lacquer coat — extra-thin to maximise shell resonance. Colour toning merged with elegant sheen.", "roughness": 0.70, "metalness": 0.02 },
+    "lacquer":         { "description": "Standard high-gloss hand-lacquered finish. Mirror-like surface.", "roughness": 0.55, "metalness": 0.03 },
+    "matte":           { "description": "Flat matte surface. No reflection.", "roughness": 0.95, "metalness": 0.01 },
+    "wrap":            { "description": "PVC wrap in solid or sparkle patterns.", "roughness": 0.65, "metalness": 0.00 },
+    "sparkle":         { "description": "Pearl/metallic flake wrap. Glitter-like reflective particles.", "roughness": 0.50, "metalness": 0.10 },
+    "natural_uzukuri": { "description": "Traditional Japanese uzukuri technique: soft grain sanded, black-painted, re-sanded. Unique per-drum texture emerges.", "roughness": 0.92, "metalness": 0.00 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":   { "name": "Chrome",        "color": "#C8C8C8", "roughness": 0.06, "metalness": 1.00, "usedOn": "All series" },
+    "gold":     { "name": "Gold",          "color": "#B8952C", "roughness": 0.18, "metalness": 0.96, "usedOn": "PHX only"  },
+    "black":    { "name": "Black Chrome",  "color": "#2A2A2A", "roughness": 0.28, "metalness": 0.88, "usedOn": "Select models" }
+  }
+}

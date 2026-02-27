@@ -1,0 +1,272 @@
+{
+  "_meta": {
+    "brand": "Zultan",
+    "founded": 2007,
+    "hq": "Istanbul, Turkey",
+    "website": "https://zultan.com.tr",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in 2007 in Istanbul, Turkey. Zultan is part of a new generation of Turkish cymbal makers working in the tradition of Istanbul's centuries-old cymbal craft. Using B20 bronze cast and hand-hammered in Istanbul, Zultan cymbals offer the deep complexity of the Turkish tradition at a price point well below the major international brands. Each cymbal is individually hand-hammered and lathed — the sound varies naturally from piece to piece."
+  },
+
+  "alloyTechnology": {
+    "B20": {
+      "name": "B20 Bronze (80% Copper, 20% Tin)",
+      "description": "Zultan's primary alloy across all professional and semi-professional lines. Cast B20 in the Turkish tradition — warm, complex, rich. The Istanbul manufacturing context means Zultan cymbal makers are trained in the same tradition as Zildjian's original founders. B20 provides the broad harmonic range, long sustain, and warm overtone character that distinguishes Turkish-made cymbals from B8 alternatives.",
+      "composition": { "copper": 80, "tin": 20 },
+      "character": "Warm, rich, complex. Long sustain. Deep overtones.",
+      "usedOn": "Muse, Q, Cuabop, Jazz, Caz, FX"
+    },
+    "B8": {
+      "name": "B8 Bronze (92% Copper, 8% Tin)",
+      "description": "Used on Zultan's Zest entry-level line. Sheet bronze, bright and consistent. A practical starting point for students and beginners who want a functional cymbal set at minimum cost.",
+      "composition": { "copper": 92, "tin": 8 },
+      "character": "Bright, cutting, consistent. Shorter sustain.",
+      "usedOn": "Zest"
+    }
+  },
+
+  "manufacturingProcesses": {
+    "handHammered": {
+      "name": "Hand Hammered (Turkish tradition)",
+      "description": "All Zultan B20 cymbals are hand-hammered in Istanbul. The Turkish hammering tradition — established over centuries — uses lighter, more frequent hammer blows compared to American or European makers, producing a finer surface texture and more complex, irregular overtone structure. This process is the foundation of the Muse, Q, Cuabop, Jazz, and Caz lines."
+    },
+    "sheet": {
+      "name": "Sheet Bronze",
+      "description": "Used for the entry-level Zest line. B8 alloy rolled flat, stamped, and finished. Consistent and affordable."
+    }
+  },
+
+  "cymbalLines": [
+
+    {
+      "id": "muse",
+      "name": "Muse",
+      "tier": "professional",
+      "target": "Professional jazz, studio, and all-around — player wanting Turkish B20 complexity at an accessible price",
+      "madeIn": "Istanbul, Turkey",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Zultan's flagship line. Hand-hammered B20 with a warm, dark, complex character rooted in the Istanbul tradition. Musical across all dynamics — sensitive enough for brushwork, expressive enough for hard playing. Natural variation between individual cymbals is a feature of the hand-hammering process.",
+      "notes": "The Muse series represents Zultan's highest production standard — each cymbal fully hand-hammered, individually lathed, and quality-checked by ear. Comparable in approach to Sabian HH or Istanbul Agop traditional lines at a significantly lower price point. Strong choice for jazz, fusion, and studio drummers looking for genuine Turkish B20 tone.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Muse 13\" Hi-Hats", "variant": "Standard", "tone": "Dark, complex, warm chick. Quick response. Compact Turkish jazz hi-hat.", "msrp": 269 },
+        { "id": "hh-14", "size": 14, "model": "Muse 14\" Hi-Hats", "variant": "Standard", "tone": "The Muse benchmark. Dark, warm, complex chick with a full body. Expressive and musical across all dynamics.", "msrp": 299, "flagship": true },
+        { "id": "hh-14-thin", "size": 14, "model": "Muse 14\" Thin Hi-Hats", "variant": "Thin", "tone": "Lighter weight, more open and airy chick. Extremely responsive. Jazz and brush specialist.", "msrp": 319 },
+        { "id": "hh-15", "size": 15, "model": "Muse 15\" Hi-Hats", "variant": "Standard", "tone": "Fuller, richer wash. More volume. Larger ensemble and louder playing.", "msrp": 349 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Muse 20\" Ride", "variant": "Standard", "tone": "Dark, warm ride with complex wash. Defined stick at low velocity, opens into rich wash at higher volume. Classic Turkish ride character.", "msrp": 299 },
+        { "id": "ride-21", "size": 21, "model": "Muse 21\" Ride", "variant": "Standard", "tone": "More body and projection. Excellent stick definition with a full, dark wash and expressive bell.", "msrp": 339, "flagship": true },
+        { "id": "ride-22", "size": 22, "model": "Muse 22\" Ride", "variant": "Standard", "tone": "Large, dark, full ride. Big ensemble sound. Complex wash at any volume.", "msrp": 369 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Muse 14\" Crash", "variant": "Standard", "tone": "Fast, dark, expressive accent. Short but complex decay.", "msrp": 149 },
+        { "id": "crash-16", "size": 16, "model": "Muse 16\" Crash", "variant": "Standard", "tone": "Dark, warm, musical crash. The essential Muse crash size.", "msrp": 179, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "Muse 17\" Crash", "variant": "Standard", "tone": "More body. Dark and expressive with a longer decay.", "msrp": 199 },
+        { "id": "crash-18", "size": 18, "model": "Muse 18\" Crash", "variant": "Standard", "tone": "Full, dark, powerful crash. Long complex wash.", "msrp": 219 },
+        { "id": "crash-20", "size": 20, "model": "Muse 20\" Crash", "variant": "Standard", "tone": "Very large, dark crash. Almost ride-weight. Huge musical wash.", "msrp": 259 }
+      ],
+      "splashes": [
+        { "id": "splash-8",  "size": 8,  "model": "Muse 8\" Splash",  "tone": "Dark, fast micro-accent. Complex for its size.", "msrp": 69 },
+        { "id": "splash-10", "size": 10, "model": "Muse 10\" Splash", "tone": "Dark, warm splash. More body than standard B8 splashes.", "msrp": 79 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "Muse 14\" China", "tone": "Dark, complex, musical trash. Fast attack.", "msrp": 149 },
+        { "id": "china-18", "size": 18, "model": "Muse 18\" China", "tone": "Full, dark china. Warm, complex trash with good sustain.", "msrp": 219 }
+      ]
+    },
+
+    {
+      "id": "q",
+      "name": "Q",
+      "tier": "professional",
+      "target": "All-around professional — rock, pop, and live performance",
+      "madeIn": "Istanbul, Turkey",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Zultan's versatile all-purpose professional line. Hand-hammered B20 with a slightly brighter and more defined character than the Muse. The Q is designed for drummers who need a giggable, reliable B20 set that works across a variety of live contexts — from smaller jazz venues to louder rock stages.",
+      "notes": "The Q series sits between the Muse (darker, more complex) and the Zest (entry B8). A practical everyday B20 cymbal for working drummers who want Turkish quality without the Muse's price premium.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Q 13\" Hi-Hats", "variant": "Standard", "tone": "Warm B20 chick, slightly more defined than Muse. Quick, versatile.", "msrp": 229 },
+        { "id": "hh-14", "size": 14, "model": "Q 14\" Hi-Hats", "variant": "Standard", "tone": "The Q benchmark hi-hat. Warm, defined, versatile. Works in rock, pop, and light jazz.", "msrp": 259, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Q 20\" Ride", "variant": "Standard", "tone": "Warm, defined ride. Good stick attack, controlled wash, musical bell. Versatile.", "msrp": 259 },
+        { "id": "ride-22", "size": 22, "model": "Q 22\" Ride", "variant": "Standard", "tone": "Bigger, fuller ride. More wash and volume. Stage-ready.", "msrp": 299 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Q 14\" Crash", "variant": "Standard", "tone": "Fast, warm accent crash.", "msrp": 119 },
+        { "id": "crash-16", "size": 16, "model": "Q 16\" Crash", "variant": "Standard", "tone": "Warm, reliable, versatile B20 crash. Works in any genre.", "msrp": 139, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "Q 17\" Crash", "variant": "Standard", "tone": "More body, same versatile character.", "msrp": 159 },
+        { "id": "crash-18", "size": 18, "model": "Q 18\" Crash", "variant": "Standard", "tone": "Full, warm crash. Loud and musical.", "msrp": 179 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Q 10\" Splash", "tone": "Warm B20 splash. Musical accent.", "msrp": 69 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "Q 18\" China", "tone": "Warm, cutting B20 trash. Reliable live china.", "msrp": 189 }
+      ]
+    },
+
+    {
+      "id": "cuabop",
+      "name": "Cuabop",
+      "tier": "professional",
+      "target": "Jazz and bebop — player wanting darker, more complex, vintage-inspired sound",
+      "madeIn": "Istanbul, Turkey",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional (partly unlathed)",
+      "toneProfile": "Inspired by the Cuban bebop jazz tradition and the dark, complex sounds of mid-20th century jazz drummers. The Cuabop uses a combination of hand hammering and partial lathing to produce a darker, drier, more complex character than the Muse. Low fundamental, complex overtones, minimal sustain — maximum musical expressiveness. Designed for playing at conversation volume.",
+      "notes": "The name references Cuban/bebop musical traditions. Zultan designed the Cuabop for jazz drummers who want maximum musical complexity — dark chicks, washy crashes that open up slowly, and a ride that blends stick and wash seamlessly. Niche but highly regarded by jazz specialists.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Cuabop 13\" Hi-Hats", "variant": "Standard", "tone": "Very dark, complex, dry chick. Almost no sustain — pure attack and then silence. Extremely expressive.", "msrp": 289 },
+        { "id": "hh-14", "size": 14, "model": "Cuabop 14\" Hi-Hats", "variant": "Standard", "tone": "Dark, complex, washy chick with a dry edge. The ideal vintage jazz hi-hat character.", "msrp": 319, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Cuabop 20\" Ride", "variant": "Standard", "tone": "Very complex, dark ride — stick and wash blend into each other. Bell has a dry, vintage quality. Jazz specialist.", "msrp": 319 },
+        { "id": "ride-22", "size": 22, "model": "Cuabop 22\" Ride", "variant": "Standard", "tone": "Larger, fuller Cuabop ride. Grand, dark, washy. Large jazz ensemble.", "msrp": 369, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Cuabop 14\" Crash", "variant": "Standard", "tone": "Very fast, dark, complex. Opens slowly into a rich, complex wash. Expressive bebop accent.", "msrp": 159 },
+        { "id": "crash-16", "size": 16, "model": "Cuabop 16\" Crash", "variant": "Standard", "tone": "Dark, warm, nuanced. Long, musical decay. Perfect bebop crash.", "msrp": 189, "flagship": true },
+        { "id": "crash-18", "size": 18, "model": "Cuabop 18\" Crash", "variant": "Standard", "tone": "Full, dark, complex. Very musical at all dynamics.", "msrp": 219 }
+      ],
+      "splashes": [
+        { "id": "splash-8",  "size": 8,  "model": "Cuabop 8\" Splash",  "tone": "Dark, complex micro-splash. Very short and expressive.", "msrp": 79 },
+        { "id": "splash-10", "size": 10, "model": "Cuabop 10\" Splash", "tone": "Dark, warm splash. More musical than a typical splash.", "msrp": 89 }
+      ],
+      "chinas": []
+    },
+
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "tier": "professional",
+      "target": "Traditional jazz and acoustic — warm, dark, and sensitive",
+      "madeIn": "Istanbul, Turkey",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Warm, dark, and sensitive. The Jazz line is designed for acoustic jazz settings where dynamic sensitivity, subtlety, and musical complexity matter above all else. Very light weight relative to size — responds to brush strokes and ghost notes with equal clarity. Exceptionally quiet ceiling for a full-size cymbal.",
+      "notes": "Zultan's Jazz series is aimed at traditional jazz drummers who need cymbals that work with the band, not against it. Thin shells, partial unlathing on some models, and very light overall weight make these cymbals extremely dynamic. Best suited to acoustic and semi-acoustic contexts.",
+      "hiHats": [
+        { "id": "hh-13-lt", "size": 13, "model": "Jazz 13\" Light Hi-Hats", "variant": "Light", "tone": "Extremely light, airy, and dark. Very complex chick. Responds to the lightest touch. Pure acoustic jazz.", "msrp": 249 },
+        { "id": "hh-14-lt", "size": 14, "model": "Jazz 14\" Light Hi-Hats", "variant": "Light", "tone": "Light, dark, complex. Open, washy chick with a very short focused close. Brush-friendly.", "msrp": 279, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20-lt", "size": 20, "model": "Jazz 20\" Light Ride", "variant": "Light", "tone": "Extremely dark and washy. Stick and wash are seamlessly blended. Bell has a dry, vintage whisper. The quintessential acoustic jazz ride.", "msrp": 289, "flagship": true },
+        { "id": "ride-22-lt", "size": 22, "model": "Jazz 22\" Light Ride", "variant": "Light", "tone": "Fuller, darker. More wash and body. Big-band jazz standard.", "msrp": 329 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Jazz 14\" Crash", "variant": "Light", "tone": "Very fast, light, dark. Complex and musical at low volumes.", "msrp": 139 },
+        { "id": "crash-16", "size": 16, "model": "Jazz 16\" Crash", "variant": "Light", "tone": "Dark, warm, complex. Expressive and musical. Perfect for jazz.", "msrp": 169, "flagship": true },
+        { "id": "crash-18", "size": 18, "model": "Jazz 18\" Crash", "variant": "Light", "tone": "Full, warm, dark. Long, musical wash. For louder acoustic contexts.", "msrp": 199 }
+      ],
+      "splashes": [
+        { "id": "splash-8",  "size": 8,  "model": "Jazz 8\" Splash",  "tone": "Delicate, dark, fast. Musical and quiet.", "msrp": 69 },
+        { "id": "splash-10", "size": 10, "model": "Jazz 10\" Splash", "tone": "Warm, dark splash. Excellent for acoustic jazz accents.", "msrp": 79 }
+      ],
+      "chinas": []
+    },
+
+    {
+      "id": "fx",
+      "name": "FX",
+      "tier": "professional",
+      "target": "Specialist and session drummers — unique timbral effects and stacking",
+      "madeIn": "Istanbul, Turkey",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Zultan's special effects line. The FX range includes spiral-cut cymbals, stacker cymbals, and effect hi-hats — all made from B20 bronze in the Turkish tradition but designed to produce unconventional timbres outside the range of standard cymbals. Ideal for session, studio, and experimental percussion contexts.",
+      "notes": "The FX line is where Zultan expresses the most creativity. The Spiral series cuts spiral grooves into the surface, dramatically altering the vibration pattern and producing a fast, dry, complex accent unlike any standard crash or splash. Stackers are designed to sit on top of a standard cymbal.",
+      "hiHats": [
+        { "id": "hh-14-spiral", "size": 14, "model": "FX 14\" Spiral Hi-Hats", "variant": "Spiral", "tone": "Spiral-cut surface. Dry, very short, percussive chick — almost a wood-block quality. Extremely staccato and unusual.", "msrp": 299 },
+        { "id": "hh-13-stack", "size": 13, "model": "FX 13\" Stack Hi-Hat Top", "variant": "Stacker", "tone": "Designed to add to existing hi-hats or cymbals. Produces a dry, short, papery sound when stacked.", "msrp": 149 }
+      ],
+      "rides": [
+        { "id": "ride-20-spiral", "size": 20, "model": "FX 20\" Spiral Ride", "variant": "Spiral", "tone": "Spiral grooves on a standard ride profile. Complex, trashy, dry stick sound — unlike any standard ride. Textural and experimental.", "msrp": 329 }
+      ],
+      "crashes": [
+        { "id": "crash-16-spiral", "size": 16, "model": "FX 16\" Spiral Crash", "variant": "Spiral", "tone": "Spiral-cut surface. Extremely dry, fast, percussive crash. No sustain — pure attack. Papery and textural.", "msrp": 199, "flagship": true },
+        { "id": "crash-18-spiral", "size": 18, "model": "FX 18\" Spiral Crash", "variant": "Spiral", "tone": "Larger spiral crash. More body but same dry, staccato character.", "msrp": 229 },
+        { "id": "crash-16-stack", "size": 16, "model": "FX 16\" Stacker", "variant": "Stacker", "tone": "Bell-less, upturned crash designed for stacking. Produces a short, trashy, dry accent when stacked on a standard cymbal.", "msrp": 169 }
+      ],
+      "splashes": [
+        { "id": "splash-10-spiral", "size": 10, "model": "FX 10\" Spiral Splash", "variant": "Spiral", "tone": "The smallest spiral cut. Extremely fast, dry, papery accent.", "msrp": 99 },
+        { "id": "splash-12-spiral", "size": 12, "model": "FX 12\" Spiral Splash", "variant": "Spiral", "tone": "Slightly more body. Still very dry and staccato.", "msrp": 109 }
+      ],
+      "chinas": [
+        { "id": "china-16-spiral", "size": 16, "model": "FX 16\" Spiral China", "variant": "Spiral", "tone": "Spiral-cut china. Fast, dry, complex trash with extra textural content from the spiral grooves.", "msrp": 209 }
+      ]
+    },
+
+    {
+      "id": "zest",
+      "name": "Zest",
+      "tier": "entry",
+      "target": "Beginner / student",
+      "madeIn": "Turkey",
+      "alloy": "B8 Bronze",
+      "manufacturing": "sheet",
+      "finish": "Traditional",
+      "toneProfile": "Zultan's entry-level B8 sheet bronze line. Bright, consistent, and affordable. A practical starting cymbal set for beginners who want a Turkish-made instrument at a student price. Manufactured to Zultan's quality-control standards despite the lower alloy grade.",
+      "notes": "The Zest is an honest, no-frills beginner cymbal. B8 sheet bronze gives a bright, cutting sound that is consistent across the range. For students moving up from a drumkit-bundle cymbal set, the Zest represents a meaningful step up in build quality and responsiveness.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Zest 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, reliable B8 chick. Compact student hi-hat.", "msrp": 109 },
+        { "id": "hh-14", "size": 14, "model": "Zest 14\" Hi-Hats", "variant": "Standard", "tone": "Bright, cutting, consistent B8 hi-hat. Standard beginner size.", "msrp": 129, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Zest 20\" Ride", "variant": "Standard", "tone": "Bright, consistent B8 ride. Defined stick. Reliable for beginners.", "msrp": 129 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Zest 14\" Crash", "variant": "Standard", "tone": "Fast, bright, reliable crash.", "msrp": 59 },
+        { "id": "crash-16", "size": 16, "model": "Zest 16\" Crash", "variant": "Standard", "tone": "Bright, versatile B8 crash. The standard beginner crash.", "msrp": 69, "flagship": true },
+        { "id": "crash-18", "size": 18, "model": "Zest 18\" Crash", "variant": "Standard", "tone": "Larger, louder crash. For higher-volume practice.", "msrp": 79 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Zest 10\" Splash", "tone": "Quick, bright B8 splash. Good value accent cymbal.", "msrp": 39 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "Zest 18\" China", "tone": "Bright, reliable B8 trash sound. Beginner china.", "msrp": 79 }
+      ]
+    }
+
+  ],
+
+  "finishTypes": {
+    "traditional": {
+      "name": "Traditional",
+      "description": "Natural cast bronze surface with hand-hammering marks visible. The rough, irregular surface is a result of the hand-hammering process — no two cymbals look identical. Slightly warmer and darker than a polished finish.",
+      "roughness": 0.55,
+      "metalness": 0.7
+    },
+    "partiallyUnlathed": {
+      "name": "Partially Unlathed",
+      "description": "Used on Cuabop and Jazz series. Sections of the cymbal surface are left with the raw cast bronze exposed — unlathed. This adds complex, dark overtones and a slightly dry, vintage character to the overall sound.",
+      "roughness": 0.75,
+      "metalness": 0.6
+    },
+    "spiralCut": {
+      "name": "Spiral Cut (FX)",
+      "description": "FX Spiral cymbals have spiral grooves cut into the surface with a CNC machine after the standard hammering and lathing process. The spiral pattern dramatically alters how the bronze vibrates — breaking up standing waves and producing a very dry, fast, percussive sound with minimal sustain.",
+      "roughness": 0.65,
+      "metalness": 0.65
+    }
+  },
+
+  "keyTechnologies": {
+    "turkishHandHammering": {
+      "name": "Turkish Hand-Hammering Tradition",
+      "description": "Istanbul has been the centre of cymbal manufacturing since the 17th century. Zultan's craftspeople are trained in the Turkish tradition — lighter, more frequent hammer blows, a focus on listening to each cymbal as it develops, and the expectation of natural variation between individual pieces. This tradition produces a different tonal character than American or European hammering — typically darker, more complex, and more overtone-rich."
+    },
+    "spiralGrooving": {
+      "name": "Spiral Groove Technology (FX)",
+      "description": "Zultan's FX Spiral cymbals use CNC spiral-cut grooves as a primary tone-shaping technique. Unlike standard lathing grooves (which are concentric circles), spiral grooves break the circular symmetry of the cymbal's vibration pattern. The result is a non-standard, complex, dry sound that cannot be achieved through hammering or lathing alone."
+    }
+  }
+}

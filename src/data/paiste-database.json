@@ -1,0 +1,213 @@
+{
+  "_meta": {
+    "brand": "Paiste",
+    "founded": 1906,
+    "hq": "Nottwil, Switzerland",
+    "website": "https://paiste.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in 1906 in Tallinn, Estonia by Mikhail Paiste. Now headquartered in Nottwil, Switzerland. Paiste is famous for sonic consistency — their quality-control standards are among the strictest in the industry. The 2002 series (CuSn8 alloy, introduced 1971) is iconic for its use by John Bonham, Ringo Starr, and Phil Collins. Paiste does not use the term B8/B20 — they call their alloys by proprietary names (Paiste Alloy, 2002 Bronze, etc.), though these correspond closely to industry-standard alloy compositions."
+  },
+
+  "alloyTechnology": {
+    "formula602": {
+      "name": "Formula 602 Bronze (B20-equivalent)",
+      "description": "Paiste's top alloy, used on the Formula 602 and 602 Modern Essentials lines. A cast bronze alloy equivalent to B20 (approximately 80% copper, 20% tin), though Paiste does not publish exact compositions. Warm, complex, and rich with long sustain. The formula was developed in the 1950s and has been the backbone of Paiste's flagship range for over 70 years.",
+      "character": "Warm, complex, rich. Long sustain. Very even frequency response.",
+      "usedOn": "Formula 602, 602 Modern Essentials"
+    },
+    "signatureBronze": {
+      "name": "Signature Bronze",
+      "description": "Used on the Signature series. A proprietary cast bronze alloy — similar in composition to B20 but developed for a slightly different tonal profile. Brighter and more focused than Formula 602, with faster attack and more controlled sustain. Designed for modern professional applications.",
+      "character": "Bright, focused, modern. Fast attack. Controlled sustain.",
+      "usedOn": "Signature"
+    },
+    "paisteAlloy": {
+      "name": "Paiste Alloy (CuSn8 / B8-equivalent)",
+      "description": "Paiste's proprietary alloy used on the 2002, RUDE, Giant Beat, and PST series. Approximately 92% copper and 8% tin — equivalent to what others call B8. Unlike many brands that use sheet B8, Paiste casts their CuSn8 alloy, which gives it more tonal complexity than typical sheet-bronze alternatives. This is why the 2002 series has become legendary despite not using B20 — Paiste's casting and hammering process extracts more character from CuSn8 than competitors. The alloy gives bright, focused, cutting tones with strong fundamental.",
+      "character": "Bright, cutting, focused. Strong fundamental. Medium sustain.",
+      "usedOn": "2002, RUDE, Giant Beat, PST 7, PST 5"
+    }
+  },
+
+  "manufacturingProcesses": {
+    "cast": {
+      "name": "Cast Bronze",
+      "description": "Paiste casts their own alloy in-house, even for their CuSn8 Paiste Alloy series. Each blank is individually cast, hammered, and lathed. Paiste's strict quality-control process means each cymbal must fall within tight tolerances before leaving the factory. This is what gives Paiste cymbals their famous consistency — two examples of the same model will sound almost identical."
+    },
+    "handHammered": {
+      "name": "Hand Hammered (Formula 602)",
+      "description": "Formula 602 cymbals are hand-hammered by skilled craftspeople after casting. The uneven hammer patterns introduce subtle irregularities in the bronze surface, creating the complex, warm overtone character that defines the 602 line. Each cymbal is unique."
+    }
+  },
+
+  "cymbalLines": [
+
+    {
+      "id": "formula602",
+      "name": "Formula 602",
+      "tier": "flagship",
+      "target": "Elite professional — jazz, orchestral, classical, studio, acoustic",
+      "madeIn": "Nottwil, Switzerland",
+      "alloy": "Formula 602 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Paiste's crown jewel. Warm, complex, and rich — the Formula 602 is to Paiste what the K Zildjian is to Zildjian. Deeply musical and nuanced with long, complex sustain and an extremely even frequency response. The 602 line has been the choice of jazz, orchestral, and studio musicians for decades. Made in extremely small batches with strict quality control.",
+      "notes": "Developed in the 1950s and continuously refined since. Roy Haynes, Elvin Jones, Jack DeJohnette, Bill Bruford. The 602 Medium Ride is considered one of the finest rides ever made. These cymbals are prized for their consistency AND musical depth — rare in a single instrument.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Formula 602 13\" Hi-Hats", "variant": "Standard", "tone": "Dark, warm, and nuanced. Complex B20-equivalent character in a tight, responsive package.", "msrp": 549 },
+        { "id": "hh-14", "size": 14, "model": "Formula 602 14\" Medium Hi-Hats", "variant": "Medium", "tone": "The flagship 602 hi-hat. Extremely even, musical, and complex. Unmatched tonal consistency.", "msrp": 649, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Formula 602 15\" Hi-Hats", "variant": "Standard", "tone": "Fuller, richer 602 hi-hat. For bigger ensembles and louder acoustic settings.", "msrp": 749 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Formula 602 20\" Medium Ride", "variant": "Medium", "tone": "Warm, defined, and complex. Beautiful stick attack and full bell. Moderate wash. One of the finest rides available.", "msrp": 699 },
+        { "id": "ride-22", "size": 22, "model": "Formula 602 22\" Medium Ride", "variant": "Medium", "tone": "Paiste's benchmark ride. Full, warm, complex — outstanding bell voice. The choice of elite jazz and orchestral players.", "msrp": 799, "flagship": true },
+        { "id": "ride-22-flat", "size": 22, "model": "Formula 602 22\" Flat Ride", "variant": "Flat", "tone": "No bell, no wash. Pure articulation and dry stick definition. For players who want a completely dry ride.", "msrp": 769 }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Formula 602 16\" Crash", "variant": "Standard", "tone": "Warm, complex, controlled crash. Musical and refined — nothing abrupt about it.", "msrp": 479 },
+        { "id": "crash-18", "size": 18, "model": "Formula 602 18\" Crash", "variant": "Standard", "tone": "Fuller, richer crash. More body and projection while retaining 602 warmth.", "msrp": 569, "flagship": true }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Formula 602 10\" Splash", "variant": "Standard", "tone": "Warm, musical splash. Formula 602 character in miniature — refined and nuanced.", "msrp": 249 },
+        { "id": "splash-12", "size": 12, "model": "Formula 602 12\" Splash", "variant": "Standard", "tone": "Slightly fuller. Still warm and complex.", "msrp": 289 }
+      ],
+      "chinas": [
+        { "id": "china-16", "size": 16, "model": "Formula 602 16\" China", "variant": "Standard", "tone": "Refined china — warm and complex rather than harsh and cutting. Musical trash.", "msrp": 469 }
+      ]
+    },
+
+    {
+      "id": "signature",
+      "name": "Signature",
+      "tier": "professional",
+      "target": "Modern professional — rock, fusion, pop, studio, worship",
+      "madeIn": "Nottwil, Switzerland",
+      "alloy": "Signature Bronze",
+      "manufacturing": "cast",
+      "finish": "Traditional",
+      "toneProfile": "Paiste's modern professional flagship. Cast Signature Bronze with bright, focused attack and controlled sustain. Less dark and complex than Formula 602 but with outstanding definition, consistency, and punch. The Signature series sits squarely in modern professional territory — polished enough for studio work, cutting enough for loud live stages.",
+      "notes": "Developed in the 1990s as Paiste's answer to the demand for brighter, more modern professional cymbals. Pete Townshend, Stewart Copeland, Abe Cunningham. Paiste's quality consistency shines in this series — two Signature cymbals of the same model will be nearly identical in sound.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Signature 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, focused, and cutting. Defined chick. Fast response.", "msrp": 399 },
+        { "id": "hh-14", "size": 14, "model": "Signature 14\" Medium Hi-Hats", "variant": "Medium", "tone": "Paiste's premier modern hi-hat. Bright, punchy, and defined. Outstanding consistency.", "msrp": 479, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Signature 15\" Hi-Hats", "variant": "Standard", "tone": "Fuller, louder modern hi-hat. More body for loud rock and large ensembles.", "msrp": 579 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Signature 20\" Medium Ride", "variant": "Medium", "tone": "Bright, focused stick attack. Good bell definition. Moderate wash. Modern and versatile.", "msrp": 499 },
+        { "id": "ride-22", "size": 22, "model": "Signature 22\" Medium Ride", "variant": "Medium", "tone": "Full, bright, punchy ride. Excellent bell. The core professional ride for modern styles.", "msrp": 599, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Signature 16\" Crash", "variant": "Standard", "tone": "Bright, fast, and cutting. Clean attack and quick decay.", "msrp": 319 },
+        { "id": "crash-18", "size": 18, "model": "Signature 18\" Crash", "variant": "Standard", "tone": "Bigger, louder Signature crash. Full projection and volume.", "msrp": 379, "flagship": true },
+        { "id": "crash-20", "size": 20, "model": "Signature 20\" Crash", "variant": "Standard", "tone": "Large crash with great volume. For loud live applications.", "msrp": 439 }
+      ],
+      "splashes": [
+        { "id": "splash-8", "size": 8, "model": "Signature 8\" Splash", "variant": "Standard", "tone": "Bright, cutting miniature splash. Fast and punchy.", "msrp": 199 },
+        { "id": "splash-10", "size": 10, "model": "Signature 10\" Splash", "variant": "Standard", "tone": "Bright, focused splash. Quick response, strong attack.", "msrp": 239 },
+        { "id": "splash-12", "size": 12, "model": "Signature 12\" Splash", "variant": "Standard", "tone": "Larger splash territory — more body while retaining the Signature brightness.", "msrp": 279 }
+      ],
+      "chinas": [
+        { "id": "china-16", "size": 16, "model": "Signature 16\" China", "variant": "Standard", "tone": "Bright, cutting china. Fast attack, powerful trash effect.", "msrp": 369 },
+        { "id": "china-18", "size": 18, "model": "Signature 18\" China", "variant": "Standard", "tone": "Louder, more aggressive china. Strong projection for rock and pop.", "msrp": 439 }
+      ]
+    },
+
+    {
+      "id": "2002",
+      "name": "2002",
+      "tier": "professional",
+      "target": "Classic rock, hard rock, pop, R&B — iconic large-ensemble sound",
+      "madeIn": "Nottwil, Switzerland",
+      "alloy": "Paiste Alloy (CuSn8)",
+      "manufacturing": "cast",
+      "finish": "Brilliant",
+      "toneProfile": "Introduced in 1971, the 2002 is one of the most iconic cymbal series in history. Cast CuSn8 Paiste Alloy with a brilliant finish. Bright, full, and cutting — these cymbals defined the sound of rock drumming in the 1970s and beyond. Very even frequency response with a strong fundamental and controlled but substantial wash. The 2002 Medium Ride is the standard reference point for a 'rock ride'.",
+      "notes": "John Bonham used 2002 cymbals throughout his career. Ringo Starr, Phil Collins, Neil Peart, Roger Taylor. The brilliance of the 2002 line is Paiste's CuSn8 casting process — they extract far more complexity from this alloy than competitors. These cymbals project powerfully in large rooms and on recordings. The 2002 line has been in continuous production for over 50 years.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "2002 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, cutting, defined chick. Characteristic 2002 brilliance in a compact format.", "msrp": 329 },
+        { "id": "hh-14", "size": 14, "model": "2002 14\" Hi-Hats", "variant": "Standard", "tone": "The iconic rock hi-hat. Bright, punchy, defined. Cuts through any mix. The hi-hat Bonham used.", "msrp": 379, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "2002 15\" Hi-Hats", "variant": "Standard", "tone": "Bigger, fuller 2002 hi-hat. More body and deeper chick for louder settings.", "msrp": 469 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "2002 20\" Medium Ride", "variant": "Medium", "tone": "The standard rock ride. Bright, focused ping. Strong bell. Controlled wash. Extreme consistency.", "msrp": 399 },
+        { "id": "ride-22", "size": 22, "model": "2002 22\" Medium Ride", "variant": "Medium", "tone": "Larger, fuller 2002 ride. The definitive rock ride of the 1970s. Full, bright, cutting. Ringo, Bonham.", "msrp": 469, "flagship": true },
+        { "id": "ride-24", "size": 24, "model": "2002 24\" Medium Ride", "variant": "Medium", "tone": "Maximum projection. Very loud, very full, very defined. For the biggest stages and loudest bands.", "msrp": 549 }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "2002 16\" Medium Crash", "variant": "Medium", "tone": "Bright, full, classic crash. Strong attack and medium sustain. The 2002 crash character perfectly.", "msrp": 299 },
+        { "id": "crash-18", "size": 18, "model": "2002 18\" Medium Crash", "variant": "Medium", "tone": "Bigger, louder 2002 crash. Full projection and classic rock character.", "msrp": 349, "flagship": true },
+        { "id": "crash-20", "size": 20, "model": "2002 20\" Medium Crash", "variant": "Medium", "tone": "Large crash with massive projection. Doubles as a crash-ride in loud settings.", "msrp": 399 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "2002 10\" Splash", "variant": "Standard", "tone": "Bright, cutting, fast splash. Classic 2002 character in a small accent piece.", "msrp": 199 },
+        { "id": "splash-12", "size": 12, "model": "2002 12\" Splash", "variant": "Standard", "tone": "Slightly larger splash with more body. Full 2002 projection.", "msrp": 229 }
+      ],
+      "chinas": [
+        { "id": "china-16", "size": 16, "model": "2002 16\" China", "variant": "Standard", "tone": "Bright, cutting china. Classic rock trash sound with 2002 brilliance.", "msrp": 329 },
+        { "id": "china-18", "size": 18, "model": "2002 18\" China", "variant": "Standard", "tone": "Bigger, louder rock china. Full projection and classic character.", "msrp": 379 }
+      ]
+    },
+
+    {
+      "id": "rude",
+      "name": "RUDE",
+      "tier": "professional",
+      "target": "Hard rock, heavy metal, punk, loud outdoor stages",
+      "madeIn": "Nottwil, Switzerland",
+      "alloy": "Paiste Alloy (CuSn8)",
+      "manufacturing": "cast",
+      "finish": "Natural",
+      "toneProfile": "The loudest, most aggressive cymbals Paiste makes. Very heavy gauges with a raw, powerful character designed to cut through the most extreme stage volumes. Bright and piercing — not subtle in any way. Made for metal and hard rock drummers who need maximum volume and penetration. The RUDE Crash/Ride is famous for being played as both a crash and a ride simultaneously.",
+      "notes": "Cozy Powell, Carmine Appice, Aynsley Dunbar. Introduced in 1979 for high-volume hard rock. The RUDE series is built like a tank — very thick gauges that can withstand aggressive playing. Not recommended for sensitive acoustic contexts.",
+      "hiHats": [
+        { "id": "hh-14", "size": 14, "model": "RUDE 14\" Hi-Hats", "variant": "Standard", "tone": "Heavy, loud, and cutting. Very thick gauge — designed for maximum volume. No subtlety.", "msrp": 399 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "RUDE 20\" Ride", "variant": "Standard", "tone": "Very loud, very focused. Heavy gauge ride with maximum projection and definition.", "msrp": 429 },
+        { "id": "ride-22-cr", "size": 22, "model": "RUDE 22\" Crash/Ride", "variant": "Crash/Ride", "tone": "The RUDE icon. Used as both a crash and a ride. Very heavy gauge — almost indestructible. Maximum volume.", "msrp": 499, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "RUDE 16\" Crash", "variant": "Standard", "tone": "Very loud, aggressive crash. Heavy gauge. Maximum power and projection.", "msrp": 289 },
+        { "id": "crash-18", "size": 18, "model": "RUDE 18\" Crash", "variant": "Standard", "tone": "Bigger, louder RUDE crash. For the most extreme stage volumes.", "msrp": 339, "flagship": true },
+        { "id": "crash-20", "size": 20, "model": "RUDE 20\" Crash", "variant": "Standard", "tone": "Maximum-volume crash. Used in situations where ordinary crashes just don't cut through.", "msrp": 399 }
+      ],
+      "splashes": [],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "RUDE 18\" China", "variant": "Standard", "tone": "Loud, aggressive china for metal and hard rock. Heavy gauge, maximum projection.", "msrp": 359 }
+      ]
+    },
+
+    {
+      "id": "pst7",
+      "name": "PST 7",
+      "tier": "intermediate",
+      "target": "Intermediate players, gigging on a budget, practice venues",
+      "madeIn": "Lucerne, Switzerland",
+      "alloy": "Paiste Alloy (CuSn8)",
+      "manufacturing": "cast",
+      "finish": "Natural",
+      "toneProfile": "Paiste's most accessible cast-alloy line. Made with CuSn8 Paiste Alloy, cast (not sheet) for more complexity than typical entry-level options. Bright, consistent, and well-made. Not as nuanced as the 2002 or Formula 602 lines, but with noticeably more character than B8 sheet cymbals from competitors. Outstanding value at the intermediate price point.",
+      "notes": "The PST 7 is considered one of the best values in the intermediate cymbal market. Paiste's quality-control standards apply even at this price tier. Common in schools, rehearsal studios, and entry-level gigging kits.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "PST 7 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, focused, and consistent. Great value for the price.", "msrp": 149 },
+        { "id": "hh-14", "size": 14, "model": "PST 7 14\" Hi-Hats", "variant": "Standard", "tone": "The PST 7 flagship hi-hat. Bright, punchy, and reliable. An outstanding intermediate option.", "msrp": 179, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "PST 7 20\" Ride", "variant": "Standard", "tone": "Bright, defined ride with good bell. Reliable and consistent.", "msrp": 189 },
+        { "id": "ride-22", "size": 22, "model": "PST 7 22\" Ride", "variant": "Standard", "tone": "Larger, fuller ride. More projection and volume.", "msrp": 229, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "PST 7 16\" Crash", "variant": "Standard", "tone": "Bright, fast, and reliable crash. Great value.", "msrp": 119 },
+        { "id": "crash-18", "size": 18, "model": "PST 7 18\" Crash", "variant": "Standard", "tone": "Larger PST 7 crash with more body and volume.", "msrp": 149 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "PST 7 10\" Splash", "variant": "Standard", "tone": "Bright, quick, and reliable. Good value splash.", "msrp": 79 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "PST 7 18\" China", "variant": "Standard", "tone": "Bright china with decent projection. Reliable for practice and low-budget gigging.", "msrp": 149 }
+      ]
+    }
+
+  ]
+}

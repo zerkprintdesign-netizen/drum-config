@@ -1,0 +1,617 @@
+{
+  "_meta": {
+    "brand": "DW (Drum Workshop)",
+    "founded": 1972,
+    "hq": "Oxnard, California, USA",
+    "website": "https://www.dwdrums.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "keyPerson": "John Good — 'The Wood Whisperer', Director of Shell Manufacturing"
+  },
+
+  "shellTechnology": {
+    "grainOrientations": {
+      "VLT":  { "name": "Vertical Low Timbre",              "description": "All plies cut vertically. Reduces tension on shell, provides low-end punch with maximum resonance and attack. Standard on Collector's Series smaller toms.", "plyPattern": "V·V·V·V·V·V" },
+      "HVLT": { "name": "Horizontal Vertical Low Timbre",    "description": "Horizontal outer ply, all remaining plies vertical. Classic maple tone and punch with healthy resonance. Used on Design Series (8-ply) and select Collector's sizes.", "plyPattern": "H·V·V·V·V·V·V·H" },
+      "HVX":  { "name": "Horizontal Vertical X-ply",         "description": "Horizontal, vertical, and diagonal (X) plies combined. Lowers fundamental pitch for maximum punch, warmth and resonance. Standard on Performance Series.", "plyPattern": "H·V·X·V·X·V·X·H" },
+      "VLX":  { "name": "Vertical Low Timbre X-ply",         "description": "Vertical and diagonal (X) plies. Used on larger sizes (16\"–18\" toms and 22\"+ bass drums) in SSC configurations for deeper fundamentals.", "plyPattern": "V·X·V·X·V·X·V" },
+      "XShell":{ "name": "X-Shell (all diagonal)",           "description": "All plies at diagonal orientation. Used on 8\" and 14\"–15\" toms in SSC for a specific resonant character.", "plyPattern": "X·X·X·X·X·X" }
+    },
+    "SSC": {
+      "name": "Specialized Shell Configuration",
+      "description": "John Good's recommended shell configuration for Collector's Series. Each drum size receives the optimal grain orientation formula for that size. Results in a kit where all drums are tonally balanced and harmonious.",
+      "sizeRecommendations": {
+        "8\"":        "X-Shell",
+        "10\"–13\"":  "VLT",
+        "14\"–15\"":  "X-Shell",
+        "16\"–18\"":  "VLX",
+        "22\"+BD":    "VLX+",
+        "Snare":      "11-ply VLT"
+      },
+      "note": "SSC is Maple only. Custom orders can specify any single orientation for all shells."
+    },
+    "bearingEdges": {
+      "45deg_toms":   "45° edge — provides sustain and tonality from toms",
+      "60deg_bd_sd":  "60° back-cut edge — provides depth and punch from bass drum and snare"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "design",
+      "name": "Design Series",
+      "tier": "intermediate",
+      "target": "Aspiring professional / discerning gigging drummer",
+      "madeIn": "USA (Oxnard, California)",
+      "shellConstruction": {
+        "toms":   { "material": "100% N. American Hard Rock Maple", "plies": 8,  "grainTech": "HVLT", "plyThickness": "1/32\"" },
+        "snare":  { "material": "100% N. American Hard Rock Maple", "plies": 10, "grainTech": "HVLT" },
+        "bearingEdge": { "toms": "45°", "bd_sd": "60°" }
+      },
+      "hardware": {
+        "lugs":       "Mini-Turret Lug (low-mass)",
+        "hoops":      "Triple-flange",
+        "tomMount":   "STM Suspension Tom Mount (US Patent #5520083)",
+        "tuning":     "True-Pitch® tension rods (5mm thread — ~20% finer than industry standard)",
+        "snareMech":  "MAG (Magnetic Assisted Gear) throw-off",
+        "bdClaws":    "Low-mass die-cast claw hooks",
+        "finish":     "UV-cured lacquer or satin finishes",
+        "hwColor":    "Chrome only"
+      },
+      "finishes": [
+        { "id":"steel_grey_sml",  "name":"Steel Grey Satin Metallic Lacquer",  "hex":"#6A6A72", "type":"satin_lacquer" },
+        { "id":"titanium_sml",    "name":"Titanium Satin Metallic Lacquer",    "hex":"#7A8088", "type":"satin_lacquer" },
+        { "id":"black_satin",     "name":"Black Satin Lacquer",                "hex":"#1C1C1C", "type":"satin_lacquer" },
+        { "id":"white_marine",    "name":"White Marine FinishPly",             "hex":"#E8E8E8", "type":"finishply"    },
+        { "id":"blk_diamond",     "name":"Black Diamond FinishPly",            "hex":"#1A1A1A", "type":"finishply"    },
+        { "id":"gold_sparkle",    "name":"Gold Sparkle FinishPly",             "hex":"#C8A832", "type":"sparkle"      },
+        { "id":"chr_shadow",      "name":"Chrome Shadow FinishPly",            "hex":"#5A5A62", "type":"finishply"    }
+      ],
+      "shellPacks": [
+        { "sku":"DDLM214XX",  "config":"4pc",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":16,"h":14}], "snare":[] }, "msrp":1799 },
+        { "sku":"DDLM205XX",  "config":"5pc",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":14,"h":14},{"d":16,"h":16}], "snare":[] }, "msrp":1999 }
+      ],
+      "toneProfile": "Warm maple punch and healthy resonance. Full tonal spectrum for virtually every style.",
+      "notes": "Design Series raised the bar for production drums by bringing DW Custom Shop technology to a wider audience. Silver/white badge, Remo Suede outline logo heads."
+    },
+
+    {
+      "id": "performance",
+      "name": "Performance Series",
+      "tier": "professional",
+      "target": "Working touring professional",
+      "madeIn": "USA (Oxnard, California)",
+      "shellConstruction": {
+        "maple": { "material": "100% N. American Hard Rock Maple", "plies": 8, "grainTech": "HVX", "reinforcementHoops": false },
+        "birch": { "material": "100% N. American Heartwood Birch",  "plies": 8, "grainTech": "HVX", "reinforcementHoops": false },
+        "bearingEdge": { "toms": "45°", "bd_sd": "60°" }
+      },
+      "hardware": {
+        "lugs":       "Quarter Turret Lug",
+        "hoops":      "Graduated hoops",
+        "tomMount":   "STM Suspension Tom Mount (US Patent #5520083)",
+        "tuning":     "True-Pitch® tension rods",
+        "snareMech":  "MAG throw-off",
+        "bdClaws":    "Low-mass die-cast claw hooks",
+        "hwColor":    "Chrome only"
+      },
+      "finishes": [
+        { "id":"tobacco_satin_oil",  "name":"Tobacco Satin Oil",       "hex":"#4A2E18", "type":"satin_oil"  },
+        { "id":"satin_natural",      "name":"Satin Natural",           "hex":"#C49060", "type":"satin_oil"  },
+        { "id":"blk_ice_fp",         "name":"Black Ice FinishPly",     "hex":"#1A1A22", "type":"finishply"  },
+        { "id":"pewter_sparkle",     "name":"Pewter Sparkle FinishPly","hex":"#686878", "type":"sparkle"    },
+        { "id":"gold_sparkle_fp",    "name":"Gold Sparkle FinishPly",  "hex":"#C8A832", "type":"sparkle"    },
+        { "id":"white_marine_fp",    "name":"White Marine FinishPly",  "hex":"#E8E8E8", "type":"finishply"  },
+        { "id":"broken_glass",       "name":"Broken Glass FinishPly",  "hex":"#9098A0", "type":"finishply"  },
+        { "id":"chr_shadow_fp",      "name":"Chrome Shadow FinishPly", "hex":"#5A5A62", "type":"finishply"  }
+      ],
+      "shellPacks": [
+        { "sku":"PCP2213",    "config":"3pc",  "sizes":{ "bassDrum":[{"d":22,"h":14}], "toms":[{"d":13,"h":9}],  "floorToms":[{"d":16,"h":16}], "snare":[] },  "msrp":1999 },
+        { "sku":"PCP2214",    "config":"4pc",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":16,"h":16}], "snare":[] }, "msrp":2599 },
+        { "sku":"PCP2215",    "config":"5pc",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":14,"h":14},{"d":16,"h":16}], "snare":[] }, "msrp":2999 },
+        { "sku":"PCP2216",    "config":"6pc",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":8,"h":8},{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":14,"h":14},{"d":16,"h":16}], "snare":[] }, "msrp":3499 }
+      ],
+      "toneProfile": "HVX delivers low, punchy fundamental with ample resonance and projection — perfectly suited for live stages. Maple is warm and bright; Birch is tight and focused.",
+      "notes": "Both Maple and Birch versions available. Heads by Remo USA, DW-branded."
+    },
+
+    {
+      "id": "collectors",
+      "name": "Collector's Series",
+      "tier": "custom_flagship",
+      "target": "Elite professional / studio artist",
+      "madeIn": "USA — California Custom Shop, Oxnard",
+      "shellConstruction": {
+        "pureWoods": ["Pure Maple (9-ply, SSC)", "Heartwood Birch (7-ply)", "Rotary-Cut Cherry (7-ply)"],
+        "hybrids":   ["Maple & Mahogany", "Cherry & Mahogany", "Maple & Gum (Jazz Series)", "Poplar & Maple (Classics Series)", "Bamboo & Birch (Eco-X)"],
+        "exotics":   ["Aircraft-grade Aluminum + Maple (hybrid)", "Purpleheart", "Padauk", "Monkey Pod", "Quilted Maple outer veneer", "African Chechen outer veneer"],
+        "SSC":       "Standard on Maple kits — each drum size gets the optimal grain orientation",
+        "bearingEdge": { "toms": "45°", "bd_sd": "60°" }
+      },
+      "hardware": {
+        "lugs":        "Turret Lug (full-size iconic circular design) — distributes tension to prevent warping",
+        "hoops":       "True Hoop™ (graduated, precision-crafted) — standard on Collector's Series",
+        "tomMount":    "STM Suspension Tom Mount",
+        "tuning":      "True-Pitch® tension rods",
+        "snareMech":   "MAG throw-off with 3-position butt plate",
+        "hwColors":    ["Chrome", "Black Nickel", "Gold", "Satin Black", "Copper"],
+        "warranty":    "2 years (shells and finishes)"
+      },
+      "finishCategories": {
+        "FinishPly": {
+          "description": "Durable PVC laminate wraps in solid, sparkle, or decorative patterns. Over 50 options available.",
+          "examples": [
+            { "id":"blk_ice",       "name":"Black Ice",              "hex":"#1A1A22", "type":"finishply"  },
+            { "id":"purple_glass",  "name":"Purple Glass",           "hex":"#4A2060", "type":"finishply"  },
+            { "id":"broken_glass",  "name":"Broken Glass",           "hex":"#9098A8", "type":"finishply"  },
+            { "id":"lavender_glitz","name":"Lavender Glitz Lacquer", "hex":"#9480B8", "type":"sparkle"    },
+            { "id":"white_marine",  "name":"White Marine",           "hex":"#E8E8E8", "type":"finishply"  },
+            { "id":"gold_mist",     "name":"Gold Mist Sparkle",      "hex":"#C8A832", "type":"sparkle"    }
+          ]
+        },
+        "Lacquer": {
+          "description": "Hand-sprayed lacquer finishes — gloss, satin, or burst. Custom colours available.",
+          "examples": [
+            { "id":"nat_gloss",     "name":"Natural Gloss Lacquer",       "hex":"#C49060", "type":"lacquer"  },
+            { "id":"blk_gloss",     "name":"Black Gloss Lacquer",         "hex":"#181818", "type":"lacquer"  },
+            { "id":"regal_blue",    "name":"Satin Regal Blue",            "hex":"#2A3A6C", "type":"satin_lacquer" },
+            { "id":"tobacco_burst", "name":"Tobacco Burst",               "hex":"#4A2810", "type":"burst"    },
+            { "id":"cherry_burst",  "name":"Cherry Burst",                "hex":"#6A1808", "type":"burst"    }
+          ]
+        },
+        "SatinOil": {
+          "description": "Penetrating oil finish. Maximises resonance by leaving shell largely uncoated. Shows raw wood beauty.",
+          "examples": [
+            { "id":"tobacco_oil",   "name":"Tobacco Satin Oil",     "hex":"#4A2818", "type":"satin_oil" },
+            { "id":"natural_oil",   "name":"Natural Satin Oil",     "hex":"#C49060", "type":"satin_oil" }
+          ]
+        },
+        "Exotic": {
+          "description": "Rare wood veneers hand-applied over shell. Each kit is unique. Prices vary significantly.",
+          "examples": [
+            { "id":"quilted_maple", "name":"Quilted Maple",           "hex":"#B87840", "type":"exotic_veneer" },
+            { "id":"chechen",       "name":"African Chechen",         "hex":"#6A3818", "type":"exotic_veneer" },
+            { "id":"padauk",        "name":"Padauk",                  "hex":"#A83020", "type":"exotic_veneer" },
+            { "id":"purpleheart",   "name":"Purpleheart",             "hex":"#6A2870", "type":"exotic_veneer" }
+          ]
+        }
+      },
+      "shellPacks": [
+        { "sku":"DRKT43C",  "config":"3pc Custom — 22\" BD",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":12,"h":9}], "floorToms":[{"d":16,"h":16}], "snare":[] }, "note":"Entry config", "msrp_from":3499 },
+        { "sku":"DRKT44C",  "config":"4pc Custom — 22\" BD",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":16,"h":16}], "snare":[] }, "note":"Most popular", "msrp_from":4499 },
+        { "sku":"DRKT55C",  "config":"5pc Custom — 22\" BD",  "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":14,"h":14},{"d":16,"h":16}], "snare":[] }, "msrp_from":5499 },
+        { "sku":"DRKT24C",  "config":"4pc Custom — 24\" BD",  "sizes":{ "bassDrum":[{"d":24,"h":18}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":16,"h":16}], "snare":[] }, "note":"24\" kick available", "msrp_from":5999 },
+        { "sku":"DRKT67C",  "config":"7pc Custom — Full",     "sizes":{ "bassDrum":[{"d":22,"h":18}], "toms":[{"d":8,"h":8},{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":14,"h":14},{"d":16,"h":16}], "snare":[{"d":14,"h":6.5}] }, "msrp_from":7499 }
+      ],
+      "specialSubSeries": [
+        { "id":"jazz_series",      "name":"Jazz Series",         "shell":"Maple & Gum hybrid, 7-ply",   "tone":"Warm, refined. Bebop to fusion. Live and studio balanced." },
+        { "id":"classics_series",  "name":"Classics Series",     "shell":"Poplar & Maple hybrid",       "tone":"Vintage qualities, focused tonality in 7-ply." },
+        { "id":"alum_maple",       "name":"Aluminum + Maple",    "shell":"Aircraft-grade Al + N.A. Maple","tone":"Enhanced attack and articulation. Big band-era tone meets modern shell." },
+        { "id":"mahogany_maple",   "name":"Maple & Mahogany",    "shell":"Maple/Mahogany hybrid, 7-ply","tone":"Maple warmth + Mahogany darkness. Deeper, richer character." },
+        { "id":"pure_cherry",      "name":"Pure Rotary-Cut Cherry","shell":"Cherry, 7-ply rotary cut","tone":"Balanced mid-range, naturally musical. Beloved by jazz and fusion players." }
+      ],
+      "toneProfile": "The definitive DW sound. Low fundamental, signature punch, warmth, and maximum resonance. Every drum is hand-tuned by John Good's team before shipment.",
+      "notes": "Fully custom-order. Shell size, wood type, grain orientation, finish, hardware colour, snare wire type — every element is specified by the buyer. Lead time: 8–16 weeks. Made one drum at a time."
+    },
+
+    {
+      "id": "dwe",
+      "name": "DWe (Acoustic/Electronic Hybrid)",
+      "tier": "specialist",
+      "target": "Multi-use drummer — studio, live, practice, content creation",
+      "madeIn": "USA (Oxnard, California)",
+      "shellConstruction": {
+        "material": "100% N. American Hard Rock Maple",
+        "plies": 9,
+        "grainTech": "VLT (333 configuration)",
+        "description": "Mylar resonant head installed for subtle acoustic tone when played electronically. Fully convertible to standard acoustic."
+      },
+      "electronics": {
+        "system":    "DrumLink™ — proprietary wireless technology",
+        "zones":     "Up to 10 zones per drum, 16 velocity layers",
+        "hub":       "DrumLink USB hub (low-latency wireless → MIDI + audio interface)",
+        "software":  "DW Soundworks — included, plus third-party DAW/module compatible",
+        "crossStick":"Pressure-sensing cross-stick detection",
+        "pitchBend": "Pitch bend capability on shells",
+        "throwOff":  "digiMAG snare throw-off"
+      },
+      "hardware": {
+        "lugs":     "Graduated hoops + STM mounts",
+        "tomMount": "STM Suspension Tom Mount"
+      },
+      "finishes": [
+        { "id":"midnight_blue",  "name":"Midnight Blue Metallic",   "hex":"#1A2848", "type":"metallic" },
+        { "id":"blk_satin_dwe",  "name":"Satin Black",              "hex":"#1C1C1C", "type":"satin_lacquer" },
+        { "id":"nat_maple_dwe",  "name":"Natural Maple",            "hex":"#C49060", "type":"natural" }
+      ],
+      "shellPacks": [
+        { "sku":"DEKTSHELLPACK4", "config":"4pc",  "sizes":{ "bassDrum":[{"d":20,"h":14}], "toms":[{"d":12,"h":9}], "floorToms":[{"d":14,"h":12}], "snare":[{"d":14,"h":5}] }, "includes":["DrumLink hub","DW Soundworks software"], "msrp":3999 },
+        { "sku":"DEKTLC05",       "config":"5pc",  "sizes":{ "bassDrum":[{"d":20,"h":14}], "toms":[{"d":10,"h":8},{"d":12,"h":9}], "floorToms":[{"d":14,"h":12}], "snare":[{"d":14,"h":5}] }, "includes":["DrumLink hub","DW Soundworks software","Audio interface"], "msrp":4999 }
+      ],
+      "toneProfile": "Boutique-quality 100% Maple acoustic kit that can instantly become a full wireless electronic kit. No cables required.",
+      "notes": "First-ever acoustic/electronic convertible kit with wireless technology. Compatible with Roland V-Cymbals and V-Drums modules."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Collector's Series — Wood",
+      "madeIn": "California Custom Shop",
+      "strainer": "MAG throw-off (Magnetic Assisted Gear)",
+      "buttPlate": "3-position",
+      "hoops": "3.0mm triple-flanged True Hoops",
+      "tuning": "True-Pitch tension rods",
+      "hwColors": ["Chrome", "Black Nickel", "Gold", "Satin Black", "Copper"],
+      "models": [
+        { "id":"cs_maple_655",   "material":"Maple SSC",      "d":14, "h":6.5, "plies":11, "tone":"Rich, full, punchy. John Good's benchmark snare tone.",                           "hex":"#C49060", "msrp_from":699  },
+        { "id":"cs_maple_855",   "material":"Maple SSC",      "d":14, "h":8.0, "plies":11, "tone":"Deep power snare. Huge crack and projection.",                                    "hex":"#C49060", "msrp_from":749  },
+        { "id":"cs_birch_655",   "material":"Heartwood Birch","d":14, "h":6.5, "plies":7,  "tone":"Quick attack, tight decay, focused. Studio session favourite.",                    "hex":"#B8784A", "msrp_from":699  },
+        { "id":"cs_cherry_655",  "material":"Cherry",         "d":14, "h":6.5, "plies":7,  "tone":"Balanced mid-range warmth. Musical, expressive.",                                  "hex":"#8C3818", "msrp_from":749  },
+        { "id":"cs_purpleheart", "material":"Purpleheart",    "d":14, "h":8.0, "plies":7,  "tone":"Dense tone, strong fundamental. Named for its purple heartwood colour.",           "hex":"#6A2870", "msrp_from":999  },
+        { "id":"cs_maple_alum",  "material":"Maple + Aluminum","d":14,"h":6.5, "note":"Hybrid — aircraft-grade aluminum ring inside maple shell", "tone":"Attack and articulation of metal with warmth of wood.", "hex":"#B0B0B8", "msrp_from":1295 },
+        { "id":"cs_carbon_fiber","material":"Carbon Fiber",   "d":14, "h":6.5, "tone":"Stealthy, dry, precise. Extremely light. Black Nickel hardware standard.",                     "hex":"#202020", "msrp_from":1499 }
+      ]
+    },
+
+    {
+      "series": "Collector's Series — Metal",
+      "madeIn": "California Custom Shop",
+      "shellThickness_mm": 1.0,
+      "strainer": "MAG throw-off",
+      "buttPlate": "3-position",
+      "hoops": "3.0mm triple-flanged",
+      "tuning": "True-Pitch tension rods",
+      "hwColors": ["Chrome", "Black Nickel", "Gold", "Satin Black", "Copper"],
+      "models": [
+        { "id":"cs_steel_655",      "material":"Stainless Steel",  "d":14, "h":6.5, "tone":"Bright, cutting, explosive. Maximum projection.",                                      "hex":"#A8A8B0", "msrp":649  },
+        { "id":"cs_brass_655",      "material":"Brass",            "d":14, "h":6.5, "tone":"Full-bodied, warm crack. Darker and richer than steel.",                               "hex":"#C0952A", "msrp":699  },
+        { "id":"cs_brass_800",      "material":"Brass",            "d":14, "h":8.0, "tone":"Deep brass power. Huge warm crack.",                                                    "hex":"#C0952A", "msrp":749  },
+        { "id":"cs_brass_satin_blk","material":"Brass (Satin Black over Brass)", "d":14, "h":6.5, "tone":"Satin black coating. Same brass tone, stealth look.",                   "hex":"#2A2218", "msrp":749  },
+        { "id":"cs_alum_1355",      "material":"Aluminum",         "d":13, "h":5.5, "tone":"Dry, focused, woody-warm for metal. Fast attack. Great as side snare.",                "hex":"#B8B8C0", "msrp":599  },
+        { "id":"cs_brass_satin_655","material":"Brass (Satin Black/Copper hw)", "d":14, "h":6.5, "tone":"Copper hardware over black brass body — striking aesthetics.",             "hex":"#2A2218", "msrp":799  },
+        { "id":"cs_titanium_655",   "material":"Titanium",         "d":14, "h":6.5, "tone":"Extreme projection, very bright and cutting. Harder and lighter than steel.",           "hex":"#9898A8", "msrp":1299 }
+      ]
+    },
+
+    {
+      "series": "Performance Series — Wood",
+      "madeIn": "USA (Oxnard)",
+      "strainer": "MAG throw-off",
+      "hoops": "Graduated hoops",
+      "tuning": "True-Pitch tension rods",
+      "hwColors": ["Chrome"],
+      "models": [
+        { "id":"perf_maple_655_sn",    "material":"Maple HVX", "d":14, "h":6.5, "tone":"Classic HVX punch. Warm, powerful, versatile.",      "hex":"#C49060", "msrp":449 },
+        { "id":"perf_maple_655_bg",    "material":"Maple HVX", "d":14, "h":6.5, "finish":"Broken Glass FinishPly", "tone":"As above, limited edition finish.", "hex":"#9098A0", "msrp":499 },
+        { "id":"perf_birch_655",       "material":"Birch HVX", "d":14, "h":6.5, "tone":"Quick, tight, focused. Studio favourite at this price.", "hex":"#B8784A", "msrp":449 }
+      ]
+    },
+
+    {
+      "series": "Design Series — Wood & Metal",
+      "madeIn": "USA (Oxnard)",
+      "strainer": "MAG throw-off",
+      "hoops": "Triple-flange",
+      "tuning": "True-Pitch tension rods",
+      "hwColors": ["Chrome"],
+      "models": [
+        { "id":"des_maple_600",    "material":"Maple HVLT 10-ply", "d":14, "h":6.0, "tone":"Tobacco Burst. Warm and punchy. Great introductory DW snare.",  "hex":"#4A2810", "msrp":399 },
+        { "id":"des_maple_700",    "material":"Maple HVLT 10-ply", "d":14, "h":7.0, "finish":"Titanium Satin Lacquer — Limited Ed.", "tone":"Deeper maple character.", "hex":"#7A8088", "msrp":499 },
+        { "id":"des_brass_655",    "material":"Brass 1mm",         "d":14, "h":6.5, "hoops":"2.3mm triple-flange", "tone":"Polished Black Nickel. Bead-reinforced brass shell. Impact-oriented.", "hex":"#2A2218", "msrp":449 }
+      ]
+    },
+
+    {
+      "series": "MFG True-Cast (2024 New)",
+      "madeIn": "USA",
+      "description": "DW's first true-cast snare drum. Shell cast as a single piece of aluminium — no seam, no weld. Introduced 2024.",
+      "models": [
+        { "id":"mfg_truecast_piccolo", "material":"Cast Aluminium (seamless)", "d":14, "h":4.0, "tone":"Extreme focus, tight crack. Studio/live piccolo character.", "hex":"#C0C0C8", "msrp":799 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id":"dw3000_single",  "name":"DWCP3000A",  "series":"3000", "tier":"entry",
+        "type":"single", "drive":"Single chain",
+        "features":["Fixed steel baseplate","Memory locks","Durable footboard","Good stability for price"],
+        "msrp":119
+      },
+      {
+        "id":"dw3000_double",  "name":"DWCP3002",   "series":"3000", "tier":"entry",
+        "type":"double", "drive":"Single chain",
+        "features":["All DWCP3000A features","Single post casting","Double pedal linkage"],
+        "msrp":229
+      },
+      {
+        "id":"dw5000_accel_single", "name":"DWCP5000AD4", "series":"5000", "tier":"mid",
+        "type":"single", "drive":"Double chain (Accelerator cam)",
+        "cam":"Accelerator — D-shaped, quicker initial response",
+        "features":["Delta II Ball Bearing Hinge","Floating Swivel Spring","Adjustable footboard angle","Memory lock","Interchangeable beater"],
+        "msrp":299
+      },
+      {
+        "id":"dw5000_turbo_single", "name":"DWCP5000TD4", "series":"5000", "tier":"mid",
+        "type":"single", "drive":"Double chain (Turbo cam)",
+        "cam":"Turbo — rounded cam, smooth traditional feel",
+        "features":["Delta II Ball Bearing Hinge","Floating Swivel Spring","Adjustable footboard angle","Memory lock","Interchangeable beater"],
+        "msrp":299
+      },
+      {
+        "id":"dw5000_accel_double", "name":"DWCP5002AD4", "series":"5000", "tier":"mid",
+        "type":"double", "drive":"Double chain (Accelerator)",
+        "features":["All 5000AD4 features","Single post casting","Precision linkage","Nylon carry case"],
+        "msrp":529
+      },
+      {
+        "id":"dw9000_single",  "name":"DWCP9000",  "series":"9000", "tier":"flagship",
+        "type":"single", "drive":"Double chain (convertible to nylon strap)",
+        "cam":"EZ Adjust Cam — infinitely adjustable from Accelerator to Turbo and everything between",
+        "features":[
+          "Free-Floating Rotor Drive System — shaft turns independently of rotor",
+          "Floating Swivel Spring — less resistance, smoother down & return stroke",
+          "EZ Adjust Cam — morph between Accelerator & Turbo styles instantly",
+          "Tri-Pivot Toe Clamp System (US Patent #8330032)",
+          "Non-Slip Rubber Grip Base Plate",
+          "Aircraft-grade aluminum Universal Assembly (US Patent #5396826)",
+          "Ball-bearing hinge (Delta II)",
+          "Memory lock on base assembly",
+          "Convertible chain/nylon strap (strap included)",
+          "Clip & Drum Key included"
+        ],
+        "msrp":399
+      },
+      {
+        "id":"dw9002_double",  "name":"DWCP9002",  "series":"9000", "tier":"flagship",
+        "type":"double", "drive":"Double chain (convertible to nylon strap)",
+        "cam":"EZ Adjust Cam — infinitely adjustable",
+        "features":[
+          "All DWCP9000 features on both sides",
+          "Single Post Casting design — slave pedal closer to hi-hat, independent or simultaneous play",
+          "Precision-engineered linkage with Red U-Joints",
+          "Nylon carry case included"
+        ],
+        "msrp":599
+      },
+      {
+        "id":"dw9002xf_double", "name":"DWCP9002XF","series":"9000", "tier":"flagship",
+        "type":"double", "drive":"Double chain (convertible to nylon strap)",
+        "cam":"EZ Adjust Cam",
+        "features":[
+          "All DWCP9002 features",
+          "Extended footboard — 1\" longer than standard",
+          "Preferred by heel-toe players and larger foot sizes"
+        ],
+        "msrp":649
+      },
+      {
+        "id":"dw_mfg_single",  "name":"DW MFG Series", "series":"MFG", "tier":"ultra",
+        "type":"single", "drive":"Direct drive",
+        "description":"Machined from aircraft-grade billet aluminium. DW's most precise and customisable pedal ever.",
+        "features":[
+          "Billet aluminium machined construction",
+          "Direct drive with adjustable direct-drive rotor",
+          "Interchangeable cam profiles",
+          "Multiple footboard options",
+          "Micro-adjustable everything"
+        ],
+        "msrp":799
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id":"dw3500_3leg",  "name":"DWCP3500A",  "series":"3000", "tier":"entry",
+        "legs":3, "drive":"Chain",
+        "features":["Fixed steel baseplate","Integrated memory locks","Tube joints","Standard spring tension"],
+        "msrp":129
+      },
+      {
+        "id":"dw3500_2leg",  "name":"DWCP3502A",  "series":"3000", "tier":"entry",
+        "legs":2, "drive":"Chain",
+        "features":["2-leg for double-pedal clearance","Memory locks","Tube joints"],
+        "msrp":139
+      },
+      {
+        "id":"dw5500_3leg",  "name":"DWCP5500TD", "series":"5000", "tier":"mid",
+        "legs":3, "drive":"Chain (Turbo)",
+        "features":["Heavy-duty thick tubing","Spring-release footboard","Memory locks","Heavy-gauge tubing"],
+        "msrp":249
+      },
+      {
+        "id":"dw5500_2leg",  "name":"DWCP5500D",  "series":"5000", "tier":"mid",
+        "legs":2, "drive":"Chain",
+        "features":["2-leg for double-pedal clearance","Heavy-duty","Spring-release footboard","Memory locks"],
+        "msrp":259
+      },
+      {
+        "id":"dw6500ul",     "name":"DWCP6500UL", "series":"6000", "tier":"mid",
+        "legs":2, "drive":"Chain",
+        "description":"Flush-base design — low-profile, flat base. Retro inspired. Under 6 lbs.",
+        "features":["Flat/flush aluminium legs","Ultralight construction","Low profile","Memory locks","Tube joints"],
+        "msrp":219
+      },
+      {
+        "id":"dw9500",       "name":"DWCP9500TB", "series":"9000", "tier":"flagship",
+        "legs":3, "drive":"Double Eccentric Cam",
+        "features":[
+          "Double Eccentric Cam — patented, increases sensitivity and responsiveness",
+          "Infinitely adjustable locking spring tension",
+          "Unibody folding footboard",
+          "Lateral cymbal seat",
+          "Heavy-gauge tubing",
+          "Memory locks on tube joints and base",
+          "Secondary tilter lock",
+          "Plastic tube insulators"
+        ],
+        "msrp":349
+      },
+      {
+        "id":"dw9502",       "name":"DWCP9502TB", "series":"9000", "tier":"flagship",
+        "legs":2, "drive":"Double Eccentric Cam",
+        "features":[
+          "All 9500 features",
+          "2-leg for double-pedal / open-hand setup",
+          "Independent leg positioning"
+        ],
+        "msrp":359
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id":"dw3300",  "name":"DWCP3300A",  "series":"3000", "tier":"entry",
+        "tilter":"Glide Tilter basket adjustment",
+        "height_in":"14–18",
+        "features":["Double-braced legs","Glide Tilter — smooth angle adjustment","3 rubber arms"],
+        "msrp":89
+      },
+      {
+        "id":"dw5300",  "name":"DWCP5300A",  "series":"5000", "tier":"mid",
+        "tilter":"Infinitely adjustable toothless tilter",
+        "height_in":"14.5–21",
+        "features":["Heavy-duty double-braced legs","Toothless tilter","Memory locks","Thick tubing"],
+        "msrp":139
+      },
+      {
+        "id":"dw9300",  "name":"DWCP9300AL", "series":"9000", "tier":"flagship",
+        "tilter":"Infinitely adjustable tilter",
+        "height_in":"16–24",
+        "features":[
+          "Extra-wide height adjustment range",
+          "Memory locks on tube joints and base",
+          "Secondary tilter lock",
+          "Large reset handles",
+          "Heavy-gauge aircraft aluminium",
+          "Plastic tube insulators"
+        ],
+        "msrp":219
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id":"dw3700_straight","name":"DWCP3700A Straight","series":"3000","tier":"entry","type":"straight","msrp":89,
+        "features":["Double-braced","Memory lock","Standard tilter"]
+      },
+      {
+        "id":"dw3710_boom",    "name":"DWCP3710A Boom",   "series":"3000","tier":"entry","type":"boom",    "msrp":99,
+        "features":["Double-braced","Memory lock","Standard tilter","Boom arm"]
+      },
+      {
+        "id":"dw5700_straight","name":"DWCP5700A Straight","series":"5000","tier":"mid",  "type":"straight","msrp":149,
+        "features":["Heavy-duty double-braced","Memory lock","Infinite tilter","Thick tubing"]
+      },
+      {
+        "id":"dw5710_boom",    "name":"DWCP5710A Boom",   "series":"5000","tier":"mid",  "type":"boom",    "msrp":169,
+        "features":["Heavy-duty double-braced","Memory lock","Infinite tilter","Thick tubing","Counterweighted boom"]
+      },
+      {
+        "id":"dw5791_combo",   "name":"DWCP5791 Tom/Cymbal","series":"5000","tier":"mid","type":"combo",  "msrp":189,
+        "features":["Boom cymbal stand + tom arm","STM-compatible tom mount","Ideal for kits without bass-drum-mounted toms"]
+      },
+      {
+        "id":"dw9700_straight","name":"DWCP9700 Straight", "series":"9000","tier":"flagship","type":"straight","msrp":229,
+        "features":["Heavy-gauge tubing","Memory locks","Infinitely adjustable tilter","Plastic tube insulators","Large reset handles"]
+      },
+      {
+        "id":"dw9710_boom",    "name":"DWCP9710 Boom",    "series":"9000","tier":"flagship","type":"boom","msrp":249,
+        "features":["All 9700 features","Infinite tilter on boom","Counterweighted boom arm","Cymbal space adjuster"]
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id":"dw5000pk5",  "name":"DW 5000PK5",    "series":"5000", "tier":"mid",
+        "includes":["DWCP5000AD4 single pedal","DWCP5500TD 2-leg hi-hat stand","DWCP5300 snare stand","DWCP5700 straight cymbal stand","DWCP5791 combo tom/cymbal stand x2"],
+        "msrp":899
+      }
+    ],
+
+    "thrones": [
+      { "id":"dw3100", "name":"DWCP3100",  "series":"3000", "tier":"entry",    "top":"Round 13\"",         "base":"Tripod", "msrp":89  },
+      { "id":"dw5100", "name":"DWCP5100",  "series":"5000", "tier":"mid",      "top":"Round 13\"",         "base":"Double-braced 1-1/8\"", "msrp":149 },
+      { "id":"dw5120", "name":"DWCP5120",  "series":"5000", "tier":"mid",      "top":"Tractor seat",       "base":"Double-braced 1-1/8\"", "msrp":169 },
+      { "id":"dw9120", "name":"DWCP9120M", "series":"9000", "tier":"flagship", "top":"Tractor M seat",     "base":"Double-braced heavy-gauge", "features":["Swivel height adjustment","Extra-thick foam"], "msrp":279 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "STM": {
+      "name": "Suspension Tom Mount",
+      "patent": "US Patent #5520083",
+      "description": "Tom mount that uses a receiver with no washers or grommets around the rod. The shell vibrates completely freely. Choking is eliminated, tuning is easier and more stable.",
+      "usedOn": "All DW kits (Design, Performance, Collector's)"
+    },
+    "TruePitch": {
+      "name": "True-Pitch® Tension Rods",
+      "description": "5mm thread pitch vs standard 12/24 (~20% more threads per mm). Results in approx 1 thread per 0.8mm — finer and more precise tuning than any other production drum brand.",
+      "usedOn": "All DW kits"
+    },
+    "MAGThrowOff": {
+      "name": "MAG Throw-Off (Magnetic Assisted Gear)",
+      "description": "Magnetic force assists the throw-off mechanism, giving a smooth and positive engage/disengage with no clunking. Extremely reliable. Used on all DW snare drums.",
+      "positions": "Engage, half-engagement (for buzz/cross-stick), full disengage"
+    },
+    "TrueHoops": {
+      "name": "True Hoops™",
+      "description": "Graduated/stepped hoops standard on Collector's Series. Precision-crafted for even tension distribution. Slightly thicker at the bottom than standard flanged hoops.",
+      "usedOn": "Collector's Series only"
+    },
+    "FreeFloatingRotor": {
+      "name": "Free-Floating Rotor Drive System",
+      "description": "The pedal shaft turns independently of the rotor. Energy from the footboard is directed straight to the beater with minimal friction. Used with friction-reducing ball bearings.",
+      "usedOn": "9000 Series pedals"
+    },
+    "EZAdjustCam": {
+      "name": "EZ Adjust Cam",
+      "description": "Allows drummers to morph between Accelerator-style (quick initial response) and Turbo-style (smooth traditional feel) cam profiles — or anywhere in between — with a simple tool-free adjustment.",
+      "usedOn": "9000 Series pedals (current generation)"
+    },
+    "DoubleEccentricCam": {
+      "name": "Double Eccentric Cam (hi-hat stands)",
+      "description": "Patented cam design used on 9000 Series hi-hat stands. Increases sensitivity by amplifying cymbal movement relative to footboard travel.",
+      "usedOn": "9000 Series hi-hat stands"
+    },
+    "TriPivotToeClamp": {
+      "name": "Tri-Pivot Toe Clamp System",
+      "patent": "US Patent #8330032",
+      "description": "Three self-aligning rubber pads grip any diameter bass drum counter hoop. Provides a rock-solid, no-slip connection between pedal and bass drum.",
+      "usedOn": "9000 Series pedals (current generation)"
+    },
+    "JohnGoodSSC": {
+      "name": "SSC — Specialized Shell Configuration",
+      "person": "John Good, Director of Shell Manufacturing ('The Wood Whisperer')",
+      "description": "John Good's method of specifying a different grain orientation for each shell size in a kit, so that each drum has the optimal construction for its size. Results in tonal balance and harmonic cohesion across the kit.",
+      "grainTypes": ["VLT","HVLT","HVX","VLX","X-Shell"]
+    }
+  },
+
+  "finishTypes": {
+    "finishply":      { "description": "Durable PVC laminate. Consistent colour and sparkle. Road-ready.", "roughness": 0.60, "metalness": 0.00 },
+    "lacquer":        { "description": "Hand-sprayed gloss lacquer. Mirror-like. Shows full wood grain.", "roughness": 0.50, "metalness": 0.02 },
+    "satin_lacquer":  { "description": "Hand-sprayed satin lacquer. Lower sheen, warmer look.", "roughness": 0.72, "metalness": 0.01 },
+    "satin_oil":      { "description": "Penetrating satin oil. Shows raw wood, maximises resonance.", "roughness": 0.90, "metalness": 0.00 },
+    "burst":          { "description": "Fades from natural or burst colour at edges to dark/black centre or outer.", "roughness": 0.50, "metalness": 0.01 },
+    "exotic_veneer":  { "description": "Rare wood veneers hand-applied over production shell. Each unique.", "roughness": 0.80, "metalness": 0.00 },
+    "metallic":       { "description": "Fine metallic flake in lacquer. Deep, lustrous appearance.", "roughness": 0.55, "metalness": 0.08 },
+    "sparkle":        { "description": "Large glitter/pearl flake in wrap or lacquer.", "roughness": 0.48, "metalness": 0.15 },
+    "natural":        { "description": "Clear sealed wood grain. No colour toning.", "roughness": 0.85, "metalness": 0.00 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name":"Chrome",       "hex":"#C8C8C8", "roughness":0.06, "metalness":1.00 },
+    "black_nickel": { "name":"Black Nickel",  "hex":"#222228", "roughness":0.20, "metalness":0.90 },
+    "gold":         { "name":"Gold",          "hex":"#C0982A", "roughness":0.18, "metalness":0.96 },
+    "satin_black":  { "name":"Satin Black",   "hex":"#282828", "roughness":0.40, "metalness":0.85 },
+    "copper":       { "name":"Copper",        "hex":"#A86040", "roughness":0.22, "metalness":0.94 }
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "_meta": {
+    "brand": "Tama",
+    "founded": 1974,
+    "hq": "Nagoya, Japan",
+    "parent": "Hoshino Gakki Co., Ltd.",
+    "website": "https://www.tama.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded by Hoshino Gakki (makers of Ibanez guitars). Tama revolutionised the hardware market with the Iron Cobra pedal and continues to lead in engineering innovation. Played by Stewart Copeland, Simon Phillips, Billy Cobham, and Taylor Hawkins."
+  },
+
+  "shellTechnology": {
+    "bearingEdges": {
+      "toms":     "45° outer cut — focused attack and clear fundamental",
+      "bassDrum": "30° outer / 45° inner — warm, rounded bass drum tone",
+      "snare":    "45° outer with centred snare bed"
+    },
+    "STAR_Cast": {
+      "name": "STAR-Cast Mounting System",
+      "description": "Tama's most advanced tom mount. A precision-cast metal ring wraps around the outside of the shell at the lug position. All mounting force is transferred through the ring — the shell itself has zero pressure or holes from the mount. The result is a completely free-floating shell that vibrates without any impedance from the mounting hardware.",
+      "usedOn": "STAR Maple, STAR Bubinga, STAR Walnut"
+    },
+    "shellThicknesses": {
+      "standard":   "6-ply at ~5.4mm — Superstar Classic, Starclassic Maple",
+      "thick":      "8-ply at ~7mm — Imperialstar",
+      "thin_select":"5-ply or 6-ply ultra-select grade — STAR series"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "imperialstar",
+      "name": "Imperialstar",
+      "tier": "entry",
+      "target": "Beginner → advancing drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 6,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Power Tower tom arm (bass-drum-mounted, single-post)",
+        "bdClaws":  "Standard claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "vintage_white",       "name": "Vintage White",        "hex": "#EDEAE0", "type": "wrap"     },
+        { "id": "hairline_black",      "name": "Hairline Black",       "hex": "#1A1A1A", "type": "metallic" },
+        { "id": "hairline_blue",       "name": "Hairline Blue",        "hex": "#1A2A50", "type": "metallic" },
+        { "id": "dark_red_sprinkle",   "name": "Dark Red Sprinkle",    "hex": "#601010", "type": "sparkle"  },
+        { "id": "gloss_black",         "name": "Gloss Black",          "hex": "#181818", "type": "lacquer"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "IP52H6W",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 749
+        },
+        {
+          "sku": "IP52H6W-HWP",
+          "config": "5pc + hardware",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["HH45W hi-hat stand", "HP200PTW double pedal", "HT43W snare stand", "HC52B boom stand x2"],
+          "msrp": 999
+        }
+      ],
+      "toneProfile": "Solid, punchy poplar. Reliable tuning stability and good volume for the price. An excellent first kit.",
+      "notes": "Tama's best-selling beginner kit. Often available with Tama's complete hardware package. Hardware-included bundles offer exceptional value."
+    },
+
+    {
+      "id": "club_jam",
+      "name": "Club-JAM",
+      "tier": "entry",
+      "target": "Small-venue / jazz / apartment / practice room drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 6,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "description": "Compact sizes optimised for small rooms, low-volume stages, and portability. The 16\" bass drum is the defining feature."
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Tom arm clamp (bass-drum-mounted)",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "vintage_white",      "name": "Vintage White",      "hex": "#EDEAE0", "type": "wrap"    },
+        { "id": "satin_black",        "name": "Satin Black",        "hex": "#242424", "type": "lacquer" },
+        { "id": "satin_sweet_red",    "name": "Satin Sweet Red",    "hex": "#8C1010", "type": "lacquer" },
+        { "id": "dark_jade",          "name": "Dark Jade",          "hex": "#1A4A38", "type": "lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CL52KS",
+          "config": "4pc Club",
+          "sizes": {
+            "bassDrum":  [{ "d": 16, "h": 13 }],
+            "toms":      [{ "d": 10, "h": 7 }],
+            "floorToms": [{ "d": 13, "h": 11 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 599
+        }
+      ],
+      "toneProfile": "Warm and punchy in a compact package. The 16\" kick has a focused, musical thump ideal for jazz, folk, and low-volume gigs.",
+      "notes": "Designed for drummers who need portability and great small-room tone. Pairs well with quieter cymbal options. Popular with jazz and acoustic performers."
+    },
+
+    {
+      "id": "superstar_classic",
+      "name": "Superstar Classic",
+      "tier": "professional",
+      "target": "Working professional / versatile gigging",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "bearingEdge": "45° outer with roundover",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel (toms/snare), wood BD hoops",
+        "lugs":     "Classic low-mass die-cast lug",
+        "tomMount": "Single-point rubber-isolated tom bracket",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",          "name": "Gloss Natural",           "hex": "#C49060", "type": "natural"       },
+        { "id": "piano_black",            "name": "Piano Black",             "hex": "#181818", "type": "lacquer"       },
+        { "id": "vintage_white",          "name": "Vintage White",           "hex": "#EDEAE0", "type": "wrap"          },
+        { "id": "transparent_black_burst","name": "Transparent Black Burst", "hex": "#1A1A1A", "type": "burst"         },
+        { "id": "gloss_cherry_burst",     "name": "Gloss Cherry Burst",      "hex": "#6A1808", "type": "burst"         },
+        { "id": "charcoal_mist",          "name": "Charcoal Mist",           "hex": "#3A3E48", "type": "satin_lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "SC52KSBNS",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1499
+        },
+        {
+          "sku": "SC42KSBNS",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1249
+        }
+      ],
+      "toneProfile": "Warm, versatile maple. Excellent projection and dynamic range. Clear across all genres — a reliable professional workhorse.",
+      "notes": "The Superstar lineage goes back to Tama's earliest professional drums. The Classic revives the traditional shell sizes and warm maple character of the original Superstar."
+    },
+
+    {
+      "id": "starclassic_walnut_birch",
+      "name": "Starclassic Walnut/Birch",
+      "tier": "professional",
+      "target": "Professional — rich tone, strong visual presence",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "Walnut / Birch hybrid",
+        "description": "Walnut outer plies for warmth, density, and visual beauty; birch inner plies for attack, punch, and projection. The combination delivers the visual richness and tonal weight of walnut with the focused, defined attack of birch. A genuinely unique tonal signature.",
+        "bearingEdge": "45° with roundover",
+        "interior": "natural lacquer"
+      },
+      "hardware": {
+        "hoops":    "Die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "Low-mass articulated lug — minimal shell contact",
+        "tomMount": "ATC (Articulated Tom Clamp) — single-point isolated suspension",
+        "bdClaws":  "Heavy-duty die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "satin_walnut",          "name": "Satin Walnut",             "hex": "#5A3818", "type": "satin_lacquer" },
+        { "id": "gloss_natural",         "name": "Gloss Natural Walnut",     "hex": "#7A4820", "type": "natural"       },
+        { "id": "flat_black",            "name": "Flat Black",               "hex": "#1E1E1E", "type": "lacquer"       },
+        { "id": "transparent_mocha_fade","name": "Transparent Mocha Fade",   "hex": "#3A1A08", "type": "burst"         }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CLWB42RS",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2699
+        },
+        {
+          "sku": "CLWB52RS",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 3299
+        }
+      ],
+      "toneProfile": "Rich, warm fundamental from walnut; defined, punchy attack from birch. Musical across the entire dynamic range. Visually spectacular under natural finishes — walnut's grain is extraordinarily beautiful.",
+      "notes": "Made in Japan. The Walnut/Birch combination is unique in the Tama lineup and produces a sound unlike pure maple or pure birch kits. Walnut adds weight and depth; birch adds definition."
+    },
+
+    {
+      "id": "starclassic_maple",
+      "name": "Starclassic Maple",
+      "tier": "professional",
+      "target": "Elite studio / touring professional",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "100% Maple (select grade)",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "bearingEdge": "45° with roundover — hand-finished",
+        "interior": "natural lacquer",
+        "description": "Hand-crafted in Japan from select-grade maple. Each shell is individually inspected for tonal consistency before assembly. The Starclassic Maple represents the highest expression of Tama's maple construction."
+      },
+      "hardware": {
+        "hoops":    "Die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "Low-mass die-cast articulated lug",
+        "tomMount": "ATC Suspension Mount — isolated single-point contact",
+        "bdClaws":  "Heavy-duty die-cast with rubber lining",
+        "hwColors": ["Chrome", "Black Nickel"]
+      },
+      "finishes": [
+        { "id": "gloss_natural",         "name": "Gloss Natural",           "hex": "#C49060", "type": "natural"       },
+        { "id": "piano_black",           "name": "Piano Black",             "hex": "#181818", "type": "lacquer"       },
+        { "id": "satin_vintage_burst",   "name": "Satin Vintage Burst",     "hex": "#4A2010", "type": "burst"         },
+        { "id": "dark_cherry_fade",      "name": "Dark Cherry Fade",        "hex": "#5A0808", "type": "burst"         },
+        { "id": "ocean_blue_burst",      "name": "Ocean Blue Burst",        "hex": "#1A2858", "type": "burst"         },
+        { "id": "gloss_white",           "name": "Gloss White",             "hex": "#EEEAE4", "type": "lacquer"       }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CL42RS",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 3299
+        },
+        {
+          "sku": "CL52RS",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 3999
+        }
+      ],
+      "toneProfile": "Pure, balanced maple from Japanese craftspeople. Warm, open, and resonant with excellent dynamic response. The Starclassic Maple is the benchmark of Tama's non-STAR professional line.",
+      "notes": "Hand-crafted in Japan. Each shell is individually tuned and inspected. The Starclassic is Tama's touring standard — found on major stages worldwide."
+    },
+
+    {
+      "id": "star_maple",
+      "name": "STAR Maple",
+      "tier": "flagship",
+      "target": "Elite professional / uncompromising studio standard",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "100% Maple (STAR-select grade)",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "bearingEdge": "45° — hand-finished by master craftspeople",
+        "interior": "natural lacquer",
+        "description": "STAR-select maple shells are individually matched by density and grain consistency within each kit. Every shell vibrates with the same fundamental resonance characteristics, producing a harmonically cohesive kit. The STAR-Cast mounting system ensures zero physical restriction on the shell."
+      },
+      "hardware": {
+        "hoops":    "Die-cast aluminium hoops (toms/snare), wood BD hoops",
+        "lugs":     "STAR low-mass articulated lug — minimal shell contact",
+        "tomMount": "STAR-Cast Mounting System — cast ring around shell, zero shell contact",
+        "bdClaws":  "Heavy-duty rubber-lined die-cast",
+        "hwColors": ["Chrome", "Black Nickel", "Gold"]
+      },
+      "finishCategories": {
+        "Lacquer": {
+          "description": "Hand-sprayed gloss or flat lacquer on STAR-select maple.",
+          "examples": [
+            { "id": "gloss_natural",       "name": "Gloss Natural",      "hex": "#C49060", "type": "natural"       },
+            { "id": "flat_black",          "name": "Flat Black",         "hex": "#1E1E1E", "type": "lacquer"       },
+            { "id": "gloss_white",         "name": "Gloss White",        "hex": "#EEEAE4", "type": "lacquer"       },
+            { "id": "transparent_mocha",   "name": "Transparent Mocha Fade",  "hex": "#3A1A08", "type": "burst"   },
+            { "id": "transparent_cherry",  "name": "Transparent Cherry Fade", "hex": "#5A0808", "type": "burst"   }
+          ]
+        },
+        "SatinExoticVeneer": {
+          "description": "Exotic wood veneer outer ply on select STAR configurations. Each kit is visually unique.",
+          "examples": [
+            { "id": "satin_quilted_maple", "name": "Satin Quilted Maple", "hex": "#B07840", "type": "exotic_veneer" },
+            { "id": "satin_ebony",         "name": "Satin Ebony",         "hex": "#181410", "type": "exotic_veneer" }
+          ]
+        }
+      },
+      "shellPacks": [
+        { "sku": "TMS42C4S",  "config": "4pc",  "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 4999 },
+        { "sku": "TMS52C4S",  "config": "5pc",  "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 14, "h": 14}, {"d": 16, "h": 16}], "snare": [] }, "msrp_from": 5999 }
+      ],
+      "toneProfile": "Pure maple at its absolute finest. Harmonically cohesive across the entire kit. The STAR-Cast system reveals resonance that other mounting systems physically prevent. Warm, sensitive, and expressive at every dynamic level.",
+      "notes": "Each STAR kit shell-matched before leaving the factory. The STAR-Cast mount is the defining innovation — no other system achieves this level of shell freedom. The gold standard of Tama engineering."
+    },
+
+    {
+      "id": "star_bubinga",
+      "name": "STAR Bubinga",
+      "tier": "flagship",
+      "target": "Elite professional — maximum attack, studio authority",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "100% Bubinga",
+        "description": "Bubinga is a dense tropical hardwood from Central Africa. As a drum shell material, its density produces an extremely focused fundamental, very fast attack, short controlled decay, and powerful low-end punch. The STAR Bubinga is one of the loudest and most defined-sounding acoustic kits available.",
+        "bearingEdge": "45° — hand-finished",
+        "interior": "natural lacquer"
+      },
+      "hardware": {
+        "hoops":    "Die-cast aluminium hoops",
+        "lugs":     "STAR low-mass articulated lug",
+        "tomMount": "STAR-Cast Mounting System",
+        "bdClaws":  "Heavy-duty rubber-lined die-cast",
+        "hwColors": ["Chrome", "Black Nickel", "Gold"]
+      },
+      "finishes": [
+        { "id": "satin_natural_bubinga", "name": "Satin Natural Bubinga", "hex": "#7C4020", "type": "natural"       },
+        { "id": "flat_black",            "name": "Flat Black",            "hex": "#1E1E1E", "type": "lacquer"       },
+        { "id": "transparent_wine_red",  "name": "Transparent Wine Red",  "hex": "#500810", "type": "burst"         }
+      ],
+      "shellPacks": [
+        { "sku": "TMB42C4S",  "config": "4pc",  "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 6499 },
+        { "sku": "TMB52C4S",  "config": "5pc",  "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 14, "h": 14}, {"d": 16, "h": 16}], "snare": [] }, "msrp_from": 7999 }
+      ],
+      "toneProfile": "Powerful, defined, and articulate. Bubinga's density gives extraordinary attack and punch. Quick, controlled decay. Every note is defined and authoritative. Exceptional for recording environments where definition and separation are priorities.",
+      "notes": "Bubinga is significantly denser than maple or birch — the drums are heavier but the payoff in tone is extraordinary. STAR-Cast ensures none of that character is lost to the mount."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Starphonic — Steel",
+      "description": "Tama's Starphonic series applies boutique construction to individual snare drums. The Starphonic Steel features a thin, seamless shell that resonates with the full character of the metal — bright, explosive, and with tremendous projection.",
+      "shellMaterial": "Seamless steel",
+      "thickness_mm": 1.0,
+      "strainer": "Standard dual-position throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "pss146",  "name": "Starphonic Steel 14×6", "material": "Steel", "d": 14, "h": 6.0, "tone": "Bright, cutting, explosive crack. Strong rimshot projection. Fast and articulate in any dynamic context.", "hex": "#A8A8B0", "msrp": 449 },
+        { "id": "pss145",  "name": "Starphonic Steel 14×5", "material": "Steel", "d": 14, "h": 5.0, "tone": "Tighter and snappier version. Piccolo-adjacent character with more focus and less body.", "hex": "#A8A8B0", "msrp": 399 }
+      ]
+    },
+
+    {
+      "series": "Starphonic — Brass",
+      "description": "Starphonic in brass. Warmer and darker than steel, with a richer mid-range crack and slightly reduced high-frequency brightness.",
+      "shellMaterial": "Brass",
+      "thickness_mm": 1.2,
+      "strainer": "Standard dual-position throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "psb146",  "name": "Starphonic Brass 14×6",   "material": "Brass", "d": 14, "h": 6.0, "tone": "Warm, mid-focused crack. More body than steel. Rich, musical tone that cuts without harshness.", "hex": "#C0952A", "msrp": 499 },
+        { "id": "psb145",  "name": "Starphonic Brass 14×5",   "material": "Brass", "d": 14, "h": 5.0, "tone": "Tight brass crack. Focused and controlled. Excellent cross-genre snare.", "hex": "#C0952A", "msrp": 449 }
+      ]
+    },
+
+    {
+      "series": "Starphonic — Copper",
+      "description": "Starphonic in copper. Copper is the warmest and most complex of the metal shell materials — a tone often described as 'dark, musical, and unique'. Each copper shell has a slightly different character due to natural material variation.",
+      "shellMaterial": "Copper",
+      "thickness_mm": 1.2,
+      "strainer": "Standard dual-position throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "psc146",  "name": "Starphonic Copper 14×6", "material": "Copper", "d": 14, "h": 6.0, "tone": "Warm, dark, and complex. Soft fundamental with a rich overtone structure. Unlike any steel or brass snare. Studio favourite.", "hex": "#A86040", "msrp": 549 }
+      ]
+    },
+
+    {
+      "series": "Starphonic — Maple",
+      "description": "Starphonic maple snare: boutique thin-shell maple construction for maximum resonance and warmth. Features Tama's 45° bearing edge in a premium, single-purpose snare shell.",
+      "shellMaterial": "Maple",
+      "plies": 8,
+      "strainer": "Standard dual-position throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45° with roundover",
+      "models": [
+        { "id": "psm146_nat",  "name": "Starphonic Maple 14×6 Natural",  "material": "Maple", "d": 14, "h": 6.0, "finish": "Gloss Natural", "hex": "#C49060", "tone": "Warm, full, resonant maple. Wide dynamic range. Expressive and versatile.", "msrp": 449 },
+        { "id": "psm146_blk",  "name": "Starphonic Maple 14×6 Black",    "material": "Maple", "d": 14, "h": 6.0, "finish": "Piano Black",   "hex": "#181818", "tone": "Same maple character, black lacquer shell.", "msrp": 449 }
+      ]
+    },
+
+    {
+      "series": "S.L.P. (Sound Lab Project) — Dry Maple",
+      "description": "Tama's S.L.P. (Sound Lab Project) series explores specialist shell constructions. The Dry Maple uses a very thin maple shell specially treated to reduce sustain — producing a drier, more controlled crack with more fundamental and less ring. Popular for genre-specific applications.",
+      "shellMaterial": "Dry Maple (thin, low-resonance treated shell)",
+      "strainer": "Standard throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "slp_dm146",  "name": "S.L.P. Dry Maple 14×6",  "material": "Dry Maple", "d": 14, "h": 6.0, "finish": "Flat Black",    "hex": "#1E1E1E", "tone": "Dry, focused, controlled. Plenty of crack with minimal ring. Sits cleanly in a dense mix without EQ.", "msrp": 399 },
+        { "id": "slp_dm155",  "name": "S.L.P. Dry Maple 15×5",  "material": "Dry Maple", "d": 15, "h": 5.0, "finish": "Flat Black",    "hex": "#1E1E1E", "tone": "Larger head = lower fundamental. Dry character at a bigger diameter.", "msrp": 429 }
+      ]
+    },
+
+    {
+      "series": "Starclassic Maple Snare",
+      "shellMaterial": "6-ply Maple (select grade)",
+      "plies": 6,
+      "thickness_mm": 5.4,
+      "strainer": "Standard dual-position throw-off",
+      "hoops": "Die-cast",
+      "bearingEdge": "45° with roundover — hand-finished",
+      "models": [
+        { "id": "cls_sd_55_nat", "material": "Starclassic Maple", "d": 14, "h": 5.5, "finish": "Gloss Natural",    "hex": "#C49060", "tone": "Warm, balanced, professional maple. Clean attack and sustain. Excellent pairing with Starclassic kits.", "msrp": 599 },
+        { "id": "cls_sd_65_blk", "material": "Starclassic Maple", "d": 14, "h": 6.5, "finish": "Piano Black",      "hex": "#181818", "tone": "Deeper character. More power and fundamental. Commanding studio snare.", "msrp": 649 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "hp200ptw",
+        "name": "HP200PTW Iron Cobra Jr.",
+        "series": "Iron Cobra Jr.",
+        "tier": "entry",
+        "type": "double",
+        "drive": "Power Glide chain",
+        "features": [
+          "Simplified Iron Cobra mechanism",
+          "Standard spring tension",
+          "Dual-surface beater (felt/hard)",
+          "Carry bag included"
+        ],
+        "msrp": 179
+      },
+      {
+        "id": "hp310l",
+        "name": "HP310L Speed Cobra",
+        "series": "Speed Cobra",
+        "tier": "professional",
+        "type": "single",
+        "drive": "Spring-coil assisted chain",
+        "description": "The Speed Cobra uses Tama's Cobra Coil spring system — an additional spring coil on the footboard that provides an upward assist on the return stroke. Designed for fast, effortless playing.",
+        "features": [
+          "Cobra Coil spring assist — accelerates beater return stroke",
+          "Single-point swivel spring (Vari-Pitch)",
+          "Adjustable footboard angle",
+          "Dual-surface beater"
+        ],
+        "msrp": 189
+      },
+      {
+        "id": "hp310lw",
+        "name": "HP310LW Speed Cobra Double",
+        "series": "Speed Cobra",
+        "tier": "professional",
+        "type": "double",
+        "drive": "Spring-coil assisted chain",
+        "features": [
+          "All HP310L features on both sides",
+          "Cobra Coil spring assist on both pedals",
+          "Precision drive linkage",
+          "Carry bag included"
+        ],
+        "msrp": 299
+      },
+      {
+        "id": "hp900pn",
+        "name": "HP900PN Iron Cobra Power Glide",
+        "series": "Iron Cobra 900",
+        "tier": "flagship",
+        "type": "single",
+        "drive": "Power Glide — round cam, smooth consistent feel",
+        "cam": "Power Glide — round eccentric cam: consistent force throughout the entire stroke. Preferred for even, controlled technique.",
+        "features": [
+          "Power Glide round cam",
+          "Hinge-type footboard with ball-bearing rotor",
+          "Vari-Pitch swivel spring system — infinite spring angle adjustment",
+          "Offset footboard angle adjustment",
+          "Interchangeable beater (felt/hard)",
+          "Non-slip base plate with memory locks",
+          "Nylon carry bag included"
+        ],
+        "msrp": 319
+      },
+      {
+        "id": "hp900rn",
+        "name": "HP900RN Iron Cobra Rolling Glide",
+        "series": "Iron Cobra 900",
+        "tier": "flagship",
+        "type": "single",
+        "drive": "Rolling Glide — asymmetric cam, acceleration at end of stroke",
+        "cam": "Rolling Glide — rounder at top, flatter at bottom. Provides a burst-like feel: lighter to initiate, with acceleration as the beater approaches the head. Preferred for heel-toe and speed-focused playing.",
+        "features": [
+          "Rolling Glide asymmetric cam",
+          "All HP900PN features",
+          "Nylon carry bag included"
+        ],
+        "msrp": 319
+      },
+      {
+        "id": "hp900ptwn",
+        "name": "HP900PTWN Iron Cobra Power Glide Double",
+        "series": "Iron Cobra 900",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Power Glide double chain",
+        "features": [
+          "All HP900PN features on both sides",
+          "Die-cast drive shaft with Red U-joints",
+          "Independent spring and beater adjustments on both sides",
+          "Nylon carry case included"
+        ],
+        "msrp": 489
+      },
+      {
+        "id": "hp900rtwn",
+        "name": "HP900RTWN Iron Cobra Rolling Glide Double",
+        "series": "Iron Cobra 900",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Rolling Glide double chain",
+        "features": [
+          "All HP900RN features on both sides",
+          "Die-cast drive shaft with Red U-joints",
+          "Nylon carry case included"
+        ],
+        "msrp": 489
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "hh45w",
+        "name": "HH45W",
+        "series": "HH45",
+        "tier": "entry",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Single",
+        "features": ["Basic spring tension", "Adjustable height", "Rotating legs"],
+        "msrp": 89
+      },
+      {
+        "id": "hh55w",
+        "name": "HH55W",
+        "series": "HH55",
+        "tier": "intermediate",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": ["Memory lock", "Adjustable spring tension", "Rotating legs", "Double-braced"],
+        "msrp": 129
+      },
+      {
+        "id": "hh905d",
+        "name": "HH905D",
+        "series": "HH900",
+        "tier": "professional",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Memory locks throughout",
+          "Adjustable spring tension",
+          "Quick-Set clutch",
+          "Rotating legs"
+        ],
+        "msrp": 219
+      },
+      {
+        "id": "hh905db",
+        "name": "HH905DB (2-leg)",
+        "series": "HH900",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "2-leg open base for double-pedal clearance",
+          "All HH905D features"
+        ],
+        "msrp": 239
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "ht43w",
+        "name": "HT43W",
+        "series": "HT40",
+        "tier": "entry",
+        "bracing": "Double",
+        "tilter": "Standard basket tilt",
+        "features": ["3 basket arms", "Double-braced legs", "Basic height adjustment"],
+        "msrp": 69
+      },
+      {
+        "id": "ht505w",
+        "name": "HT505W",
+        "series": "HT500",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Omni-ball tilt — infinite angle in any direction",
+        "features": [
+          "Omni-ball basket tilter",
+          "Heavy-duty double-braced",
+          "Memory locks",
+          "3 rubber basket arms"
+        ],
+        "msrp": 129
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "hc52b",
+        "name": "HC52B Boom",
+        "series": "HC50",
+        "tier": "entry",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Memory lock", "Standard tilter", "Adjustable boom arm"],
+        "msrp": 79
+      },
+      {
+        "id": "hc82b",
+        "name": "HC82B Boom",
+        "series": "HC80",
+        "tier": "professional",
+        "type": "boom",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Memory locks throughout",
+          "Infinite tilter",
+          "Counterweighted boom arm"
+        ],
+        "msrp": 139
+      },
+      {
+        "id": "hc80s",
+        "name": "HC80S Straight",
+        "series": "HC80",
+        "tier": "professional",
+        "type": "straight",
+        "bracing": "Double",
+        "features": ["Heavy-duty", "Memory lock", "Infinite tilter"],
+        "msrp": 119
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "hw600w",
+        "name": "Tama HW600W Hardware Pack",
+        "series": "600",
+        "tier": "intermediate",
+        "includes": ["HH55W hi-hat stand", "HP200PTW Iron Cobra Jr. double pedal", "HT43W snare stand", "HC52B boom stand x2"],
+        "msrp": 399
+      },
+      {
+        "id": "hw900w",
+        "name": "Tama HW900W Hardware Pack",
+        "series": "900",
+        "tier": "professional",
+        "includes": ["HH905D hi-hat stand", "HP900PN Iron Cobra single pedal", "HT505W snare stand", "HC82B boom stand x2"],
+        "msrp": 699
+      }
+    ],
+
+    "thrones": [
+      { "id": "ht43w_throne",  "name": "HT130B",  "series": "100",      "tier": "entry",       "top": "Round 12\"",            "base": "Tripod",               "msrp": 79  },
+      { "id": "ht550b",        "name": "HT550B",  "series": "1st Chair","tier": "professional","top": "Round 14\" contoured",   "base": "Double-braced",        "features": ["Tilt tension adjust", "Extra foam"], "msrp": 159 },
+      { "id": "ht7s3",         "name": "HT7S3",   "series": "1st Chair","tier": "flagship",    "top": "Ergo-Rider seat",        "base": "Heavy-gauge double-braced","features": ["Tri-pod bolt-tightening", "Ergo seat contour", "Back support option"], "msrp": 299 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "STAR_Cast": {
+      "name": "STAR-Cast Mounting System",
+      "description": "Tama's most innovative tom mounting solution. A precision die-cast metal ring fits around the outside of the shell at the lug position. All force from the mount is taken by the ring — not the shell. The shell itself has no hole, no bracket, and no physical contact with the mounting hardware. The result is a shell that vibrates with complete freedom, revealing resonance that conventional mounting systems physically prevent.",
+      "usedOn": "STAR Maple, STAR Bubinga, STAR Walnut"
+    },
+    "IronCobra": {
+      "name": "Iron Cobra Pedal System",
+      "description": "Tama's flagship pedal, regarded as one of the finest production bass drum pedals in the world. The Iron Cobra 900 series offers two cam profiles — Power Glide (round cam, consistent feel throughout) and Rolling Glide (asymmetric cam, acceleration at end of stroke) — giving players a fundamental choice in how the pedal feels rather than just how it is adjusted.",
+      "camProfiles": {
+        "PowerGlide": "Round eccentric cam. Consistent force from first mm to last. Preferred for even technique, control, and double-stroke patterns.",
+        "RollingGlide": "Asymmetric cam — lighter at initiation, accelerates as beater approaches head. Gives a 'burst' quality. Preferred for speed-focused and heel-toe technique."
+      },
+      "usedOn": "HP900PN, HP900RN, HP900PTWN, HP900RTWN"
+    },
+    "CobraCoil": {
+      "name": "Cobra Coil (Speed Cobra)",
+      "description": "An additional spring coil fitted to the Speed Cobra footboard. The Cobra Coil provides an upward assist on the return stroke — not propulsion down, but a spring assist back up. The result is a faster, less fatiguing return stroke at high tempos. The Speed Cobra is Tama's 'fast and light' alternative to the heavier Iron Cobra.",
+      "usedOn": "HP310L, HP310LW Speed Cobra"
+    },
+    "VariPitch": {
+      "name": "Vari-Pitch Swivel Spring",
+      "description": "Tama's swivel spring mounting system, used on the Iron Cobra and Speed Cobra. The spring angle can be adjusted in any direction to change the feel of the pedal — a higher angle increases tension at the top of the stroke; a lower angle provides a lighter initial feel. Allows fine-tuning of feel beyond simple spring tension adjustments.",
+      "usedOn": "Iron Cobra 900, Speed Cobra"
+    },
+    "SoundLabProject": {
+      "name": "S.L.P. (Sound Lab Project)",
+      "description": "Tama's boutique snare drum line exploring unconventional shell constructions. Dry Maple, Fat Spruce, and other specialist materials are used to produce snares with very specific tonal characters — particularly those with more fundamental and less ring than conventional snares. Each S.L.P. snare is built for a precise sonic purpose.",
+      "usedOn": "S.L.P. series snare drums"
+    },
+    "Starphonic": {
+      "name": "Starphonic Snare Series",
+      "description": "Tama's premium single-purpose snare drum line. Thin, resonant shells in steel, brass, copper, and maple — constructed for maximum character from each material. Each Starphonic uses a precision-machined shell and Tama's die-cast hoops for optimal resonance and rimshot clarity.",
+      "usedOn": "Starphonic Steel, Brass, Copper, Maple snare drums"
+    }
+  },
+
+  "finishTypes": {
+    "natural":       { "description": "Clear-sealed natural wood grain. No colour coating.", "roughness": 0.88, "metalness": 0.00 },
+    "lacquer":       { "description": "High-gloss hand-sprayed lacquer. Mirror-like surface.", "roughness": 0.50, "metalness": 0.02 },
+    "satin_lacquer": { "description": "Satin lacquer. Lower sheen, warmer look.", "roughness": 0.72, "metalness": 0.01 },
+    "burst":         { "description": "Colour fade — transparent colour fading to natural or darker shade.", "roughness": 0.55, "metalness": 0.01 },
+    "wrap":          { "description": "PVC wrap in solid colour, oyster, or sparkle patterns.", "roughness": 0.65, "metalness": 0.00 },
+    "sparkle":       { "description": "Large-particle glitter/metallic flake wrap.", "roughness": 0.50, "metalness": 0.12 },
+    "metallic":      { "description": "Fine metallic flake in lacquer. Subtle directional shimmer.", "roughness": 0.56, "metalness": 0.08 },
+    "exotic_veneer": { "description": "Rare wood veneer outer ply. Unique grain per drum.", "roughness": 0.82, "metalness": 0.00 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name": "Chrome",       "hex": "#C8C8C8", "roughness": 0.06, "metalness": 1.00 },
+    "black_nickel": { "name": "Black Nickel",  "hex": "#222228", "roughness": 0.20, "metalness": 0.90 },
+    "gold":         { "name": "Gold",          "hex": "#C0982A", "roughness": 0.18, "metalness": 0.96 }
+  }
+}

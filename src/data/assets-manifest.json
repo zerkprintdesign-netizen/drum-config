@@ -1,0 +1,131 @@
+{
+  "_comment": "GLB Asset Manifest — mirrors Sonor's imports.json + prefabs.json structure",
+  "_version": "1.0.0",
+
+  "scale": 0.01,
+  "upAxis": "Y",
+
+  "materialSlots": {
+    "shell":    { "role": "shell",    "desc": "Drum shell wrap / lacquer surface" },
+    "hardware": { "role": "hardware", "desc": "Metal lugs, hoops, stands, rods"    },
+    "head":     { "role": "head",     "desc": "Drumhead surface (batter/reso)"     },
+    "cymbal":   { "role": "cymbal",   "desc": "Cymbal brass surface"               },
+    "rubber":   { "role": "rubber",   "desc": "Feet, tips, seat pad"               }
+  },
+
+  "models": {
+
+    "shells": {
+      "shell_bd_22_18":    { "file": "models/shells/shell_bd_22x18.glb",    "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_bd_20_18":    { "file": "models/shells/shell_bd_20x18.glb",    "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_snare_14_65": { "file": "models/shells/shell_snare_14x65.glb", "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_snare_14_55": { "file": "models/shells/shell_snare_14x55.glb", "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_tom_10_8":    { "file": "models/shells/shell_tom_10x8.glb",    "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_tom_12_9":    { "file": "models/shells/shell_tom_12x9.glb",    "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_tom_13_10":   { "file": "models/shells/shell_tom_13x10.glb",   "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_ft_14_14":    { "file": "models/shells/shell_ft_14x14.glb",    "pivot": [0,0,0], "slots": ["shell"] },
+      "shell_ft_16_16":    { "file": "models/shells/shell_ft_16x16.glb",    "pivot": [0,0,0], "slots": ["shell"] }
+    },
+
+    "hardware": {
+      "lug_single":          { "file": "models/hardware/lug_single.glb",          "pivot": [0,0,0], "slots": ["hardware"] },
+      "lug_double":          { "file": "models/hardware/lug_double.glb",           "pivot": [0,0,0], "slots": ["hardware"] },
+      "lug_bass":            { "file": "models/hardware/lug_bass.glb",             "pivot": [0,0,0], "slots": ["hardware"] },
+      "hoop_10":             { "file": "models/hardware/hoop_10.glb",              "pivot": [0,0,0], "slots": ["hardware"] },
+      "hoop_12":             { "file": "models/hardware/hoop_12.glb",              "pivot": [0,0,0], "slots": ["hardware"] },
+      "hoop_13":             { "file": "models/hardware/hoop_13.glb",              "pivot": [0,0,0], "slots": ["hardware"] },
+      "hoop_14":             { "file": "models/hardware/hoop_14.glb",              "pivot": [0,0,0], "slots": ["hardware"] },
+      "hoop_16":             { "file": "models/hardware/hoop_16.glb",              "pivot": [0,0,0], "slots": ["hardware"] },
+      "hoop_bass_22":        { "file": "models/hardware/hoop_bass_22.glb",         "pivot": [0,0,0], "slots": ["hardware"] },
+      "tension_rod":         { "file": "models/hardware/tension_rod.glb",          "pivot": [0,0,0], "slots": ["hardware"] },
+      "snare_strainer":      { "file": "models/hardware/snare_strainer.glb",       "pivot": [0,0,0], "slots": ["hardware"] },
+      "snare_butt":          { "file": "models/hardware/snare_butt.glb",           "pivot": [0,0,0], "slots": ["hardware"] },
+      "ft_bracket":          { "file": "models/hardware/ft_bracket.glb",           "pivot": [0,0,0], "slots": ["hardware"] },
+      "ft_leg":              { "file": "models/hardware/ft_leg.glb",               "pivot": [0,0,0], "slots": ["hardware"] },
+      "bd_spur_left":        { "file": "models/hardware/bd_spur_left.glb",         "pivot": [0,0,0], "slots": ["hardware"] },
+      "bd_spur_right":       { "file": "models/hardware/bd_spur_right.glb",        "pivot": [0,0,0], "slots": ["hardware"] },
+      "tom_arm":             { "file": "models/hardware/tom_arm.glb",              "pivot": [0,0,0], "slots": ["hardware"] },
+      "tom_clamp":           { "file": "models/hardware/tom_clamp.glb",            "pivot": [0,0,0], "slots": ["hardware"] }
+    },
+
+    "heads": {
+      "head_10_batter":      { "file": "models/heads/head_10_batter.glb",          "pivot": [0,0,0], "slots": ["head"] },
+      "head_10_reso":        { "file": "models/heads/head_10_reso.glb",            "pivot": [0,0,0], "slots": ["head"] },
+      "head_12_batter":      { "file": "models/heads/head_12_batter.glb",          "pivot": [0,0,0], "slots": ["head"] },
+      "head_12_reso":        { "file": "models/heads/head_12_reso.glb",            "pivot": [0,0,0], "slots": ["head"] },
+      "head_13_batter":      { "file": "models/heads/head_13_batter.glb",          "pivot": [0,0,0], "slots": ["head"] },
+      "head_14_batter":      { "file": "models/heads/head_14_batter.glb",          "pivot": [0,0,0], "slots": ["head"] },
+      "head_14_reso":        { "file": "models/heads/head_14_reso.glb",            "pivot": [0,0,0], "slots": ["head"] },
+      "head_16_batter":      { "file": "models/heads/head_16_batter.glb",          "pivot": [0,0,0], "slots": ["head"] },
+      "head_22_batter":      { "file": "models/heads/head_22_batter.glb",          "pivot": [0,0,0], "slots": ["head"] },
+      "head_22_reso":        { "file": "models/heads/head_22_reso.glb",            "pivot": [0,0,0], "slots": ["head"] }
+    },
+
+    "cymbals": {
+      "hihat_14":            { "file": "models/cymbals/hihat_14.glb",              "pivot": [0,0,0], "slots": ["cymbal"] },
+      "crash_16":            { "file": "models/cymbals/crash_16.glb",              "pivot": [0,0,0], "slots": ["cymbal"] },
+      "crash_18":            { "file": "models/cymbals/crash_18.glb",              "pivot": [0,0,0], "slots": ["cymbal"] },
+      "ride_20":             { "file": "models/cymbals/ride_20.glb",               "pivot": [0,0,0], "slots": ["cymbal"] },
+      "china_16":            { "file": "models/cymbals/china_16.glb",              "pivot": [0,0,0], "slots": ["cymbal"] }
+    },
+
+    "stands": {
+      "hihat_stand":         { "file": "models/stands/hihat_stand.glb",            "pivot": [0,0,0], "slots": ["hardware"] },
+      "cymbal_stand_crash":  { "file": "models/stands/cymbal_stand_crash.glb",     "pivot": [0,0,0], "slots": ["hardware"] },
+      "cymbal_stand_ride":   { "file": "models/stands/cymbal_stand_ride.glb",      "pivot": [0,0,0], "slots": ["hardware"] },
+      "snare_stand":         { "file": "models/stands/snare_stand.glb",            "pivot": [0,0,0], "slots": ["hardware"] },
+      "bass_pedal":          { "file": "models/stands/bass_pedal.glb",             "pivot": [0,0,0], "slots": ["hardware"] },
+      "throne":              { "file": "models/stands/throne.glb",                 "pivot": [0,0,0], "slots": ["hardware", "rubber"] }
+    }
+
+  },
+
+  "prefabs": {
+    "drum_bass_22": {
+      "components": [
+        { "model": "shells/shell_bd_22_18",  "slot": "shell"    },
+        { "model": "hardware/hoop_bass_22",  "slot": "hardware", "count": 2, "positions": ["top","bottom"] },
+        { "model": "hardware/lug_bass",      "slot": "hardware", "count": 12, "distribution": "radial" },
+        { "model": "hardware/tension_rod",   "slot": "hardware", "count": 12, "distribution": "radial_dual" },
+        { "model": "hardware/bd_spur_left",  "slot": "hardware" },
+        { "model": "hardware/bd_spur_right", "slot": "hardware" },
+        { "model": "heads/head_22_batter",   "slot": "head",     "face": "batter" },
+        { "model": "heads/head_22_reso",     "slot": "head",     "face": "reso" }
+      ]
+    },
+    "drum_snare_14": {
+      "components": [
+        { "model": "shells/shell_snare_14_65","slot": "shell"   },
+        { "model": "hardware/hoop_14",        "slot": "hardware","count": 2, "positions": ["top","bottom"] },
+        { "model": "hardware/lug_single",     "slot": "hardware","count": 8, "distribution": "radial" },
+        { "model": "hardware/tension_rod",    "slot": "hardware","count": 8, "distribution": "radial_dual" },
+        { "model": "hardware/snare_strainer", "slot": "hardware" },
+        { "model": "hardware/snare_butt",     "slot": "hardware" },
+        { "model": "heads/head_14_batter",    "slot": "head",    "face": "batter" },
+        { "model": "heads/head_14_reso",      "slot": "head",    "face": "reso" }
+      ]
+    },
+    "drum_tom_12": {
+      "components": [
+        { "model": "shells/shell_tom_12_9",  "slot": "shell"    },
+        { "model": "hardware/hoop_12",       "slot": "hardware", "count": 2, "positions": ["top","bottom"] },
+        { "model": "hardware/lug_single",    "slot": "hardware", "count": 6, "distribution": "radial" },
+        { "model": "hardware/tension_rod",   "slot": "hardware", "count": 6, "distribution": "radial_dual" },
+        { "model": "heads/head_12_batter",   "slot": "head",     "face": "batter" },
+        { "model": "heads/head_12_reso",     "slot": "head",     "face": "reso" }
+      ]
+    },
+    "drum_ft_16": {
+      "components": [
+        { "model": "shells/shell_ft_16_16",  "slot": "shell"    },
+        { "model": "hardware/hoop_16",       "slot": "hardware", "count": 2, "positions": ["top","bottom"] },
+        { "model": "hardware/lug_double",    "slot": "hardware", "count": 8, "distribution": "radial" },
+        { "model": "hardware/tension_rod",   "slot": "hardware", "count": 8, "distribution": "radial_dual" },
+        { "model": "hardware/ft_bracket",    "slot": "hardware", "count": 3, "distribution": "radial_120" },
+        { "model": "hardware/ft_leg",        "slot": "hardware", "count": 3, "distribution": "radial_120" },
+        { "model": "heads/head_16_batter",   "slot": "head",     "face": "batter" },
+        { "model": "heads/head_14_reso",     "slot": "head",     "face": "reso" }
+      ]
+    }
+  }
+}

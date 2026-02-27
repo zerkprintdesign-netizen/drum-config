@@ -1,0 +1,683 @@
+{
+  "_meta": {
+    "brand": "Sonor",
+    "founded": 1875,
+    "hq": "Weida, Thuringia, Germany",
+    "parent": "Hoshino Gakki Co., Ltd. (since 2004)",
+    "website": "https://www.sonor.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "One of the oldest drum manufacturers in continuous production. Founded in Germany with a tradition of precision engineering. Famous for beech and hornbeam shell construction. Played by Phil Collins, Alex Van Halen, and Alan White."
+  },
+
+  "shellTechnology": {
+    "bearingEdges": {
+      "standard":  "45° with small roundover — clean fundamental, balanced attack and sustain",
+      "doubleCut": "45° outer / 40° inner — Sonor's precision double-cut profile on professional series. Slightly more wood-to-head contact than a pure 45° for added warmth.",
+      "bassDrum":  "30° outer / 45° inner — warm, focused bass drum tone"
+    },
+    "woodSpecies": {
+      "Maple":      "North American maple — warm, versatile, bright. Most common Sonor professional shell.",
+      "Birch":      "American birch — tight, focused, punchy. Excellent for studio and high-volume live work.",
+      "Beech":      "German/European beech (Rotbuche) — harder and denser than maple. Bright, defined, with a strong fundamental. Sonor's traditional flagship material.",
+      "Walnut":     "American walnut — darker, warmer than maple. Rich midrange, lower fundamental. Visually striking dark grain.",
+      "Oak":        "Oak (Eiche) — dense, hard, focused. Clear, woody fundamental with quick attack.",
+      "Hornbeam":   "German hornbeam (Weissbuche) — the hardest of all Sonor shell woods. Extremely dense, producing maximum projection and definition. Almost exclusively found in Sonor's SQ2 catalogue.",
+      "Ash":        "European ash — bright, slightly harder than maple. Strong attack with a clean, focused character."
+    },
+    "reinforcementRings": {
+      "name": "Beech Reinforcement Rings",
+      "description": "Internal beech hoops bonded to the inside of thin-shell drums at the bearing edge. Used in Sonor's Vintage series to stabilise thin shells while preserving their low-fundamental, warm resonant character. Similar in concept to Ludwig's maple re-rings, but using the hardness of beech for added edge definition.",
+      "usedOn": "Vintage series"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "aqx",
+      "name": "AQX",
+      "tier": "entry",
+      "target": "Beginner → advancing drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Maple",
+        "plies": 7,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Ball & rod tom arm (bass-drum-mounted)",
+        "bdClaws":  "Standard claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "white",          "name": "White",           "hex": "#F2F0EB", "type": "lacquer"  },
+        { "id": "black",          "name": "Black",           "hex": "#181818", "type": "lacquer"  },
+        { "id": "blue_fade",      "name": "Blue Fade",       "hex": "#1A3060", "type": "burst"    },
+        { "id": "bop",            "name": "Black Galaxy",    "hex": "#1A1A22", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "17507752",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 749
+        }
+      ],
+      "toneProfile": "Warm maple entry tone with good tuning range. A well-built first kit with Sonor's characteristic attention to fit and finish.",
+      "notes": "Sonor's most accessible series. Even at entry level, Sonor's manufacturing quality shows in consistent bearing edges and stable hardware."
+    },
+
+    {
+      "id": "aq2",
+      "name": "AQ2",
+      "tier": "intermediate",
+      "target": "Advancing / semi-professional drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 7,
+        "thickness_mm": 6.0,
+        "bearingEdge": "45° with roundover",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel (toms), 2.3mm die-cast (snare)",
+        "lugs":     "Low-mass single-bolt die-cast",
+        "tomMount": "I-Ring Tom Mount — rubber-lined single-point isolation",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "satin_transparent_black", "name": "Satin Transparent Black", "hex": "#242424", "type": "satin_lacquer" },
+        { "id": "satin_natural",           "name": "Satin Natural",           "hex": "#C49060", "type": "satin_lacquer" },
+        { "id": "satin_brown_burst",       "name": "Satin Brown Burst",       "hex": "#4A2010", "type": "burst"         },
+        { "id": "transparent_autumn",      "name": "Transparent Autumn",      "hex": "#8C3A10", "type": "burst"         },
+        { "id": "white_sparkle",           "name": "White Sparkle",           "hex": "#E8E8E0", "type": "sparkle"       },
+        { "id": "black_sparkle",           "name": "Black Sparkle",           "hex": "#1A1A1E", "type": "sparkle"       }
+      ],
+      "shellPacks": [
+        {
+          "sku": "17507780",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1199
+        },
+        {
+          "sku": "17507779",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 999
+        }
+      ],
+      "toneProfile": "Warm maple tone with good projection. The I-Ring mount gives a noticeable improvement in resonance over a basic arm clamp. A serious intermediate kit with professional pedigree.",
+      "notes": "The AQ2 represents Sonor's mainstream professional entry point. German-designed hardware quality sets it apart at this price level."
+    },
+
+    {
+      "id": "vintage",
+      "name": "Vintage",
+      "tier": "professional",
+      "target": "Vintage-tone professional / jazz / session drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Maple with beech reinforcement rings",
+        "plies": 3,
+        "thickness_mm": 7.0,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "reinforcementRings": "Beech re-rings at bearing edges",
+        "description": "Thin 3-ply maple shells with internal beech reinforcement hoops at each bearing edge. The thin construction lowers the fundamental frequency for a warm, full, vintage tone. Beech re-rings add edge stability and definition without dampening the shell body. A deliberately vintage-spec construction."
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Vintage ball-and-plate low-mass lug",
+        "tomMount": "Ball & rod tom arm — vintage-style single-arm mount",
+        "bdClaws":  "Standard die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "vintage_red_oyster",    "name": "Vintage Red Oyster",    "hex": "#8C1810", "type": "wrap"    },
+        { "id": "vintage_white_marine",  "name": "Vintage White Marine",  "hex": "#E8E8E2", "type": "wrap"    },
+        { "id": "vintage_blue_pearl",    "name": "Vintage Blue Pearl",    "hex": "#1A3A60", "type": "wrap"    },
+        { "id": "california_poppy",      "name": "California Poppy",      "hex": "#C05010", "type": "lacquer" },
+        { "id": "race_green",            "name": "Race Green",            "hex": "#1A3818", "type": "lacquer" },
+        { "id": "black",                 "name": "Vintage Black",         "hex": "#181818", "type": "lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "17507832",
+          "config": "3pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 14 }],
+            "snare":     []
+          },
+          "msrp": 1499
+        },
+        {
+          "sku": "17507833",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 14 }],
+            "snare":     []
+          },
+          "msrp": 1799
+        }
+      ],
+      "toneProfile": "Warm, low, full-bodied. The 3-ply construction and beech re-rings produce a rounded, musical tone with long sustain — the hallmark of classic vintage drum sound. Responds beautifully to brushes and lighter playing.",
+      "notes": "The Sonor Vintage is inspired by the warm, resonant character of American drum manufacturing from the 1950s–60s. Available in shallower bass drum depths (14\") suited to the vintage aesthetic and tone profile."
+    },
+
+    {
+      "id": "sq1",
+      "name": "SQ1",
+      "tier": "professional",
+      "target": "Working professional — studio and live",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "100% American Maple",
+        "plies": 7,
+        "thickness_mm": 5.6,
+        "bearingEdge": "45° / 40° double-cut — Sonor precision profile",
+        "interior": "natural lacquer",
+        "description": "Seven-ply American maple with Sonor's double-cut bearing edge. The 45° outer / 40° inner profile is a precision refinement of the standard 45° edge — increasing the contact area slightly for added warmth and sustain while maintaining clarity of attack. CNC-machined bearing edges ensure consistency across every shell."
+      },
+      "hardware": {
+        "hoops":    "2.3mm die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "SONOR low-mass die-cast lug — precision-machined, minimal shell contact",
+        "tomMount": "ITS (Intact Tom System) — fully isolated single-point suspension",
+        "bdClaws":  "Heavy-duty die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "satin_natural",            "name": "Satin Natural",             "hex": "#C49060", "type": "satin_lacquer" },
+        { "id": "piano_black",              "name": "Piano Black",               "hex": "#181818", "type": "lacquer"       },
+        { "id": "satin_birch",              "name": "Satin Birch",               "hex": "#B8884A", "type": "satin_lacquer" },
+        { "id": "transparent_black_burst",  "name": "Transparent Black Burst",   "hex": "#242420", "type": "burst"         },
+        { "id": "transparent_cherry_burst", "name": "Transparent Cherry Burst",  "hex": "#5A0808", "type": "burst"         },
+        { "id": "white",                    "name": "White",                     "hex": "#EEEDEA", "type": "lacquer"       }
+      ],
+      "shellPacks": [
+        {
+          "sku": "17507849",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2099
+        },
+        {
+          "sku": "17507850",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 17 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2599
+        }
+      ],
+      "toneProfile": "Clear, balanced American maple. Precision double-cut edges give a slightly fuller tone than a standard 45° without losing definition. Well-suited to modern recording, live work, and any genre requiring a versatile professional kit.",
+      "notes": "The SQ1 is Sonor's flagship non-custom professional series. CNC-precision bearing edges and the ITS isolation mount represent German engineering applied to high-volume production."
+    },
+
+    {
+      "id": "sq2",
+      "name": "SQ2",
+      "tier": "flagship",
+      "target": "Elite professional — bespoke instrument",
+      "madeIn": "Germany / Hoshino facility (custom order)",
+      "shellConstruction": {
+        "availableWoods": [
+          { "id": "american_maple",   "name": "American Maple",   "character": "Warm, versatile, full — the classic choice",                          "hex": "#C49060" },
+          { "id": "american_birch",   "name": "American Birch",   "character": "Tight, focused, punchy. Excellent projection for studio and loud live", "hex": "#B8784A" },
+          { "id": "german_beech",     "name": "German Beech (Rotbuche)", "character": "Bright, defined, hard. Strong fundamental, fast attack. Sonor's heritage wood", "hex": "#C89048" },
+          { "id": "walnut",           "name": "American Walnut",  "character": "Dark, warm, rich mid-range. Lower fundamental than maple. Visually striking", "hex": "#5A3818" },
+          { "id": "oak",              "name": "Oak (Eiche)",       "character": "Dense, hard, clear. Focused woody fundamental with quick attack",    "hex": "#A87838" },
+          { "id": "hornbeam",         "name": "German Hornbeam (Weissbuche)", "character": "Extreme density and hardness. Maximum projection and definition. The most focused shell Sonor makes", "hex": "#C8A870" },
+          { "id": "ash",              "name": "European Ash",     "character": "Bright, focused. Slightly harder than maple with stronger attack",    "hex": "#B89860" }
+        ],
+        "pliesAvailable": [5, 7, 9],
+        "bearingEdge": "45° / 40° double-cut — hand-finished",
+        "interior": "Natural lacquer",
+        "description": "Sonor's fully bespoke instrument. Each drum is custom-ordered to the player's specification: wood species, ply count, shell sizes and depths, finish, hardware colour, and lug style. CNC-milled bearing edges hand-finished by craftspeople. No two SQ2 kits are alike."
+      },
+      "hardware": {
+        "lugs":      "SONOR precision low-mass lug (or vintage-style ball-plate lug — buyer's choice)",
+        "tomMount":  "ITS+ (enhanced Intact Tom System) — fully floating, zero-contact shell suspension",
+        "bdClaws":   "Heavy-duty rubber-lined die-cast",
+        "hwColors":  ["Chrome", "Nickel", "Gold", "Black Chrome", "Copper"]
+      },
+      "finishCategories": {
+        "NaturalOil": {
+          "description": "Penetrating oil finish — maximises resonance by leaving the shell almost entirely uncoated.",
+          "examples": [
+            { "id": "natural_oil_maple",   "name": "Natural Oil — Maple",    "hex": "#C49060", "type": "satin_oil" },
+            { "id": "natural_oil_walnut",  "name": "Natural Oil — Walnut",   "hex": "#5A3818", "type": "satin_oil" },
+            { "id": "natural_oil_beech",   "name": "Natural Oil — Beech",    "hex": "#C89048", "type": "satin_oil" },
+            { "id": "natural_oil_hornbeam","name": "Natural Oil — Hornbeam", "hex": "#C8A870", "type": "satin_oil" }
+          ]
+        },
+        "SatinLacquer": {
+          "description": "Satin lacquer — thin coat for a refined, low-sheen look that preserves wood grain character.",
+          "examples": [
+            { "id": "satin_natural",  "name": "Satin Natural",  "hex": "#C49060", "type": "satin_lacquer" },
+            { "id": "satin_black",    "name": "Satin Black",    "hex": "#242424", "type": "satin_lacquer" },
+            { "id": "satin_walnut",   "name": "Satin Walnut",   "hex": "#5A3818", "type": "satin_lacquer" }
+          ]
+        },
+        "GlossLacquer": {
+          "description": "High-gloss lacquer. Mirror-like finish. Full colour or transparent over natural wood.",
+          "examples": [
+            { "id": "piano_black",       "name": "Piano Black",         "hex": "#181818", "type": "lacquer" },
+            { "id": "trans_cherry",      "name": "Transparent Cherry",  "hex": "#5A0808", "type": "burst"   },
+            { "id": "trans_blue",        "name": "Transparent Blue",    "hex": "#1A2858", "type": "burst"   },
+            { "id": "trans_black_burst", "name": "Transparent Black Burst","hex": "#242420","type": "burst" }
+          ]
+        }
+      },
+      "shellPacks": [
+        { "sku": "SQ2-4PC-MF",   "config": "4pc — Maple (entry config)", "sizes": { "bassDrum": [{"d": 22, "h": 17}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 5499 },
+        { "sku": "SQ2-5PC-MF",   "config": "5pc — Maple",               "sizes": { "bassDrum": [{"d": 22, "h": 17}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 14, "h": 14}, {"d": 16, "h": 16}], "snare": [] }, "msrp_from": 6999 },
+        { "sku": "SQ2-4PC-HB",   "config": "4pc — Hornbeam",            "sizes": { "bassDrum": [{"d": 22, "h": 17}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 7499 },
+        { "sku": "SQ2-4PC-WN",   "config": "4pc — Walnut",              "sizes": { "bassDrum": [{"d": 22, "h": 17}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 6499 }
+      ],
+      "toneProfile": "Entirely defined by the chosen wood and ply count. The SQ2 is the most tonally diverse flagship kit in this collection — maple for warmth, birch for punch, beech for brightness, walnut for darkness, hornbeam for maximum definition. Every configuration is a fundamentally different instrument.",
+      "notes": "Fully custom order. Shell sizes, depths, wood, ply count, finish, hardware — all specified by the buyer. Lead time: 4–6 months. No two SQ2 kits are identical. The benchmark of Sonor's German engineering heritage."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Kompressor — Maple",
+      "description": "Sonor's Kompressor construction uses a compression-moulded shell — the shell is formed under high pressure for maximum dimensional precision. The result is a perfectly round, resonant shell with highly consistent acoustic properties from drum to drum.",
+      "shellMaterial": "Maple (compression-moulded)",
+      "plies": 10,
+      "strainer": "S-4000 throw-off (infinite tension adjustment)",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45° / 40° double-cut",
+      "models": [
+        { "id": "kmp_1455", "material": "Kompressor Maple", "d": 14, "h": 5.5, "finish": "Natural", "hex": "#C49060", "tone": "Warm, precise maple. Compression moulding delivers a shell that is more dimensionally perfect than conventionally constructed drums. Every rimshot is exactly reproducible.", "msrp": 499 },
+        { "id": "kmp_1465", "material": "Kompressor Maple", "d": 14, "h": 6.5, "finish": "Natural", "hex": "#C49060", "tone": "Deeper Kompressor. More body and sustain. Commanding and warm.", "msrp": 549 }
+      ]
+    },
+
+    {
+      "series": "Kompressor — Beech",
+      "description": "Kompressor construction applied to German beech. Beech is harder and denser than maple — delivering a brighter, more defined tone with stronger high-frequency content. A classic Sonor material in a precision-engineered shell.",
+      "shellMaterial": "German Beech (Rotbuche)",
+      "plies": 10,
+      "strainer": "S-4000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45° / 40° double-cut",
+      "models": [
+        { "id": "kbc_1455", "material": "Kompressor Beech", "d": 14, "h": 5.5, "finish": "Natural Beech", "hex": "#C89048", "tone": "Bright, focused, clear. Beech produces a stronger high-end crack than maple with a crisper fundamental. Excellent snare separation in a mix.", "msrp": 549 },
+        { "id": "kbc_1465", "material": "Kompressor Beech", "d": 14, "h": 6.5, "finish": "Natural Beech", "hex": "#C89048", "tone": "Deeper beech character. More projection and authority. Strong crack with defined mid-range.", "msrp": 599 }
+      ]
+    },
+
+    {
+      "series": "Kompressor — Steel",
+      "description": "Sonor's Kompressor steel snare. Seamless steel shell with precision-machined bearing edges and Sonor's double-cut profile for a controlled, focused metal crack.",
+      "shellMaterial": "Seamless steel",
+      "thickness_mm": 1.0,
+      "strainer": "S-4000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "kst_1455", "material": "Steel", "d": 14, "h": 5.5, "tone": "Bright, cutting, explosive. Classic steel snare crack with Sonor's precision edge work for added focus and control.", "hex": "#A8A8B0", "msrp": 449 },
+        { "id": "kst_1465", "material": "Steel", "d": 14, "h": 6.5, "tone": "Deeper steel tone. More body and sustain. Very loud with strong projection.", "hex": "#A8A8B0", "msrp": 499 }
+      ]
+    },
+
+    {
+      "series": "Kompressor — Brass",
+      "description": "Kompressor brass. Warm, rich mid-range crack — the warmest of the metal snare options. Brass adds darkness and complexity to the standard metal attack.",
+      "shellMaterial": "Brass",
+      "thickness_mm": 1.2,
+      "strainer": "S-4000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "kbr_1455", "material": "Brass", "d": 14, "h": 5.5, "tone": "Warm, dark crack. Rich mid-range. More musical than steel — sits warmly in a mix without harshness.", "hex": "#C0952A", "msrp": 499 },
+        { "id": "kbr_1465", "material": "Brass", "d": 14, "h": 6.5, "tone": "Deeper brass character. More body. Authoritative crack with full low-end weight.", "hex": "#C0952A", "msrp": 549 }
+      ]
+    },
+
+    {
+      "series": "SQ2 Custom Snare — Maple",
+      "madeIn": "Custom",
+      "strainer": "S-4000 infinite throw-off",
+      "hoops": "2.3mm die-cast or wood hoops (buyer's choice)",
+      "bearingEdge": "45° / 40° double-cut — hand-finished",
+      "hwColors": ["Chrome", "Nickel", "Gold", "Black Chrome", "Copper"],
+      "models": [
+        { "id": "sq2_sd_maple_55_nat",  "material": "SQ2 Maple", "d": 14, "h": 5.5, "finish": "Natural Oil",  "hex": "#C49060", "tone": "Hand-crafted maple snare. Warm, full, and expressive. Each SQ2 snare is individually finished — no two are identical.", "msrp_from": 799 },
+        { "id": "sq2_sd_maple_65_nat",  "material": "SQ2 Maple", "d": 14, "h": 6.5, "finish": "Natural Oil",  "hex": "#C49060", "tone": "Deeper SQ2 maple. More power. The gold standard of a warm, crafted wood snare.", "msrp_from": 849 }
+      ]
+    },
+
+    {
+      "series": "SQ2 Custom Snare — Hornbeam",
+      "madeIn": "Custom",
+      "strainer": "S-4000 infinite throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45° / 40° double-cut — hand-finished",
+      "models": [
+        { "id": "sq2_sd_hornbeam_55",  "material": "SQ2 Hornbeam", "d": 14, "h": 5.5, "finish": "Natural Oil Hornbeam", "hex": "#C8A870", "tone": "The rarest and most focused of all Sonor snares. Hornbeam's extreme density produces maximum attack definition, enormous projection, and a very clear, penetrating crack. Not warm — brilliant.", "msrp_from": 999 }
+      ]
+    },
+
+    {
+      "series": "Vintage Snare",
+      "shellMaterial": "Maple with beech re-rings",
+      "plies": 3,
+      "strainer": "Vintage-style throw-off",
+      "hoops": "1.6mm triple-flanged",
+      "bearingEdge": "45°",
+      "reinforcementRings": true,
+      "models": [
+        { "id": "vtg_sd_55_ro",  "material": "Vintage Maple", "d": 14, "h": 5.5, "finish": "Vintage Red Oyster",   "hex": "#8C1810", "tone": "Warm, round, full — the classic vintage wood snare character. Long sustain with a soft, musical crack. Beautiful with brushes.", "msrp": 499 },
+        { "id": "vtg_sd_55_wm",  "material": "Vintage Maple", "d": 14, "h": 5.5, "finish": "Vintage White Marine", "hex": "#E8E8E2", "tone": "Same tone, classic white marine finish.", "msrp": 499 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "dp472r",
+        "name": "DP472R",
+        "series": "400",
+        "tier": "entry",
+        "type": "single",
+        "drive": "Single chain",
+        "features": ["Spring tension adjust", "Standard beater", "Compact base"],
+        "msrp": 99
+      },
+      {
+        "id": "dp2000c",
+        "name": "DP2000C",
+        "series": "2000",
+        "tier": "professional",
+        "type": "single",
+        "drive": "Double chain",
+        "features": [
+          "Double chain drive",
+          "Three-position cam (adjustable feel)",
+          "Ball-bearing hinge",
+          "Adjustable footboard angle",
+          "Dual-surface beater (felt/hard)",
+          "Memory lock base"
+        ],
+        "msrp": 249
+      },
+      {
+        "id": "dp2000dt",
+        "name": "DP2000DT",
+        "series": "2000",
+        "tier": "professional",
+        "type": "double",
+        "drive": "Double chain",
+        "features": [
+          "All DP2000C features on both sides",
+          "Precision drive linkage",
+          "Independent spring and footboard adjustment",
+          "Carry bag included"
+        ],
+        "msrp": 449
+      },
+      {
+        "id": "pb2000",
+        "name": "PB2000 Perfect Balance",
+        "series": "Perfect Balance",
+        "tier": "flagship",
+        "type": "single",
+        "drive": "Direct drive",
+        "description": "Sonor's flagship pedal featuring the Perfect Balance mechanism — a counterweight system that balances the mass of the beater so the footboard returns to a neutral position without spring tension. Players can remove or reduce spring tension entirely, relying on the counterweight for the return stroke. Produces an exceptionally natural, unassisted feel.",
+        "features": [
+          "Perfect Balance counterweight system — spring-optional return stroke",
+          "Direct drive: 1:1 footboard-to-beater transfer",
+          "Adjustable counterweight position",
+          "Multiple footboard angle positions",
+          "All-bearing construction",
+          "Interchangeable beater weights"
+        ],
+        "msrp": 449
+      },
+      {
+        "id": "pb2000dt",
+        "name": "PB2000DT Perfect Balance Double",
+        "series": "Perfect Balance",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Direct drive",
+        "features": [
+          "All PB2000 features on both sides",
+          "Precision direct-drive linkage",
+          "Semi-hard carry case"
+        ],
+        "msrp": 699
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "hh472wm",
+        "name": "HH472WM",
+        "series": "400",
+        "tier": "entry",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Single",
+        "features": ["Basic spring tension", "Adjustable height"],
+        "msrp": 79
+      },
+      {
+        "id": "hh2000s",
+        "name": "HH2000S",
+        "series": "2000",
+        "tier": "professional",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Memory locks throughout",
+          "Adjustable spring tension",
+          "Quick-release clutch"
+        ],
+        "msrp": 179
+      },
+      {
+        "id": "hh2000do",
+        "name": "HH2000DO",
+        "series": "2000",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "2-leg open base for double-pedal clearance",
+          "All HH2000S features"
+        ],
+        "msrp": 199
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "ss472xm",
+        "name": "SS472XM",
+        "series": "400",
+        "tier": "entry",
+        "bracing": "Double",
+        "tilter": "Standard basket tilt",
+        "features": ["3 basket arms", "Double-braced", "Basic height adjustment"],
+        "msrp": 69
+      },
+      {
+        "id": "ss2000",
+        "name": "SS2000",
+        "series": "2000",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Infinitely adjustable toothless tilter",
+        "features": [
+          "Toothless infinite tilter — smooth adjustment to any angle",
+          "Heavy-duty double-braced",
+          "Memory locks",
+          "3 rubber basket arms"
+        ],
+        "msrp": 129
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "cs472",
+        "name": "CS472 Boom",
+        "series": "400",
+        "tier": "entry",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Memory lock", "Standard tilter", "Boom arm"],
+        "msrp": 79
+      },
+      {
+        "id": "cs2000b",
+        "name": "CS2000B Boom",
+        "series": "2000",
+        "tier": "professional",
+        "type": "boom",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Memory locks throughout",
+          "Infinite tilter",
+          "Counterweighted boom arm"
+        ],
+        "msrp": 129
+      },
+      {
+        "id": "cs2000s",
+        "name": "CS2000S Straight",
+        "series": "2000",
+        "tier": "professional",
+        "type": "straight",
+        "bracing": "Double",
+        "features": ["Heavy-duty", "Memory locks", "Infinite tilter"],
+        "msrp": 109
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "400hw",
+        "name": "Sonor 400 Hardware Pack",
+        "series": "400",
+        "tier": "entry",
+        "includes": ["HH472WM hi-hat stand", "DP472R single pedal", "SS472XM snare stand", "CS472 boom stand x2"],
+        "msrp": 299
+      },
+      {
+        "id": "2000hw",
+        "name": "Sonor 2000 Hardware Pack",
+        "series": "2000",
+        "tier": "professional",
+        "includes": ["HH2000S hi-hat stand", "DP2000C single pedal", "SS2000 snare stand", "CS2000B boom stand x2"],
+        "msrp": 649
+      }
+    ],
+
+    "thrones": [
+      { "id": "dt472",    "name": "DT472",    "series": "400",  "tier": "entry",        "top": "Round 13\"",          "base": "Tripod",              "msrp": 79  },
+      { "id": "dt2000m",  "name": "DT2000M",  "series": "2000", "tier": "professional", "top": "Round 14\" contoured","base": "Double-braced",       "features": ["Velcro height lock", "Memory foam"], "msrp": 169 },
+      { "id": "dt3000s",  "name": "DT3000S",  "series": "3000", "tier": "flagship",     "top": "Saddle seat (backless tractor)", "base": "Heavy-gauge double-braced tripod", "features": ["Saddle design for extended playing", "Non-slip silicone seat"], "msrp": 269 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "ITS": {
+      "name": "ITS (Intact Tom System)",
+      "description": "Sonor's professional tom suspension system. A single rubber-isolated contact point supports the shell with minimal physical contact. The shell hangs freely from the mount bracket rather than being clamped, eliminating resonance choke. Used on AQ2, SQ1, and SQ2 series.",
+      "usedOn": "AQ2, SQ1, SQ2"
+    },
+    "Kompressor": {
+      "name": "Kompressor Shell Construction",
+      "description": "Sonor's compression-moulded shell technology. Shells are formed under high hydraulic pressure, producing a shell that is more dimensionally precise than conventionally laminated constructions. The compressed shell has a more consistent wall thickness and bearing surface, ensuring even tension distribution and precise, reproducible tone.",
+      "usedOn": "Kompressor snare drum series"
+    },
+    "DoubleCutEdge": {
+      "name": "45°/40° Double-Cut Bearing Edge",
+      "description": "Sonor's precision bearing edge profile for professional series. A 45° outer cut meets a 40° inner cut — creating a slightly wider contact surface than a standard 45° edge. This increases the area of wood in contact with the drumhead, adding a small amount of warmth and sustain while maintaining attack clarity. CNC-machined for perfect consistency.",
+      "usedOn": "SQ1, SQ2, Kompressor series"
+    },
+    "PerfectBalance": {
+      "name": "Perfect Balance Pedal Mechanism",
+      "description": "Sonor's unique pedal technology. A counterweight is positioned on the opposite side of the beater shaft from the beater itself, balancing the rotational mass so the beater naturally returns to a neutral (slightly open) position without spring tension. Players can reduce or eliminate spring tension entirely and rely on the counterweight for the return stroke — a fundamentally different and highly natural pedal feel that many players find reduces fatigue and increases speed.",
+      "usedOn": "PB2000, PB2000DT Perfect Balance pedals"
+    },
+    "SQ2Customisation": {
+      "name": "SQ2 Custom Configuration",
+      "description": "Sonor's SQ2 is specified entirely by the buyer. Wood species (from maple to hornbeam), ply count (5, 7, or 9), shell sizes, shell depths, finish, hardware colour, and lug style are all chosen at order. Each SQ2 is built to order and hand-finished. No catalogue SQ2 kit exists — every one is unique.",
+      "leadTime": "4–6 months",
+      "woodOptions": ["American Maple", "American Birch", "German Beech", "Walnut", "Oak", "Hornbeam", "Ash"],
+      "hardwareColors": ["Chrome", "Nickel", "Gold", "Black Chrome", "Copper"]
+    },
+    "VintageConstruction": {
+      "name": "Vintage Shell Construction",
+      "description": "Sonor's Vintage series uses 3-ply maple shells with internal beech reinforcement rings at each bearing edge — a deliberately retro construction that recreates the tonal character of American and European drums from the 1950s–1960s. The thin maple body produces a low fundamental with long, warm sustain. Beech re-rings stiffen the bearing edge without dampening the shell body.",
+      "usedOn": "Vintage series kits and snare drums"
+    }
+  },
+
+  "finishTypes": {
+    "natural":       { "description": "Sealed natural wood grain, no colour coating. Full character of the raw wood visible.", "roughness": 0.88, "metalness": 0.00 },
+    "satin_lacquer": { "description": "Satin lacquer coat. Low sheen, warm look. Allows wood grain to show.", "roughness": 0.72, "metalness": 0.01 },
+    "lacquer":       { "description": "High-gloss sprayed lacquer. Mirror-like surface.", "roughness": 0.50, "metalness": 0.02 },
+    "burst":         { "description": "Transparent colour fade — centre colour to natural edge or dark-to-light.", "roughness": 0.55, "metalness": 0.01 },
+    "satin_oil":     { "description": "Penetrating satin oil finish. Maximum resonance, raw wood feel. Used on natural-finish SQ2 drums.", "roughness": 0.92, "metalness": 0.00 },
+    "wrap":          { "description": "PVC oyster or sparkle wrap. Traditional road-durable finish.", "roughness": 0.65, "metalness": 0.00 },
+    "sparkle":       { "description": "Large-particle glitter/metallic flake wrap.", "roughness": 0.50, "metalness": 0.12 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name": "Chrome",       "hex": "#C8C8C8", "roughness": 0.06, "metalness": 1.00 },
+    "nickel":       { "name": "Nickel",       "hex": "#B8B8B0", "roughness": 0.10, "metalness": 0.96 },
+    "black_chrome": { "name": "Black Chrome", "hex": "#262628", "roughness": 0.22, "metalness": 0.88 },
+    "gold":         { "name": "Gold",         "hex": "#C0982A", "roughness": 0.18, "metalness": 0.96 },
+    "copper":       { "name": "Copper",       "hex": "#A86040", "roughness": 0.22, "metalness": 0.94 }
+  }
+}

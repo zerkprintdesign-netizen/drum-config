@@ -1,0 +1,392 @@
+{
+  "_meta": {
+    "brand": "LP (Latin Percussion)",
+    "slug": "lp",
+    "country": "USA",
+    "founded": 1964,
+    "headquarters": "Garfield, NJ",
+    "description": "Latin Percussion (LP) is the world's foremost manufacturer of Latin percussion instruments. Founded in 1964 by Martin Cohen, LP created the first professional-quality congas made outside of Cuba and set the standard for concert-grade Latin percussion. Their instruments are played on stages, studios, and streets worldwide."
+  },
+
+  "percussion": {
+
+    "congas": [
+      {
+        "id": "aspire-11",
+        "name": "Aspire 11\" Conga",
+        "series": "Aspire",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Entry-level hardwood stave conga with chrome lug hardware and genuine rawhide head. A great starting instrument for players moving up from entry plastic shells.",
+        "sizes": [{ "diameter": 11, "depth": 28, "label": "11\"" }],
+        "msrp": 299
+      },
+      {
+        "id": "aspire-1175-tumba",
+        "name": "Aspire 11.75\" Tumba",
+        "series": "Aspire",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Entry-level tumba. Deeper pitch and more bass than the standard 11\" conga. Natural finish hardwood, chrome hardware.",
+        "sizes": [{ "diameter": 11.75, "depth": 30, "label": "11.75\"" }],
+        "msrp": 329
+      },
+      {
+        "id": "matador-11",
+        "name": "Matador 11\" Conga",
+        "series": "Matador",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Mid-level hardwood stave conga with heavier chrome hardware and better head tension range than Aspire. Warm, full sound suitable for live performance.",
+        "sizes": [{ "diameter": 11, "depth": 28, "label": "11\"" }],
+        "msrp": 499
+      },
+      {
+        "id": "matador-1175-tumba",
+        "name": "Matador 11.75\" Tumba",
+        "series": "Matador",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Mid-level tumba. Large drum, deep bass. Chrome hardware. Solid road-ready construction.",
+        "sizes": [{ "diameter": 11.75, "depth": 30, "label": "11.75\"" }],
+        "msrp": 549
+      },
+      {
+        "id": "classic-quinto",
+        "name": "Classic Quinto 10\"",
+        "series": "Classic",
+        "material": "Hardwood stave (natural)",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Professional hardwood stave quinto. Bright, cutting tone — the lead voice in a three-conga set. Heavyweight chrome hardware.",
+        "sizes": [{ "diameter": 10, "depth": 26, "label": "10\"" }],
+        "msrp": 599,
+        "flagship": true
+      },
+      {
+        "id": "classic-11",
+        "name": "Classic 11\" Conga",
+        "series": "Classic",
+        "material": "Hardwood stave (natural)",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Professional Classic conga — the benchmark LP stave-shell design. Rich, warm fundamental with excellent projection. Heavyweight chrome hardware and a premium Napa skin head.",
+        "sizes": [{ "diameter": 11, "depth": 28, "label": "11\"" }],
+        "msrp": 649,
+        "flagship": true
+      },
+      {
+        "id": "classic-1175-tumba",
+        "name": "Classic 11.75\" Tumba",
+        "series": "Classic",
+        "material": "Hardwood stave (natural)",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Professional Classic tumba. Deep, authoritative bass. Same premium hardware and head as the 11\" Classic. Studio and stage standard.",
+        "sizes": [{ "diameter": 11.75, "depth": 30, "label": "11.75\"" }],
+        "msrp": 699,
+        "flagship": true
+      },
+      {
+        "id": "galaxy-11",
+        "name": "Galaxy Fiberglass 11\" Conga",
+        "series": "Galaxy",
+        "material": "Fiberglass",
+        "finish": "Various (painted)",
+        "tuning": "lug",
+        "description": "Fiberglass shell with a loud, bright, projecting tone. Weather-resistant — ideal for outdoor performance and studio work where visual impact matters. Available in multiple finishes.",
+        "sizes": [{ "diameter": 11, "depth": 28, "label": "11\"" }],
+        "msrp": 599
+      },
+      {
+        "id": "galaxy-1175-tumba",
+        "name": "Galaxy Fiberglass 11.75\" Tumba",
+        "series": "Galaxy",
+        "material": "Fiberglass",
+        "finish": "Various (painted)",
+        "tuning": "lug",
+        "description": "Fiberglass tumba. Big, punchy bass with the visual impact of the Galaxy line.",
+        "sizes": [{ "diameter": 11.75, "depth": 30, "label": "11.75\"" }],
+        "msrp": 649
+      },
+      {
+        "id": "geniii-11",
+        "name": "Generation III 11\" Conga",
+        "series": "Generation III",
+        "material": "Hardwood stave (patented ring system)",
+        "finish": "Natural Satin",
+        "tuning": "lug",
+        "description": "LP's top-of-the-line conga. Patented stainless steel ring eliminates metal-to-wood contact for superior resonance. Napa skin head, quick-release brackets. The professional's choice.",
+        "sizes": [{ "diameter": 11, "depth": 28, "label": "11\"" }],
+        "msrp": 899,
+        "flagship": true
+      },
+      {
+        "id": "geniii-1175-tumba",
+        "name": "Generation III 11.75\" Tumba",
+        "series": "Generation III",
+        "material": "Hardwood stave (patented ring system)",
+        "finish": "Natural Satin",
+        "tuning": "lug",
+        "description": "Flagship LP tumba. Maximum bass and resonance. Same patented hardware system as the Generation III conga.",
+        "sizes": [{ "diameter": 11.75, "depth": 30, "label": "11.75\"" }],
+        "msrp": 999,
+        "flagship": true
+      },
+      {
+        "id": "compact-975",
+        "name": "Compact Conga 9.75\"",
+        "series": "Compact",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Smaller-bodied conga for children, smaller players, or compact stage setups. Genuine rawhide head, standard lug hardware.",
+        "sizes": [{ "diameter": 9.75, "depth": 22, "label": "9.75\"" }],
+        "msrp": 249
+      }
+    ],
+
+    "bongos": [
+      {
+        "id": "aspire-bongos",
+        "name": "Aspire Bongos",
+        "series": "Aspire",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Entry-level hardwood stave bongos (7\" macho / 8\" hembra pair). Chrome hardware, rawhide heads. A solid first pair.",
+        "sizes": [
+          { "diameter": 7, "depth": 6, "label": "7\" macho" },
+          { "diameter": 8, "depth": 6, "label": "8\" hembra" }
+        ],
+        "msrp": 149
+      },
+      {
+        "id": "matador-bongos",
+        "name": "Matador Bongos",
+        "series": "Matador",
+        "material": "Hardwood stave",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Mid-level hardwood bongo pair with heavier hardware and better head tensionability. Warm, full sound suited for live performance.",
+        "sizes": [
+          { "diameter": 7, "depth": 6, "label": "7\" macho" },
+          { "diameter": 8, "depth": 6, "label": "8\" hembra" }
+        ],
+        "msrp": 249
+      },
+      {
+        "id": "classic-bongos",
+        "name": "Classic Bongos",
+        "series": "Classic",
+        "material": "Hardwood stave (natural)",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Professional hardwood stave bongos. The same shell quality as the Classic conga line. Heavyweight chrome hardware and premium Napa skin heads.",
+        "sizes": [
+          { "diameter": 7, "depth": 6, "label": "7\" macho" },
+          { "diameter": 8, "depth": 6, "label": "8\" hembra" }
+        ],
+        "msrp": 399,
+        "flagship": true
+      },
+      {
+        "id": "geniii-bongos",
+        "name": "Generation III Bongos",
+        "series": "Generation III",
+        "material": "Hardwood stave (patented ring system)",
+        "finish": "Natural Satin",
+        "tuning": "lug",
+        "description": "Flagship LP bongos. Patented stainless ring system provides superior resonance. Matched to Generation III congas for a cohesive professional rig.",
+        "sizes": [
+          { "diameter": 7, "depth": 6, "label": "7\" macho" },
+          { "diameter": 8, "depth": 6, "label": "8\" hembra" }
+        ],
+        "msrp": 599,
+        "flagship": true
+      }
+    ],
+
+    "cajons": [
+      {
+        "id": "lpcj",
+        "name": "LP Cajon",
+        "series": "Standard",
+        "material": "Birch",
+        "finish": "Natural",
+        "description": "LP's standard cajon. Birch construction with adjustable internal snare. Warm bass and crisp slap with a balanced, musical tone.",
+        "sizes": [{ "diameter": 12, "depth": 12, "label": "12×12×24\"" }],
+        "msrp": 199
+      },
+      {
+        "id": "pocket-cajon",
+        "name": "Pocket Cajon",
+        "series": "Pocket",
+        "material": "Birch",
+        "finish": "Natural",
+        "description": "Compact cajon for travel, rehearsal, or smaller stages. Same tonal quality as the full-size LP cajon in a portable size.",
+        "sizes": [{ "diameter": 9, "depth": 9, "label": "9×9×16\"" }],
+        "msrp": 99
+      }
+    ],
+
+    "cowbells": [
+      {
+        "id": "black-beauty",
+        "name": "Black Beauty Cowbell",
+        "series": "Signature",
+        "material": "Steel",
+        "finish": "Black powder coat",
+        "description": "The most recorded cowbell in history. Deep, rich, authoritative tone. Industry standard for rock, pop, funk, and Latin sessions. The original LP cowbell design.",
+        "sizes": [{ "diameter": 6, "depth": 8, "label": "6\"" }],
+        "msrp": 39,
+        "flagship": true
+      },
+      {
+        "id": "mambo-6",
+        "name": "Mambo Bell 6\"",
+        "series": "Mambo",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "6\" mambo cowbell. Bright, cutting, high-pitched tone. Classic for Latin percussion setups.",
+        "sizes": [{ "diameter": 6, "depth": 6, "label": "6\"" }],
+        "msrp": 29
+      },
+      {
+        "id": "mambo-7",
+        "name": "Mambo Bell 7\"",
+        "series": "Mambo",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "7\" mambo cowbell. Mid-pitched, full tone. Standard for Latin orchestra and salsa.",
+        "sizes": [{ "diameter": 7, "depth": 7, "label": "7\"" }],
+        "msrp": 32
+      },
+      {
+        "id": "mambo-8",
+        "name": "Mambo Bell 8\"",
+        "series": "Mambo",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "8\" mambo cowbell. Lower, warmer tone with more volume. Great for larger rooms and live settings.",
+        "sizes": [{ "diameter": 8, "depth": 8, "label": "8\"" }],
+        "msrp": 39
+      },
+      {
+        "id": "salsa-bell",
+        "name": "Salsa Bell",
+        "series": "Salsa",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "Purpose-designed salsa cowbell. Bright, high-pitched attack with a tight, punchy decay. The go-to for salsa clave and pop cowbell parts.",
+        "sizes": [{ "diameter": 5, "depth": 6, "label": "5\"" }],
+        "msrp": 29
+      },
+      {
+        "id": "ridge-rider",
+        "name": "Ridge Rider Cowbell",
+        "series": "Ridge Rider",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "LP's professional-grade rock cowbell. Extra mass and unique ridge design gives a full, loud, open tone that cuts through loud drum mixes.",
+        "sizes": [{ "diameter": 7, "depth": 8, "label": "7\"" }],
+        "msrp": 35,
+        "flagship": true
+      },
+      {
+        "id": "cowbell-no1",
+        "name": "Cowbell No. 1",
+        "series": "Original",
+        "material": "Steel",
+        "finish": "Natural",
+        "description": "LP's original cowbell design — the one that started it all. Distinctive open, ringing tone. Still made to the same spec since the 1960s.",
+        "sizes": [{ "diameter": 6, "depth": 7, "label": "6\"" }],
+        "msrp": 25
+      }
+    ],
+
+    "djembes": [
+      {
+        "id": "aspire-10",
+        "name": "Aspire Djembe 10\"",
+        "series": "Aspire",
+        "material": "Hardwood",
+        "finish": "Natural",
+        "tuning": "rope",
+        "description": "Entry-level rope-tuned djembe with hardwood shell and synthetic head. Lightweight and durable. Good tone for practice and casual performance.",
+        "sizes": [{ "diameter": 10, "depth": 23, "label": "10\"" }],
+        "msrp": 149
+      },
+      {
+        "id": "aspire-12",
+        "name": "Aspire Djembe 12\"",
+        "series": "Aspire",
+        "material": "Hardwood",
+        "finish": "Natural",
+        "tuning": "rope",
+        "description": "Larger Aspire djembe. More bass and volume than the 10\". Synthetic head, hardwood shell.",
+        "sizes": [{ "diameter": 12, "depth": 26, "label": "12\"" }],
+        "msrp": 199
+      },
+      {
+        "id": "world-beat-kente",
+        "name": "World Beat Kente Djembe 12\"",
+        "series": "World Beat",
+        "material": "Hardwood",
+        "finish": "Kente fabric wrap",
+        "tuning": "rope",
+        "description": "Professional rope-tuned djembe with a genuine goat skin head and beautiful Kente fabric-wrapped hardwood shell. Rich, warm tone. Hand-finished. A striking stage instrument.",
+        "sizes": [{ "diameter": 12, "depth": 26, "label": "12\"" }],
+        "msrp": 349,
+        "flagship": true
+      }
+    ],
+
+    "tambourines": [
+      {
+        "id": "rock-tambourine",
+        "name": "Rock Tambourine",
+        "series": "Rock",
+        "material": "Plastic frame",
+        "finish": "Black",
+        "description": "The standard LP Rock Tambourine with steel jingles and a nylon head. Loud, bright, and cutting. Used everywhere from Broadway to stadium rock.",
+        "sizes": [{ "diameter": 10, "depth": 2, "label": "10\"" }],
+        "msrp": 49,
+        "flagship": true
+      },
+      {
+        "id": "lp234",
+        "name": "LP234 Tambourine",
+        "series": "Standard",
+        "material": "Wood frame",
+        "finish": "Natural",
+        "description": "Classic wood-frame tambourine with dual-row steel jingles and no head. Warm, musical jingle sound. A studio and orchestral favourite.",
+        "sizes": [{ "diameter": 10, "depth": 2, "label": "10\"" }],
+        "msrp": 35
+      },
+      {
+        "id": "jingle-tambourine",
+        "name": "Jingles Tambourine",
+        "series": "Jingles",
+        "material": "Plastic frame",
+        "finish": "Various",
+        "description": "Entry-level jingle tambourine without a head. Simple, affordable, and loud. Good for schoolband or casual use.",
+        "sizes": [{ "diameter": 8, "depth": 2, "label": "8\"" }],
+        "msrp": 19
+      }
+    ]
+
+  },
+
+  "hardware": {
+    "bassDrumPedals": [],
+    "hiHatStands": [],
+    "snareStands": [],
+    "cymbalStands": [],
+    "thrones": []
+  }
+}

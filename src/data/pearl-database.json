@@ -1,0 +1,803 @@
+{
+  "_meta": {
+    "brand": "Pearl",
+    "founded": 1946,
+    "hq": "Chiba, Japan (Global) / Nashville, Tennessee, USA (Americas)",
+    "website": "https://www.pearldrum.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "World's largest drum manufacturer by volume. Founded in Tokyo by Katsumi Yanagisawa."
+  },
+
+  "shellTechnology": {
+    "SST": {
+      "name": "Superior Shell Technology",
+      "description": "Pearl's bearing edge system that optimises edge profiles per drum type. Different angles are applied to toms, bass drums, and snare drums to maximise each drum's fundamental note clarity and resonance.",
+      "edges": {
+        "toms":     "45° outer cut with 1mm roundover — balanced attack and sustain",
+        "bassDrum": "30° outer / 45° inner — warm fundamental, focused attack",
+        "snare":    "45° outer with centred snare bed — maximum wire contact and crack"
+      },
+      "usedOn": "Decade Maple and above"
+    },
+    "shellThicknesses": {
+      "standard":   "6–7 ply at ~5.5–6.0mm — Export, Decade Maple, SSS",
+      "thin":       "6 ply at ~4.5mm (MCT) — lower fundamental, increased resonance",
+      "ultraThin":  "4 ply at ~3.0mm (MMR) — extreme sensitivity and resonance"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "roadshow",
+      "name": "Roadshow",
+      "tier": "entry",
+      "target": "Beginner / student",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.5mm triple-flanged steel",
+        "lugs":     "Standard steel",
+        "tomMount": "ATC (All-Terrain Clamp) — tilts and rotates to any position without tools",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "jet_black",     "name": "Jet Black",     "hex": "#1A1A1A", "type": "lacquer"  },
+        { "id": "pure_white",    "name": "Pure White",    "hex": "#F2F0EB", "type": "lacquer"  },
+        { "id": "fusion_metal",  "name": "Fusion Metal",  "hex": "#606068", "type": "metallic" },
+        { "id": "burnt_orange",  "name": "Burnt Orange",  "hex": "#A84018", "type": "lacquer"  },
+        { "id": "blue_sapphire", "name": "Blue Sapphire", "hex": "#1E3A60", "type": "lacquer"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "RS525SC",
+          "config": "5pc + hardware",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 9 }, { "d": 12, "h": 10 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["P-830 single pedal", "H-830 hi-hat stand", "S-830 snare stand", "BC-830 boom stand x2"],
+          "msrp": 669
+        }
+      ],
+      "notes": "Most Roadshow packs include hardware. ATC clamp enables fast, tool-free setup — popular as a first or practice kit."
+    },
+
+    {
+      "id": "export",
+      "name": "Export (EXX)",
+      "tier": "entry",
+      "target": "Beginner → advancing drummer",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Standard die-cast",
+        "tomMount": "Opti-Lok (ratchet-action, tool-free angle adjustment)",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "jet_black",          "name": "Jet Black",           "hex": "#1A1A1A", "type": "lacquer"  },
+        { "id": "pure_white",         "name": "Pure White",          "hex": "#F2F0EB", "type": "lacquer"  },
+        { "id": "aqua_blue_glitter",  "name": "Aqua Blue Glitter",   "hex": "#1A5878", "type": "sparkle"  },
+        { "id": "grindstone_sparkle", "name": "Grindstone Sparkle",  "hex": "#686870", "type": "sparkle"  },
+        { "id": "black_smoke",        "name": "Black Smoke",         "hex": "#2A2A30", "type": "metallic" },
+        { "id": "natural_cherry",     "name": "Natural Cherry",      "hex": "#8C3820", "type": "wrap"     },
+        { "id": "arctic_white",       "name": "Arctic White",        "hex": "#EEEDEA", "type": "wrap"     }
+      ],
+      "shellPacks": [
+        {
+          "sku": "EXX725SBR",
+          "config": "5pc (22\" BD)",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 9 }, { "d": 12, "h": 10 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 899
+        },
+        {
+          "sku": "EXX705SBR",
+          "config": "5pc (20\" BD)",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 9 }, { "d": 12, "h": 10 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 849
+        }
+      ],
+      "toneProfile": "Punchy poplar with moderate sustain. Reliable and predictable across all genres. One of the best-selling drum kits of all time.",
+      "notes": "The Export has been Pearl's benchmark entry kit for decades. Exceptional durability and tuning stability at this price point."
+    },
+
+    {
+      "id": "decade_maple",
+      "name": "Decade Maple (DMP)",
+      "tier": "intermediate",
+      "target": "Advancing / semi-professional drummer",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 7,
+        "thickness_mm": 6.0,
+        "bearingEdge": "SST 45° with roundover",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Low-mass die-cast",
+        "tomMount": "Opti-Lok",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "satin_brown_burst",  "name": "Satin Brown Burst",   "hex": "#5C3010", "type": "satin_lacquer" },
+        { "id": "gloss_deep_black",   "name": "Gloss Deep Black",    "hex": "#181818", "type": "lacquer"       },
+        { "id": "white_marine_pearl", "name": "White Marine Pearl",  "hex": "#E8E8E0", "type": "wrap"          },
+        { "id": "black_gold_glitter", "name": "Black Gold Glitter",  "hex": "#201810", "type": "sparkle"       },
+        { "id": "satin_slate_burst",  "name": "Satin Slate Burst",   "hex": "#3A3E50", "type": "satin_lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "DMP925FP",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 9 }, { "d": 12, "h": 10 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 1099
+        }
+      ],
+      "toneProfile": "Warm, bright maple character. Noticeable improvement in clarity, resonance, and tuning range over poplar.",
+      "notes": "Decade Maple brings real maple tone to the intermediate bracket. SST bearing edges improve on standard 45° bevels."
+    },
+
+    {
+      "id": "session_studio_select",
+      "name": "Session Studio Select (SSS)",
+      "tier": "professional",
+      "target": "Working professional / studio drummer",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "bearingEdge": "SST 45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Low-mass single-point lug (minimises shell contact)",
+        "tomMount": "ISO Tom Mount — isolation bracket, single-point rubber contact",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "antique_crimson_burst", "name": "Antique Crimson Burst", "hex": "#6C1808", "type": "satin_lacquer" },
+        { "id": "gloss_cobalt_fade",     "name": "Gloss Cobalt Fade",     "hex": "#1A2858", "type": "burst"         },
+        { "id": "satin_natural",         "name": "Satin Natural",         "hex": "#C49060", "type": "satin_lacquer" },
+        { "id": "gloss_deep_black",      "name": "Gloss Deep Black",      "hex": "#181818", "type": "lacquer"       },
+        { "id": "ocean_mist_burst",      "name": "Ocean Mist Burst",      "hex": "#2A4050", "type": "burst"         },
+        { "id": "white_satin",           "name": "White Satin",           "hex": "#EEEAE4", "type": "satin_lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "SSS924XSP",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1799
+        },
+        {
+          "sku": "SSS905XSP",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2099
+        }
+      ],
+      "toneProfile": "Clear, articulate maple. Natural resonance well-suited to recording environments and live stages. Balanced attack and sustain.",
+      "notes": "Popular choice for session drummers and educators. ISO mount provides noticeably freer resonance vs Opti-Lok."
+    },
+
+    {
+      "id": "masters_maple_complete",
+      "name": "Masters Maple Complete (MCT)",
+      "tier": "professional",
+      "target": "Elite touring and studio professional",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 4.5,
+        "description": "Ultra-thin maple shells — 1mm thinner than standard Pearl professional shells. Thinner walls produce a lower fundamental, increased resonance, and greater sensitivity at all dynamic levels.",
+        "bearingEdge": "SST 45° with 1mm roundover",
+        "interior": "natural lacquer"
+      },
+      "hardware": {
+        "hoops":    "2.3mm die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "Suspended articulated lug — minimises shell contact",
+        "tomMount": "OptiMount ISS — Iso-Suspension System, single-point contact, zero resonance kill",
+        "bdClaws":  "Heavy-duty die-cast",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "piano_black",      "name": "Piano Black",       "hex": "#181818", "type": "lacquer"       },
+        { "id": "gloss_natural",    "name": "Gloss Natural",     "hex": "#C49060", "type": "lacquer"       },
+        { "id": "satin_natural",    "name": "Satin Natural",     "hex": "#C49060", "type": "satin_lacquer" },
+        { "id": "pure_white",       "name": "Pure White",        "hex": "#EEEDEA", "type": "lacquer"       },
+        { "id": "blue_mirage",      "name": "Blue Mirage",       "hex": "#1A3058", "type": "lacquer"       },
+        { "id": "vermillion_burst", "name": "Vermillion Burst",  "hex": "#882010", "type": "burst"         }
+      ],
+      "shellPacks": [
+        {
+          "sku": "MCT924XEP",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2799
+        },
+        {
+          "sku": "MCT904XEPC",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 3299
+        }
+      ],
+      "toneProfile": "Deep fundamental, high resonance, very sensitive. Responds dramatically to subtle dynamic changes. Favoured in studios where expressiveness matters.",
+      "notes": "The thinness of MCT shells is audible and tactile — players describe them as 'alive' under the stick."
+    },
+
+    {
+      "id": "masters_maple_reserve",
+      "name": "Masters Maple Reserve (MMR)",
+      "tier": "high_end",
+      "target": "High-end professional",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 4,
+        "thickness_mm": 3.0,
+        "description": "Pearl's thinnest maple shell. 4-ply construction produces an extremely low fundamental with extraordinary resonance and sensitivity. The shell vibrates as a whole body at the slightest touch.",
+        "bearingEdge": "SST — edge profile optimised per shell size",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "Die-cast steel hoops",
+        "lugs":     "Low-mass lug",
+        "tomMount": "OptiMount ISS",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",   "name": "Gloss Natural",   "hex": "#C49060", "type": "lacquer"       },
+        { "id": "piano_black",     "name": "Piano Black",     "hex": "#181818", "type": "lacquer"       },
+        { "id": "satin_black",     "name": "Satin Black",     "hex": "#252525", "type": "satin_lacquer" },
+        { "id": "ice_blue_oyster", "name": "Ice Blue Oyster", "hex": "#8AAAB8", "type": "wrap"          }
+      ],
+      "shellPacks": [
+        {
+          "sku": "MMR924XEP",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 3799
+        }
+      ],
+      "toneProfile": "Exceptionally resonant and sensitive. Maximum fundamental depth and sustain. Articulate from pianissimo to fortissimo.",
+      "notes": "MMR represents the extreme end of Pearl's maple shell thinning approach — beyond MCT in both sensitivity and price."
+    },
+
+    {
+      "id": "reference_pure",
+      "name": "Reference Pure (RP)",
+      "tier": "flagship",
+      "target": "Elite studio / touring professional",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "100% Maple (select grade)",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "description": "Hand-crafted in Chiba, Japan. Each shell uses select-grade maple chosen for tonal consistency across the kit. The Reference Pure is Pearl's premium all-maple statement of Japanese craftsmanship.",
+        "bearingEdge": "SST — hand-finished bearing edges",
+        "interior": "Vintage Natural lacquer"
+      },
+      "hardware": {
+        "hoops":    "Die-cast aluminium hoops (toms), wood BD hoops",
+        "lugs":     "Suspended lug — multiple suspension points reduce shell contact to virtually zero",
+        "tomMount": "AirMount ISS — air-pressure isolation, no metal-to-metal contact between drum and mount",
+        "bdClaws":  "Heavy-duty rubber-lined claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural", "name": "Gloss Natural", "hex": "#C49060", "type": "lacquer"       },
+        { "id": "piano_black",   "name": "Piano Black",   "hex": "#181818", "type": "lacquer"       },
+        { "id": "ocean_haze",    "name": "Ocean Haze",    "hex": "#2A4858", "type": "satin_lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "RP924XEPC",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 4999
+        },
+        {
+          "sku": "RP905XEPC",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 5999
+        }
+      ],
+      "toneProfile": "Pure, focused maple with exceptional evenness across all shells. Hand-crafted consistency is audible in every stroke.",
+      "notes": "Hand-finished in Japan. Every shell individually inspected before shipment. Pearl's statement of Japanese manufacturing excellence."
+    },
+
+    {
+      "id": "reference",
+      "name": "Reference (RF)",
+      "tier": "flagship",
+      "target": "Elite studio / touring professional seeking a multi-wood voice",
+      "madeIn": "Japan",
+      "shellConstruction": {
+        "material": "Multi-wood composite: Maple / Birch",
+        "plies": 8,
+        "description": "Maple and birch plies combined in a strategic arrangement. Maple outer and inner plies provide brightness and warmth; birch middle plies add punch, focus, and quick attack. The Reference formula brings together the best tonal qualities of both species.",
+        "plyArrangement": "Maple (outer) → Birch (middle) → Maple (inner)",
+        "bearingEdge": "SST — hand-finished",
+        "interior": "Vintage Natural"
+      },
+      "hardware": {
+        "hoops":    "Die-cast aluminium hoops",
+        "lugs":     "Suspended articulated lug",
+        "tomMount": "AirMount ISS",
+        "bdClaws":  "Heavy-duty rubber-lined",
+        "hwColors": ["Chrome", "Gold"]
+      },
+      "finishes": [
+        { "id": "piano_black",         "name": "Piano Black",          "hex": "#181818", "type": "lacquer" },
+        { "id": "gloss_natural",       "name": "Gloss Natural",        "hex": "#C49060", "type": "lacquer" },
+        { "id": "red_wine",            "name": "Red Wine",             "hex": "#5C1018", "type": "lacquer" },
+        { "id": "traditional_natural", "name": "Traditional Natural",  "hex": "#C8A068", "type": "natural" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "RF924CC4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 5499
+        },
+        {
+          "sku": "RF905CC5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 6999
+        }
+      ],
+      "toneProfile": "The character of maple and birch combined: brightness, punch, warmth, and sustain in a single drum. Versatile enough for any genre.",
+      "notes": "Pearl's long-standing statement kit. The choice of many top touring professionals worldwide. Available with chrome or gold hardware."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Free-Floating — Brass",
+      "description": "Pearl's signature Free-Floating design: no lug hardware contacts the shell. The shell is suspended between top and bottom hoop assemblies, vibrating completely free of all metal contact.",
+      "strainer": "S-450D (dual mode: full snare / half-snare position)",
+      "hoops": "2.5mm die-cast",
+      "models": [
+        { "id": "ffbr_1455", "material": "Free-Floating Brass", "d": 14, "h": 5.5, "thickness_mm": 1.2, "tone": "Rich, warm crack. Brass warmth with projection. Darker than steel, more musical than wood.", "hex": "#C0952A", "msrp": 999  },
+        { "id": "ffbr_1465", "material": "Free-Floating Brass", "d": 14, "h": 6.5, "thickness_mm": 1.2, "tone": "Fuller, deeper version. More body and sustain. Strong studio snare character.",           "hex": "#C0952A", "msrp": 1099 }
+      ]
+    },
+
+    {
+      "series": "Free-Floating — Steel",
+      "description": "Free-Floating design in steel. The Free-Floating mechanism removes all hardware mass from the shell — maximises brightness and response.",
+      "strainer": "S-450D dual mode",
+      "hoops": "2.5mm die-cast",
+      "models": [
+        { "id": "ffst_1455", "material": "Free-Floating Steel",  "d": 14, "h": 5.5, "thickness_mm": 1.0, "tone": "Bright, cutting, explosive rimshot. Maximum projection. Turns every stroke into a statement.", "hex": "#A8A8B0", "msrp": 849 },
+        { "id": "ffst_1440", "material": "Free-Floating Steel",  "d": 14, "h": 4.0, "thickness_mm": 1.0, "tone": "Piccolo — dry, sharp, focused. Very tight crack. Side snare or accent snare.",               "hex": "#A8A8B0", "msrp": 799 }
+      ]
+    },
+
+    {
+      "series": "Free-Floating — Maple",
+      "description": "Free-Floating concept applied to a wood shell. Combines the warmth of maple with the complete resonance freedom of the Free-Floating design.",
+      "strainer": "S-450D dual mode",
+      "hoops": "2.3mm die-cast",
+      "models": [
+        { "id": "ffmp_1455", "material": "Free-Floating Maple", "d": 14, "h": 5.5, "plies": 10, "tone": "Warm, full, musical. Extremely responsive at all dynamic levels. Beloved by jazz and fusion players.", "hex": "#C49060", "msrp": 1099 }
+      ]
+    },
+
+    {
+      "series": "Masters Maple Complete Snare",
+      "shellMaterial": "Ultra-thin 6-ply Maple",
+      "plies": 6,
+      "thickness_mm": 4.5,
+      "strainer": "S-450D",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "SST 45°",
+      "models": [
+        { "id": "mct_sd_1455_pblk", "material": "Maple MCT", "d": 14, "h": 5.5, "finish": "Piano Black",   "hex": "#181818", "tone": "Deep fundamental, huge resonance. Extremely sensitive MCT maple crack.",         "msrp": 699 },
+        { "id": "mct_sd_1455_nat",  "material": "Maple MCT", "d": 14, "h": 5.5, "finish": "Natural",       "hex": "#C49060", "tone": "Same MCT character with natural wood beauty.",                                  "msrp": 699 },
+        { "id": "mct_sd_1465_pblk", "material": "Maple MCT", "d": 14, "h": 6.5, "finish": "Piano Black",   "hex": "#181818", "tone": "Deeper MCT tone. More body and power. Commanding snare with full resonance.",   "msrp": 749 }
+      ]
+    },
+
+    {
+      "series": "Session Studio Select Snare",
+      "shellMaterial": "6-ply Maple",
+      "plies": 6,
+      "thickness_mm": 5.4,
+      "strainer": "S-450D",
+      "hoops": "1.6mm triple-flanged",
+      "bearingEdge": "SST 45°",
+      "models": [
+        { "id": "sss_sd_1455_sn",  "material": "Maple SSS", "d": 14, "h": 5.5, "finish": "Satin Natural",          "hex": "#C49060", "tone": "Warm, versatile maple crack. Studio-ready sustain and projection.",           "msrp": 449 },
+        { "id": "sss_sd_1455_blk", "material": "Maple SSS", "d": 14, "h": 5.5, "finish": "Gloss Deep Black",       "hex": "#181818", "tone": "Same character, black lacquer finish.",                                     "msrp": 449 },
+        { "id": "sss_sd_1465_acb", "material": "Maple SSS", "d": 14, "h": 6.5, "finish": "Antique Crimson Burst",  "hex": "#6C1808", "tone": "Fuller and deeper. More body, stronger fundamental.",                       "msrp": 499 }
+      ]
+    },
+
+    {
+      "series": "Export Steel Snare",
+      "shellMaterial": "Steel",
+      "thickness_mm": 0.9,
+      "strainer": "Standard",
+      "hoops": "Die-cast",
+      "models": [
+        { "id": "esx_sd_1455_blk", "material": "Steel", "d": 14, "h": 5.5, "finish": "Black Chrome", "hex": "#2A2A30", "tone": "Bright, punchy steel. Great starter or spare snare.", "msrp": 149 },
+        { "id": "esx_sd_1455_chr", "material": "Steel", "d": 14, "h": 5.5, "finish": "Chrome",       "hex": "#C0C0C8", "tone": "Classic chrome steel crack. Cutting and bright.",      "msrp": 129 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "p830",
+        "name": "P-830",
+        "series": "830",
+        "tier": "entry",
+        "type": "single",
+        "drive": "Single chain",
+        "features": ["Compact footboard", "Adjustable spring tension", "Dual-surface beater (felt/hard)"],
+        "msrp": 79
+      },
+      {
+        "id": "p920",
+        "name": "P-920",
+        "series": "920",
+        "tier": "intermediate",
+        "type": "single",
+        "drive": "Single chain",
+        "features": ["Adjustable spring tension", "Cam adjustment", "Memory lock", "Dual-surface beater"],
+        "msrp": 119
+      },
+      {
+        "id": "p1030",
+        "name": "P-1030 Powershifter",
+        "series": "1000",
+        "tier": "professional",
+        "type": "single",
+        "drive": "Double chain",
+        "features": [
+          "Powershifter cam — toggle between two cam profile positions for feel",
+          "Ball-bearing hinge",
+          "Adjustable footboard angle",
+          "Dual-surface beater",
+          "Memory lock"
+        ],
+        "msrp": 189
+      },
+      {
+        "id": "p2002c",
+        "name": "P-2002C Demon Drive",
+        "series": "Demon Drive",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Direct drive",
+        "features": [
+          "Direct drive: 1:1 footboard-to-beater transfer, zero lag",
+          "Interchangeable beater weights (aluminium + brass inserts)",
+          "Adjustable cam eccentric",
+          "Multi-point stabilising spike system",
+          "Independent footboard angle and height adjustment",
+          "Includes carrying case"
+        ],
+        "msrp": 349
+      },
+      {
+        "id": "p3002c",
+        "name": "P-3002C Eliminator",
+        "series": "Eliminator",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Dual chain (convertible to nylon strap or direct rod)",
+        "description": "Three interchangeable drive systems in one pedal — chain, strap, and direct rod. All three are included. No tools required to swap.",
+        "features": [
+          "Three drive options included: chain, nylon strap, direct rod",
+          "Powershifter cam — 7 offset positions",
+          "Interchangeable tri-pod base: compact or wide stance",
+          "Ball-bearing axle",
+          "Memory lock on all adjustment points",
+          "Weight-adjustable beater",
+          "Nylon carrying case included"
+        ],
+        "msrp": 449
+      },
+      {
+        "id": "p3500d",
+        "name": "P-3500 Demon Xtractor",
+        "series": "Demon Xtractor",
+        "tier": "ultra",
+        "type": "double",
+        "drive": "Direct drive",
+        "description": "Pearl's top-of-line pedal. Ultra-precision direct drive with fully customisable feel geometry.",
+        "features": [
+          "Adjustable-length direct drive link (6 positions)",
+          "Asymmetric longboard footboard — extended heel-to-toe distance for speed",
+          "Four interchangeable cam profiles",
+          "Angled multi-position stabilising spike",
+          "All ball-bearing construction",
+          "Includes semi-hard case"
+        ],
+        "msrp": 549
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "h830",
+        "name": "H-830",
+        "series": "830",
+        "tier": "entry",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Single",
+        "features": ["Basic spring tension", "Adjustable height"],
+        "msrp": 79
+      },
+      {
+        "id": "h920",
+        "name": "H-920",
+        "series": "920",
+        "tier": "intermediate",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": ["Adjustable spring tension", "Rotating legs", "Memory lock"],
+        "msrp": 119
+      },
+      {
+        "id": "h1050",
+        "name": "H-1050",
+        "series": "1000",
+        "tier": "professional",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced construction",
+          "Pro spring tension system",
+          "Memory locks throughout",
+          "Tilter-style clutch"
+        ],
+        "msrp": 179
+      },
+      {
+        "id": "h2050",
+        "name": "H-2050",
+        "series": "2000 Eliminator",
+        "tier": "flagship",
+        "legs": 2,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "2-leg open base for double-pedal clearance",
+          "Omni-ball tilter cymbal seat (infinite angle adjustment)",
+          "Heavy-gauge tubing",
+          "Memory locks throughout"
+        ],
+        "msrp": 249
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "s830",
+        "name": "S-830",
+        "series": "830",
+        "tier": "entry",
+        "bracing": "Double",
+        "tilter": "Standard ball-socket",
+        "features": ["3 basket arms", "Double-braced legs", "Adjustable height"],
+        "msrp": 69
+      },
+      {
+        "id": "s1030",
+        "name": "S-1030",
+        "series": "1000",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Omni-ball 360° basket — infinite tilt in any direction",
+        "features": [
+          "Omni-ball tilt system",
+          "Heavy-duty double-braced",
+          "Memory locks",
+          "3 rubber basket arms"
+        ],
+        "msrp": 119
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "bc830",   "name": "BC-830 Boom",    "series": "830",  "tier": "entry",        "type": "boom",    "bracing": "Double",
+        "features": ["Memory lock", "Standard tilter", "Adjustable boom arm"], "msrp": 79
+      },
+      {
+        "id": "c830",    "name": "C-830 Straight",  "series": "830",  "tier": "entry",        "type": "straight","bracing": "Double",
+        "features": ["Memory lock", "Standard tilter"], "msrp": 69
+      },
+      {
+        "id": "bc930",   "name": "BC-930 Boom",    "series": "930",  "tier": "intermediate", "type": "boom",    "bracing": "Double",
+        "features": ["Heavy-duty", "Memory lock", "Infinite tilter", "Counterweighted boom arm"], "msrp": 99
+      },
+      {
+        "id": "bc1030",  "name": "BC-1030 Boom",   "series": "1000", "tier": "professional", "type": "boom",    "bracing": "Double",
+        "features": ["Ultra-heavy construction", "Memory locks throughout", "Infinite tilter", "Long counterweighted boom arm"], "msrp": 149
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "830hw",
+        "name": "Pearl 830 Hardware Pack",
+        "series": "830",
+        "tier": "entry",
+        "includes": ["H-830 hi-hat stand", "P-830 single pedal", "S-830 snare stand", "BC-830 boom stand x2"],
+        "msrp": 299
+      },
+      {
+        "id": "930hw",
+        "name": "Pearl 930 Hardware Pack",
+        "series": "930",
+        "tier": "intermediate",
+        "includes": ["H-920 hi-hat stand", "P-920 single pedal", "S-830 snare stand", "BC-930 boom stand x2"],
+        "msrp": 399
+      }
+    ],
+
+    "thrones": [
+      { "id": "d50",  "name": "D-50",  "series": "500",  "tier": "entry",         "top": "Round 12.5\"",          "base": "Tripod single-braced",    "msrp": 79  },
+      { "id": "d65",  "name": "D-65",  "series": "600",  "tier": "intermediate",  "top": "Round 13\"",            "base": "Double-braced",           "msrp": 119 },
+      { "id": "d930", "name": "D-930", "series": "930",  "tier": "professional",  "top": "Round 14\" contoured",  "base": "Heavy-gauge double-braced", "features": ["Velcro height lock", "Extra-thick foam"], "msrp": 189 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "SST": {
+      "name": "Superior Shell Technology",
+      "description": "Pearl's bearing edge system that specifies an optimal edge profile for each drum type. Toms use 45° with a small roundover; bass drums use 30° outer / 45° inner; snare drums use 45° with a centred snare bed. Each profile maximises the acoustic performance of that drum's role.",
+      "usedOn": "Decade Maple and above"
+    },
+    "ATC": {
+      "name": "ATC (All-Terrain Clamp)",
+      "description": "Entry-level tom mount on Roadshow. Allows the tom to tilt and rotate to any angle without tools via a single wing-bolt release. Designed for fast and convenient setup.",
+      "usedOn": "Roadshow"
+    },
+    "OptiLok": {
+      "name": "Opti-Lok Tom Mount",
+      "description": "Ratchet-action tom mount. Quick angular adjustment without tools via a thumb-operated ratchet mechanism. Provides a reasonably free mount at the intermediate price point.",
+      "usedOn": "Export (EXX), Decade Maple"
+    },
+    "ISOMount": {
+      "name": "ISO Tom Mount",
+      "description": "Isolation bracket system on Session Studio Select. A single rubber-insulated contact point minimises shell contact and eliminates resonance choke. The drum vibrates freely on one small rubber post.",
+      "usedOn": "Session Studio Select"
+    },
+    "OptiMountISS": {
+      "name": "OptiMount ISS (Iso-Suspension System)",
+      "description": "Pearl's professional-level suspended tom mount. Single-point contact between shell and mount. The drum hangs in an iso frame and vibrates in all directions without impedance from the hardware.",
+      "usedOn": "Masters Maple Complete, Masters Maple Reserve"
+    },
+    "AirMountISS": {
+      "name": "AirMount ISS",
+      "description": "Pearl's flagship tom mount. An air-pressure cushion between the shell lug receiver and the mount post eliminates all metal-to-metal contact. The shell vibrates 100% freely in an air-gap suspension system.",
+      "usedOn": "Reference, Reference Pure"
+    },
+    "FreeFloating": {
+      "name": "Free-Floating Snare",
+      "description": "Pearl's iconic snare drum design — no lug hardware contacts the shell. The shell is suspended between two frame assemblies (top and bottom) via rim-and-frame clamping. The result is near-zero activation pressure and extraordinary sensitivity across all dynamic levels.",
+      "usedOn": "Free-Floating series snare drums (Steel, Brass, Maple)"
+    },
+    "Eliminator": {
+      "name": "Eliminator Pedal System",
+      "description": "Pearl's versatile pedal platform. The Eliminator comes with three interchangeable drive linkages — chain, nylon strap, and direct rod — allowing the player to transform the feel of the pedal to match any playing style without buying multiple pedals.",
+      "usedOn": "P-3000/P-3002C Eliminator"
+    }
+  },
+
+  "finishTypes": {
+    "lacquer":       { "description": "High-gloss hand-sprayed lacquer. Mirror-like surface. Full colour depth.", "roughness": 0.50, "metalness": 0.02 },
+    "satin_lacquer": { "description": "Satin lacquer — lower sheen, warmer look. Maximises shell resonance.",       "roughness": 0.72, "metalness": 0.01 },
+    "wrap":          { "description": "PVC wrap in solid colour, oyster, or pearl patterns.",                       "roughness": 0.65, "metalness": 0.00 },
+    "sparkle":       { "description": "Large-particle glitter/metallic flake wrap.",                               "roughness": 0.50, "metalness": 0.12 },
+    "metallic":      { "description": "Fine metallic flake in lacquer or wrap. Subtle directional shimmer.",       "roughness": 0.56, "metalness": 0.08 },
+    "natural":       { "description": "Clear-sealed natural wood grain. No colour coating.",                        "roughness": 0.88, "metalness": 0.00 },
+    "burst":         { "description": "Colour fade / sunburst — dark-to-natural or colour-to-colour edge fade.",  "roughness": 0.55, "metalness": 0.01 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name": "Chrome",       "hex": "#C8C8C8", "roughness": 0.06, "metalness": 1.00 },
+    "black_chrome": { "name": "Black Chrome", "hex": "#262628", "roughness": 0.22, "metalness": 0.88 },
+    "gold":         { "name": "Gold",         "hex": "#C0982A", "roughness": 0.18, "metalness": 0.96 }
+  }
+}

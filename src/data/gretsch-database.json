@@ -1,0 +1,664 @@
+{
+  "_meta": {
+    "brand": "Gretsch",
+    "founded": 1883,
+    "hq": "Ridgeland, South Carolina, USA",
+    "website": "https://www.gretsch.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "The oldest drum brand in continuous production. Founded in Brooklyn, NY by Friedrich Gretsch. The 'Gretsch Sound' — warm, full, and musical — has defined jazz, R&B, and rock since the 1950s. Owned by FMIC (Fender Musical Instruments Corp.) since 2002. Played by Charlie Watts, Steve Smith, and Max Weinberg."
+  },
+
+  "shellTechnology": {
+    "bearingEdge": {
+      "name": "30° Bearing Edge",
+      "description": "Gretsch's signature bearing edge uses a shallower 30° outer cut versus the industry-standard 45°. The shallower angle increases the surface area of wood in contact with the drumhead, producing more sustain, more warmth, and a rounder, fuller low-end — the foundation of the 'Gretsch Sound'. Less attack definition than a 45° edge, but a more musical, open character.",
+      "comparison": "45° (DW/Yamaha/Pearl) = more attack and definition. 30° (Gretsch) = more warmth and sustain.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    },
+    "silverSealer": {
+      "name": "Silver Sealer Interior",
+      "description": "A silver-lacquered interior coating applied to the inside of professional Gretsch shells. The Silver Sealer adds a subtle brightness to the drum's overtones — a controlled shimmer that complements the warmth of the 30° bearing edge. The result is a drum that is warm at its core but with a distinctive 'Gretsch ring' at the top end.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    },
+    "shellThicknesses": {
+      "standard":   "6-ply at ~5.4mm — Catalina Club, Renown",
+      "thick":      "8-ply at ~7mm — Catalina Maple",
+      "premium":    "10-ply at ~8.5mm — Brooklyn Series"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "catalina_club",
+      "name": "Catalina Club",
+      "tier": "entry",
+      "target": "Jazz drummer / small venue / compact kit seeker",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Maple",
+        "plies": 6,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "description": "Compact 'club' sizes designed for jazz and small-room performance. The 18\" bass drum is the defining feature — warm, punchy, and easy to transport."
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt vintage-style lug",
+        "tomMount": "Ball & rod tom arm (bass-drum-mounted)",
+        "bdClaws":  "Standard claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",       "name": "Gloss Natural",        "hex": "#C49060", "type": "natural"  },
+        { "id": "vintage_mahogany",    "name": "Vintage Mahogany",     "hex": "#6C2E14", "type": "lacquer"  },
+        { "id": "piano_black",         "name": "Piano Black",          "hex": "#181818", "type": "lacquer"  },
+        { "id": "tobacco_burst",       "name": "Tobacco Burst",        "hex": "#4A2010", "type": "burst"    },
+        { "id": "blue_sparkle",        "name": "Blue Sparkle",         "hex": "#1A3A70", "type": "sparkle"  },
+        { "id": "silver_sparkle",      "name": "Silver Sparkle",       "hex": "#A0A0A8", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CC18524",
+          "config": "4pc Club (18\" BD)",
+          "sizes": {
+            "bassDrum":  [{ "d": 18, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }],
+            "snare":     []
+          },
+          "msrp": 849
+        },
+        {
+          "sku": "CC20524",
+          "config": "4pc (20\" BD)",
+          "sizes": {
+            "bassDrum":  [{ "d": 20, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }],
+            "snare":     []
+          },
+          "msrp": 899
+        }
+      ],
+      "toneProfile": "Warm, punchy maple in compact sizes. The 18\" kick has a focused, musical thump that sits perfectly in small-room and recording contexts.",
+      "notes": "The Catalina Club is the go-to compact kit for jazz drummers who need portability without sacrificing tone. The 18\" BD configuration is Gretsch's most popular entry configuration."
+    },
+
+    {
+      "id": "catalina_maple",
+      "name": "Catalina Maple",
+      "tier": "intermediate",
+      "target": "Advancing drummer / versatile gigging",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 8,
+        "thickness_mm": 7.0,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Ball & rod tom arm",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",       "name": "Gloss Natural",       "hex": "#C49060", "type": "natural"  },
+        { "id": "piano_black",         "name": "Piano Black",         "hex": "#181818", "type": "lacquer"  },
+        { "id": "tobacco_burst",       "name": "Tobacco Burst",       "hex": "#4A2010", "type": "burst"    },
+        { "id": "sea_green_sparkle",   "name": "Sea Green Sparkle",   "hex": "#2A5840", "type": "sparkle"  },
+        { "id": "silver_sparkle",      "name": "Silver Sparkle",      "hex": "#A0A0A8", "type": "sparkle"  },
+        { "id": "blue_sparkle",        "name": "Blue Sparkle",        "hex": "#1A3A70", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CM1E825",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 999
+        }
+      ],
+      "toneProfile": "Warm maple tone with good projection. 8-ply construction balances the brightness of thin-shell maple with solid attack for live environments.",
+      "notes": "The Catalina Maple brings genuine maple tone to the intermediate price bracket. A reliable workhorse."
+    },
+
+    {
+      "id": "catalina_birch",
+      "name": "Catalina Birch",
+      "tier": "intermediate",
+      "target": "Studio / tight-sounding intermediate drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "100% Birch",
+        "plies": 8,
+        "thickness_mm": 6.5,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Ball & rod tom arm",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",       "name": "Gloss Natural",       "hex": "#B8784A", "type": "natural"  },
+        { "id": "piano_black",         "name": "Piano Black",         "hex": "#181818", "type": "lacquer"  },
+        { "id": "gold_dust",           "name": "Gold Dust",           "hex": "#C0A030", "type": "sparkle"  },
+        { "id": "aqua_sparkle",        "name": "Aqua Sparkle",        "hex": "#1A6860", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CB1E825",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 1049
+        }
+      ],
+      "toneProfile": "Quick attack, short decay, tight and focused. Birch's natural character cuts well in a mix. Good for studio tracking and loud live situations.",
+      "notes": "Birch produces a noticeably tighter, more focused character than maple. Favoured for genres where punch and clarity are priorities."
+    },
+
+    {
+      "id": "catalina_ash",
+      "name": "Catalina Ash",
+      "tier": "intermediate",
+      "target": "Tone-seeking intermediate drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "100% Ash",
+        "plies": 6,
+        "thickness_mm": 5.5,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "description": "Ash is a hardwood with a tonal character between maple and birch — warmer than birch but with more articulation than maple. The grain pattern is also visually dramatic under natural finishes."
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Ball & rod tom arm",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural_ash",   "name": "Gloss Natural Ash",   "hex": "#B88C58", "type": "natural"  },
+        { "id": "satin_tobacco_burst", "name": "Satin Tobacco Burst", "hex": "#4A2010", "type": "burst"    }
+      ],
+      "shellPacks": [
+        {
+          "sku": "CA1E825",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1099
+        }
+      ],
+      "toneProfile": "Warm and articulate. Ash sits between maple and birch — more sustain than birch, more definition than maple. Visually striking natural grain.",
+      "notes": "The ash shell is uncommon at this price. Valued for its unique character and striking grain pattern under natural finishes."
+    },
+
+    {
+      "id": "renown",
+      "name": "Renown",
+      "tier": "professional",
+      "target": "Working professional — studio and live",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "bearingEdge": "30° outer / 60° inner — Gretsch signature profile",
+        "interior": "Silver Sealer lacquer coating",
+        "description": "Six-ply maple shells with Gretsch's 30° bearing edge and Silver Sealer interior. The 30° edge increases wood-to-head contact for warmth and sustain; the Silver Sealer adds a controlled top-end shimmer. Considered the benchmark professional kit at a non-USA price."
+      },
+      "hardware": {
+        "hoops":    "302 die-cast steel hoops (toms/snare), 302 wood bass drum hoops",
+        "lugs":     "Stop-sign lug — Gretsch's iconic octagonal low-mass lug",
+        "tomMount": "GTS (Gretsch Tone System) suspension mount — floating shell design",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",         "name": "Gloss Natural",         "hex": "#C49060", "type": "natural"       },
+        { "id": "piano_black",           "name": "Piano Black",           "hex": "#181818", "type": "lacquer"       },
+        { "id": "tobacco_sunburst",      "name": "Tobacco Sunburst",      "hex": "#4A2010", "type": "burst"         },
+        { "id": "copper_metallic",       "name": "Antique Copper Metallic","hex": "#A86040", "type": "metallic"     },
+        { "id": "silver_sparkle",        "name": "Silver Sparkle",        "hex": "#A0A0A8", "type": "sparkle"       },
+        { "id": "gold_dust_oyster",      "name": "Gold Dust Oyster",      "hex": "#C0A030", "type": "sparkle"       },
+        { "id": "blue_metallic",         "name": "Blue Metallic",         "hex": "#1A3A70", "type": "metallic"      },
+        { "id": "satin_walnut",          "name": "Satin Walnut",          "hex": "#5A3818", "type": "satin_lacquer" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "RN624CFXXX",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1799
+        },
+        {
+          "sku": "RN625CFXXX",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2199
+        },
+        {
+          "sku": "RN518CFXXX",
+          "config": "3pc Club (18\" BD)",
+          "sizes": {
+            "bassDrum":  [{ "d": 18, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }],
+            "snare":     []
+          },
+          "note": "Compact Renown configuration for jazz and small venues.",
+          "msrp": 1499
+        }
+      ],
+      "toneProfile": "The Gretsch Sound in its most accessible professional form. Warm, open, with a distinctive ring and shimmer. Sits beautifully in a mix. Particularly at home in jazz, R&B, pop, and classic rock.",
+      "notes": "The Renown is Gretsch's most celebrated non-USA kit. Stop-sign lugs and the GTS suspension mount are the signatures of Gretsch professional drums. The 30° bearing edge is audible from the first stroke."
+    },
+
+    {
+      "id": "brooklyn",
+      "name": "Brooklyn",
+      "tier": "high_end",
+      "target": "High-end professional — vintage-inspired modern construction",
+      "madeIn": "USA (Ridgeland, South Carolina)",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 10,
+        "thickness_mm": 8.5,
+        "bearingEdge": "30° outer / 60° inner — Gretsch signature",
+        "interior": "Silver Sealer lacquer coating",
+        "description": "Ten-ply maple shells with Silver Sealer interior and Gretsch's 30° bearing edge — the most substantial maple shell Gretsch produces. The additional plies add projection and attack to the characteristic Gretsch warmth, resulting in a louder, more powerful kit that retains the musical quality of the Gretsch Sound."
+      },
+      "hardware": {
+        "hoops":    "302 die-cast steel hoops",
+        "lugs":     "Stop-sign lug (chrome or black chrome)",
+        "tomMount": "GTS suspension mount",
+        "bdClaws":  "Heavy-duty die-cast claw hooks",
+        "hwColors": ["Chrome", "Black Chrome"]
+      },
+      "finishes": [
+        { "id": "gloss_natural",         "name": "Gloss Natural",         "hex": "#C49060", "type": "natural"       },
+        { "id": "piano_black",           "name": "Piano Black",           "hex": "#181818", "type": "lacquer"       },
+        { "id": "tobacco_sunburst",      "name": "Tobacco Sunburst",      "hex": "#4A2010", "type": "burst"         },
+        { "id": "satin_dark_walnut",     "name": "Satin Dark Walnut",     "hex": "#4A2810", "type": "satin_lacquer" },
+        { "id": "silver_sparkle",        "name": "Silver Sparkle",        "hex": "#A0A0A8", "type": "sparkle"       },
+        { "id": "antique_copper",        "name": "Antique Copper",        "hex": "#A86040", "type": "metallic"      }
+      ],
+      "shellPacks": [
+        {
+          "sku": "BK424XXXXX",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2999
+        },
+        {
+          "sku": "BK525XXXXX",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 7 }, { "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 3699
+        }
+      ],
+      "toneProfile": "The power and projection of a 10-ply shell with the warmth and musicality of the Gretsch 30° bearing edge. Louder and more assertive than the Renown, still unmistakably Gretsch.",
+      "notes": "Made in the USA. The Brooklyn represents Gretsch's commitment to American-made drums with premium materials and the same manufacturing care as USA Custom."
+    },
+
+    {
+      "id": "usa_custom",
+      "name": "USA Custom",
+      "tier": "flagship",
+      "target": "Elite professional / custom order",
+      "madeIn": "USA (Ridgeland, South Carolina)",
+      "shellConstruction": {
+        "pureMaple":  "6-ply maple (standard) — warm and musical",
+        "pureWalnut": "6-ply walnut — darker, denser fundamental; prized for its grain",
+        "mapleWalnut":"6-ply maple/walnut hybrid — brightness of maple, depth of walnut",
+        "bearingEdge": "30° outer / 60° inner — hand-finished",
+        "interior": "Silver Sealer lacquer coating",
+        "description": "Hand-crafted in Ridgeland, SC. Each shell is individually finished with Gretsch's 30° bearing edge by skilled craftspeople. The USA Custom is Gretsch's benchmark instrument — fully customisable in wood, finish, hardware colour, and configuration."
+      },
+      "hardware": {
+        "hoops":    "302 die-cast hoops (toms/snare), wood BD hoops",
+        "lugs":     "Stop-sign lug (icon of Gretsch USA drums since the 1950s)",
+        "tomMount": "GTS (Gretsch Tone System) suspension mount — fully floating shell",
+        "bdClaws":  "Heavy-duty rubber-lined die-cast",
+        "hwColors": ["Chrome", "Nickel", "Gold", "Black Chrome"]
+      },
+      "finishCategories": {
+        "Lacquer": {
+          "description": "Hand-sprayed gloss or satin lacquer. Natural wood grain visible on transparent options.",
+          "examples": [
+            { "id": "gloss_natural",      "name": "Gloss Natural",      "hex": "#C49060", "type": "natural"       },
+            { "id": "piano_black",        "name": "Piano Black",        "hex": "#181818", "type": "lacquer"       },
+            { "id": "vintage_white",      "name": "Vintage White",      "hex": "#EDEAE0", "type": "lacquer"       },
+            { "id": "tobacco_sunburst",   "name": "Tobacco Sunburst",   "hex": "#4A2010", "type": "burst"         },
+            { "id": "cherry_sunburst",    "name": "Cherry Sunburst",    "hex": "#6A1808", "type": "burst"         }
+          ]
+        },
+        "Wrap": {
+          "description": "Oyster pearl and sparkle PVC wraps. Vintage-authentic patterns used since Gretsch's classic era.",
+          "examples": [
+            { "id": "silver_sparkle",     "name": "Silver Sparkle",     "hex": "#A0A0A8", "type": "sparkle"       },
+            { "id": "gold_sparkle",       "name": "Gold Sparkle",       "hex": "#C0A030", "type": "sparkle"       },
+            { "id": "blue_sparkle",       "name": "Blue Sparkle",       "hex": "#1A3A70", "type": "sparkle"       },
+            { "id": "gold_dust_oyster",   "name": "Gold Dust Oyster",   "hex": "#C0A030", "type": "wrap"          },
+            { "id": "antique_copper",     "name": "Antique Copper Pearl","hex": "#A86040", "type": "metallic"     }
+          ]
+        },
+        "SatinOil": {
+          "description": "Satin oil penetrating finish. Maximises resonance. Particularly stunning on walnut shells.",
+          "examples": [
+            { "id": "satin_walnut",        "name": "Satin Walnut",       "hex": "#5A3818", "type": "satin_lacquer" },
+            { "id": "satin_natural",       "name": "Satin Natural",      "hex": "#C49060", "type": "satin_lacquer" }
+          ]
+        }
+      },
+      "shellPacks": [
+        { "sku": "USAC424XXX",  "config": "4pc Maple",   "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 3999 },
+        { "sku": "USAC525XXX",  "config": "5pc Maple",   "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 14, "h": 14}, {"d": 16, "h": 16}], "snare": [] }, "msrp_from": 4999 },
+        { "sku": "USACW424XXX", "config": "4pc Walnut",  "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp_from": 4499 }
+      ],
+      "toneProfile": "The Gretsch Sound at its absolute finest. Warm, full, and deeply musical. Hand-finished 30° edges extract every ounce of character from each shell. Every USA Custom kit sounds different — and that is entirely intentional.",
+      "notes": "Fully custom-order. Shell size, wood species, finish, hardware colour — all specified by the buyer. Lead time varies. Every drum hand-crafted and inspected in South Carolina."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Full Range — Steel",
+      "description": "Gretsch's Full Range concept: a snare drum tunable across a very wide range without losing tonal character. The steel shell provides a bright, cutting, explosive crack.",
+      "shellMaterial": "Steel",
+      "thickness_mm": 1.0,
+      "strainer": "Micro-Sensitive throw-off (ultra-fine snare tension adjustment)",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "g4160", "name": "Full Range G4160", "material": "Steel", "d": 14, "h": 5.0, "tone": "Bright, open crack. Cutting rimshot projection. Classic full-range steel character.", "hex": "#A8A8B0", "msrp": 399 },
+        { "id": "g4162", "name": "Full Range G4162", "material": "Steel", "d": 14, "h": 6.5, "tone": "Deeper steel fundamental. More body and sustain than the 5\" version. Powerful and loud.", "hex": "#A8A8B0", "msrp": 449 }
+      ]
+    },
+
+    {
+      "series": "Full Range — Brass",
+      "description": "Full Range concept in a brass shell. Brass adds warmth and mid-range richness to the bright, cutting character of a metal snare.",
+      "shellMaterial": "Brass",
+      "thickness_mm": 1.2,
+      "strainer": "Micro-Sensitive throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "g4161br", "name": "Full Range Brass 14×5",   "material": "Brass", "d": 14, "h": 5.0, "tone": "Warm crack with mid-range richness. Darker and more musical than steel. Full-bodied tone.", "hex": "#C0952A", "msrp": 449 },
+        { "id": "g4163br", "name": "Full Range Brass 14×6.5", "material": "Brass", "d": 14, "h": 6.5, "tone": "Deeper brass character. More body and sustain. Studio favourite. Warm and authoritative.", "hex": "#C0952A", "msrp": 499 }
+      ]
+    },
+
+    {
+      "series": "Full Range — Maple",
+      "description": "Gretsch's 30° bearing edge applied to a wood snare drum — the warmest and most musical of the Full Range series.",
+      "shellMaterial": "Maple",
+      "plies": 6,
+      "strainer": "Micro-Sensitive throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "30° — Gretsch signature profile",
+      "silverSealer": true,
+      "models": [
+        { "id": "g4164mp_55", "material": "Maple", "d": 14, "h": 5.5, "finish": "Gloss Natural", "hex": "#C49060", "tone": "Warm, full, musical. The 30° edge and Silver Sealer give a characteristic Gretsch ring and sustain.", "msrp": 449 },
+        { "id": "g4164mp_65", "material": "Maple", "d": 14, "h": 6.5, "finish": "Gloss Natural", "hex": "#C49060", "tone": "Deeper maple fundamentals. More power and body. Still characteristically Gretsch in warmth and ring.", "msrp": 499 }
+      ]
+    },
+
+    {
+      "series": "Renown Maple Snare",
+      "shellMaterial": "6-ply Maple",
+      "plies": 6,
+      "strainer": "Micro-Sensitive throw-off",
+      "hoops": "302 die-cast",
+      "bearingEdge": "30° outer / 60° inner — Gretsch signature",
+      "silverSealer": true,
+      "models": [
+        { "id": "rn_sd_55_nat", "material": "Renown Maple", "d": 14, "h": 5.5, "finish": "Gloss Natural",    "hex": "#C49060", "tone": "The full Renown treatment on a standalone snare. Warm, open, full Gretsch ring. Versatile across all genres.", "msrp": 549 },
+        { "id": "rn_sd_55_tob", "material": "Renown Maple", "d": 14, "h": 5.5, "finish": "Tobacco Sunburst", "hex": "#4A2010", "tone": "Same Renown character with the classic Tobacco Sunburst finish.", "msrp": 549 },
+        { "id": "rn_sd_65_blk", "material": "Renown Maple", "d": 14, "h": 6.5, "finish": "Piano Black",      "hex": "#181818", "tone": "Deeper and more powerful Renown snare. Bigger fundamental, strong crack.", "msrp": 599 }
+      ]
+    },
+
+    {
+      "series": "USA Custom Snare",
+      "madeIn": "USA (Ridgeland, South Carolina)",
+      "strainer": "Micro-Sensitive throw-off",
+      "hoops": "302 die-cast or wood hoops",
+      "bearingEdge": "30° outer / 60° inner — hand-finished",
+      "silverSealer": true,
+      "hwColors": ["Chrome", "Nickel", "Gold", "Black Chrome"],
+      "models": [
+        { "id": "usa_mp_55_nat",  "material": "USA Maple",  "d": 14, "h": 5.5, "finish": "Gloss Natural",   "hex": "#C49060", "tone": "Hand-crafted maple. The definitive Gretsch snare tone — warm, musical, full. Every stroke is expressive.", "msrp_from": 699 },
+        { "id": "usa_mp_65_nat",  "material": "USA Maple",  "d": 14, "h": 6.5, "finish": "Gloss Natural",   "hex": "#C49060", "tone": "Deeper USA Custom — powerful with the same warmth and ring.", "msrp_from": 749 },
+        { "id": "usa_wn_55_sat",  "material": "USA Walnut", "d": 14, "h": 5.5, "finish": "Satin Walnut",    "hex": "#5A3818", "tone": "Dense, dark walnut tone. Lower fundamental than maple, more complex mid-range. Stunning in studio.", "msrp_from": 799 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "p_g4530",
+        "name": "G4530 Single Pedal",
+        "series": "G4500",
+        "tier": "professional",
+        "type": "single",
+        "drive": "Double chain",
+        "features": [
+          "Three-position cam (slow/medium/fast)",
+          "Ball-bearing hinge",
+          "Adjustable footboard angle",
+          "Dual-surface beater (felt/hard)",
+          "Memory lock"
+        ],
+        "msrp": 199
+      },
+      {
+        "id": "p_g4532",
+        "name": "G4532 Double Pedal",
+        "series": "G4500",
+        "tier": "professional",
+        "type": "double",
+        "drive": "Double chain",
+        "features": [
+          "All G4530 features on both sides",
+          "Precision linkage",
+          "Single post casting — slave pedal close to hi-hat",
+          "Carry bag included"
+        ],
+        "msrp": 349
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "hs_g4511",
+        "name": "G4511 Hi-Hat Stand",
+        "series": "G4500",
+        "tier": "professional",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Adjustable spring tension",
+          "Memory locks throughout",
+          "Rotating legs"
+        ],
+        "msrp": 159
+      },
+      {
+        "id": "hs_g4511d",
+        "name": "G4511D Hi-Hat Stand (2-leg)",
+        "series": "G4500",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "2-leg open base for double-pedal clearance",
+          "Memory locks throughout",
+          "Adjustable spring tension"
+        ],
+        "msrp": 179
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "ss_g4512",
+        "name": "G4512 Snare Stand",
+        "series": "G4500",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Ball & socket — infinite tilt angle",
+        "features": [
+          "Ball & socket basket tilter",
+          "Heavy-duty double-braced",
+          "Memory locks",
+          "3 rubber basket arms"
+        ],
+        "msrp": 109
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "cs_g4513_straight",
+        "name": "G4513 Straight Stand",
+        "series": "G4500",
+        "tier": "professional",
+        "type": "straight",
+        "bracing": "Double",
+        "features": ["Memory lock", "Infinite tilter", "Heavy-duty tubing"],
+        "msrp": 99
+      },
+      {
+        "id": "cs_g4513b_boom",
+        "name": "G4513B Boom Stand",
+        "series": "G4500",
+        "tier": "professional",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Memory lock", "Infinite tilter", "Counterweighted boom arm", "Heavy-duty tubing"],
+        "msrp": 119
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "g4500_hw_pack",
+        "name": "Gretsch G4500 Hardware Pack",
+        "series": "G4500",
+        "tier": "professional",
+        "includes": ["G4511 hi-hat stand", "G4530 single pedal", "G4512 snare stand", "G4513B boom stand x2"],
+        "msrp": 549
+      }
+    ],
+
+    "thrones": [
+      { "id": "g5510", "name": "G5510", "series": "G5500", "tier": "intermediate",  "top": "Round 13\"",        "base": "Double-braced tripod", "msrp": 99  },
+      { "id": "g5515", "name": "G5515", "series": "G5500", "tier": "professional",  "top": "Contoured 14\"",    "base": "Double-braced heavy-gauge", "features": ["Velcro height lock", "Extra foam density"], "msrp": 149 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "BearingEdge30": {
+      "name": "30° Bearing Edge",
+      "description": "Gretsch's signature bearing edge. The shallow 30° outer cut increases the surface area of shell wood in direct contact with the drumhead. More wood-to-head contact means more sustain, more warmth, and a rounder fundamental — the core of the 'Gretsch Sound'. A drum with a 30° edge is audibly different from one cut at 45°.",
+      "comparison": "45° = sharp attack, fast decay, definition. 30° = more sustain, warmth, musicality.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    },
+    "SilverSealer": {
+      "name": "Silver Sealer Interior",
+      "description": "A silver lacquer coating applied to the interior surface of professional Gretsch shells. The Silver Sealer adds a controlled high-frequency shimmer to the shell's natural tone — the audible 'ring' that distinguishes a Gretsch from other maple drums. Combined with the 30° bearing edge, it creates the warm-but-present Gretsch tonal signature.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    },
+    "GTS": {
+      "name": "GTS (Gretsch Tone System)",
+      "description": "Gretsch's suspension tom mounting system. A floating bracket allows the shell to vibrate freely on a single rubber-isolated contact point. Eliminates resonance choke from the mount without the engineering complexity of air-pressure or multi-point suspension systems. Simple, effective, and reliable.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    },
+    "StopSignLug": {
+      "name": "Stop-Sign Lug",
+      "description": "Gretsch's iconic octagonal (8-sided) lug — nicknamed the 'stop-sign lug' for its shape. Present on every Gretsch professional drum since the 1950s. The low-mass single-bolt design minimises shell contact and is instantly recognisable as a Gretsch visual identifier.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    },
+    "MicroSensitive": {
+      "name": "Micro-Sensitive Throw-Off",
+      "description": "Gretsch's snare strainer. Features a fine-thread tension adjuster allowing extremely precise control over snare wire tension — from ultra-light ghosting sensitivity to full snare-on resonance. A significant improvement over simple binary throw-offs.",
+      "usedOn": "Full Range, Renown, Brooklyn, USA Custom snare drums"
+    },
+    "302DiecastHoops": {
+      "name": "302 Die-Cast Hoops",
+      "description": "Gretsch's heavy-gauge die-cast steel hoops used across the Renown, Brooklyn, and USA Custom series. The 302 designation refers to the steel specification. Heavier than triple-flanged hoops — they produce a more focused, powerful rimshot and better sustain control.",
+      "usedOn": "Renown, Brooklyn, USA Custom"
+    }
+  },
+
+  "finishTypes": {
+    "natural":       { "description": "Sealed clear wood grain — no colour coating. Full grain visibility.",                        "roughness": 0.88, "metalness": 0.00 },
+    "lacquer":       { "description": "High-gloss hand-sprayed lacquer. Mirror-like surface with full colour depth.",               "roughness": 0.50, "metalness": 0.02 },
+    "satin_lacquer": { "description": "Satin lacquer — lower sheen, warmer look. Maximises shell resonance.",                       "roughness": 0.72, "metalness": 0.01 },
+    "burst":         { "description": "Colour fade / sunburst. Typically dark-to-natural or colour-centre-to-natural-edge.",       "roughness": 0.55, "metalness": 0.01 },
+    "sparkle":       { "description": "Large-particle glitter/metallic flake wrap. Gretsch sparkle finishes are among the most iconic in drums.", "roughness": 0.50, "metalness": 0.12 },
+    "metallic":      { "description": "Fine metallic flake in lacquer or wrap. Directional shimmer, less glitter than sparkle.",   "roughness": 0.56, "metalness": 0.08 },
+    "wrap":          { "description": "PVC oyster or solid wrap. Durable road finish in traditional patterns.",                     "roughness": 0.65, "metalness": 0.00 },
+    "acrylic":       { "description": "Clear or coloured acrylic/polycarbonate shell (Vistalite-type — not applicable to Gretsch).", "roughness": 0.30, "metalness": 0.00 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name": "Chrome",       "hex": "#C8C8C8", "roughness": 0.06, "metalness": 1.00 },
+    "nickel":       { "name": "Nickel",       "hex": "#B8B8B0", "roughness": 0.10, "metalness": 0.96 },
+    "black_chrome": { "name": "Black Chrome", "hex": "#262628", "roughness": 0.22, "metalness": 0.88 },
+    "gold":         { "name": "Gold",         "hex": "#C0982A", "roughness": 0.18, "metalness": 0.96 }
+  }
+}

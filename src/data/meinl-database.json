@@ -1,0 +1,596 @@
+{
+  "_meta": {
+    "brand": "Meinl",
+    "founded": 1951,
+    "hq": "Gutenstetten, Bavaria, Germany",
+    "website": "https://meinlcymbals.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in 1951 by Robert Meinl in Bavaria, Germany. Now one of the world's largest cymbal manufacturers. Famous for the Byzance line (B20 cast bronze, hand-hammered) and for pioneering the 'Extra Dry' aesthetic in the 2000s. Meinl's aggressive artist relations program and wide catalogue span from entry-level HCS through the Byzance Foundry Reserve flagship. Key artists: Thomas Lang, Benny Greb, Gavin Harrison, Joey Jordison."
+  },
+
+  "alloyTechnology": {
+    "B20": {
+      "name": "B20 Bronze (80% Copper, 20% Tin)",
+      "description": "Meinl's Byzance line uses cast B20 bronze. Each blank is individually cast, hot-forged, and hand-hammered. The result is a warm, complex, overtone-rich cymbal with long sustain and broad dynamic range. B20 is the standard for professional-grade cymbals worldwide.",
+      "composition": { "copper": 80, "tin": 20 },
+      "character": "Warm, complex, rich. Long sustain. Broad harmonic range.",
+      "usedOn": "Byzance Traditional, Byzance Jazz, Byzance Extra Dry, Byzance Vintage, Byzance Foundry Reserve, Byzance Dark"
+    },
+    "B10": {
+      "name": "B10 Bronze (90% Copper, 10% Tin)",
+      "description": "Used on the Classics Custom and Pure Alloy Custom lines. B10 sits between B8 and B20 in tin content — slightly warmer and more complex than B8, but more affordable to produce than B20. Cast or semi-cast depending on the line. Delivers a more musical sound than sheet B8 at an intermediate price point.",
+      "composition": { "copper": 90, "tin": 10 },
+      "character": "Warm-to-bright, focused. Medium sustain. Good projection.",
+      "usedOn": "Classics Custom, Pure Alloy Custom"
+    },
+    "B8": {
+      "name": "B8 Bronze (92% Copper, 8% Tin)",
+      "description": "Used on the HCS (Hand Crafted Series) entry line. Sheet B8 bronze: rolled flat, stamped, and machine-hammered. Bright, cutting, and consistent. Designed for students and beginners who need reliable performance at accessible prices.",
+      "composition": { "copper": 92, "tin": 8 },
+      "character": "Bright, cutting, consistent. Shorter sustain.",
+      "usedOn": "HCS"
+    }
+  },
+
+  "manufacturingProcesses": {
+    "handHammered": {
+      "name": "Hand Hammered (Byzance)",
+      "description": "After casting, each Byzance blank is individually hand-hammered by skilled craftspeople in the Meinl workshop. The irregular hammer patterns create unique density variations across the bronze surface, resulting in complex, non-repeating overtone structures. No two hand-hammered cymbals are exactly alike — each is a small instrument in itself."
+    },
+    "machineHammered": {
+      "name": "Machine Hammered (Classics Custom)",
+      "description": "Classics Custom cymbals are cast and machine-hammered. The consistent, repeatable hammer pattern produces more uniform tonal characteristics across the series — ideal for players who want predictability and quality without the premium of hand-hammering."
+    },
+    "sheet": {
+      "name": "Sheet Bronze (HCS)",
+      "description": "HCS cymbals are made from sheet B8 bronze. Rolled flat, stamped, and then machine-hammered and lathed. Affordable, consistent, and suitable for students and practice."
+    }
+  },
+
+  "cymbalLines": [
+
+    {
+      "id": "byzance-traditional",
+      "name": "Byzance Traditional",
+      "tier": "professional",
+      "target": "All-around professional — jazz, fusion, pop, rock, worship",
+      "madeIn": "Gutenstetten, Bavaria, Germany",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Warm, complex, and musical. The foundational Byzance voice — rich B20 overtones, hand-hammered surface for complexity, and a traditional unlathed or lightly lathed finish. Full sustain, broad harmonic range, and a warm fundamental that sits beautifully in a live or studio mix. The benchmark for Meinl's professional range.",
+      "notes": "The original Byzance series, introduced in the 1990s. Gavin Harrison, Thomas Lang, Benny Greb. Available in a wide range of sizes across all types. The 22\" Byzance Traditional Medium Ride is one of the most popular rides in the professional market.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Byzance Traditional 13\" Hi-Hats", "variant": "Standard", "tone": "Warm, defined chick. Tight and quick for smaller kits. Complex B20 character in a compact format.", "msrp": 399 },
+        { "id": "hh-14", "size": 14, "model": "Byzance Traditional 14\" Medium Hi-Hats", "variant": "Medium", "tone": "Balanced, warm, and cutting. Medium weight top and bottom. Versatile for rock, pop, and fusion.", "msrp": 449, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Byzance Traditional 15\" Medium Hi-Hats", "variant": "Medium", "tone": "Larger, fuller, deeper chick. More body and wash for louder settings.", "msrp": 519 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Byzance Traditional 20\" Medium Ride", "variant": "Medium", "tone": "Clean stick definition with warm B20 wash. Well-defined bell. Versatile for many styles.", "msrp": 449 },
+        { "id": "ride-22", "size": 22, "model": "Byzance Traditional 22\" Medium Ride", "variant": "Medium", "tone": "Full, warm, and complex. Outstanding bell definition. Rich wash. A true all-around workhorse ride.", "msrp": 529, "flagship": true },
+        { "id": "ride-22-flat", "size": 22, "model": "Byzance Traditional 22\" Flat Ride", "variant": "Flat", "tone": "No bell, minimal bow — maximum stick definition with almost no wash. Dry, articulate jazz specialist.", "msrp": 499 }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Byzance Traditional 16\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Fast response, full, warm crash. Bright enough to cut but with beautiful B20 complexity.", "msrp": 299 },
+        { "id": "crash-18", "size": 18, "model": "Byzance Traditional 18\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Larger, fuller crash. More body and projection. Warm B20 character.", "msrp": 349, "flagship": true },
+        { "id": "crash-20", "size": 20, "model": "Byzance Traditional 20\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Big, powerful crash. Used as a crash-ride or heavy accent piece.", "msrp": 389 }
+      ],
+      "splashes": [
+        { "id": "splash-8", "size": 8, "model": "Byzance Traditional 8\" Splash", "variant": "Standard", "tone": "Crisp, warm, and quick. B20 character even at this tiny size.", "msrp": 149 },
+        { "id": "splash-10", "size": 10, "model": "Byzance Traditional 10\" Splash", "variant": "Standard", "tone": "Slightly fuller than the 8\". Warm, musical accent.", "msrp": 169 },
+        { "id": "splash-12", "size": 12, "model": "Byzance Traditional 12\" Splash", "variant": "Standard", "tone": "Larger splash territory — more body, longer decay.", "msrp": 199 }
+      ],
+      "chinas": [
+        { "id": "china-16", "size": 16, "model": "Byzance Traditional 16\" China", "variant": "Standard", "tone": "Trashy, complex, warm china with B20 character. Faster attack than louder B8 chinas.", "msrp": 319 },
+        { "id": "china-18", "size": 18, "model": "Byzance Traditional 18\" China", "variant": "Standard", "tone": "Bigger, more aggressive china. Strong projection with warm undertones.", "msrp": 369 }
+      ]
+    },
+
+    {
+      "id": "byzance-jazz",
+      "name": "Byzance Jazz",
+      "tier": "professional",
+      "target": "Jazz, acoustic, low-volume, brushwork",
+      "madeIn": "Gutenstetten, Bavaria, Germany",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Extra-thin weights, unlathed or partially unlathed. The darkest, driest, and most nuanced of the Byzance family. Designed for jazz, brushwork, and acoustic settings where every note of the cymbal's voice needs to be heard. Extremely fast response and sensitive to touch. The Byzance Jazz Thin Crash is one of the most beloved jazz crashes in use.",
+      "notes": "Favoured by elite jazz players worldwide. The extra-thin construction makes these cymbals extremely responsive to light playing and brush technique. Available in smaller sizes than the Traditional series. The 14\" Jazz Thin Hi-Hat is a defining product for jazz drummers.",
+      "hiHats": [
+        { "id": "hh-13-thin", "size": 13, "model": "Byzance Jazz 13\" Thin Hi-Hats", "variant": "Thin", "tone": "Very fast, airy, and complex. Dark and nuanced. Ideal for acoustic trio and quartet settings.", "msrp": 429 },
+        { "id": "hh-14-thin", "size": 14, "model": "Byzance Jazz 14\" Thin Hi-Hats", "variant": "Thin", "tone": "The quintessential jazz hi-hat. Warm, complex, and extremely musical. Fast response, beautiful half-open wash.", "msrp": 479, "flagship": true },
+        { "id": "hh-15-thin", "size": 15, "model": "Byzance Jazz 15\" Thin Hi-Hats", "variant": "Thin", "tone": "Larger, richer hi-hat for big band and louder acoustic settings. Still extremely musical.", "msrp": 569 }
+      ],
+      "rides": [
+        { "id": "ride-20-med", "size": 20, "model": "Byzance Jazz 20\" Medium Ride", "variant": "Medium", "tone": "Warm, complex, and defined. Excellent stick articulation with beautiful B20 wash. Classic jazz ride voice.", "msrp": 469, "flagship": true },
+        { "id": "ride-22-thin", "size": 22, "model": "Byzance Jazz 22\" Thin Ride", "variant": "Thin", "tone": "Very open, washy ride. Almost no ping — all complex wash and overtone. For high-level jazz.", "msrp": 519 }
+      ],
+      "crashes": [
+        { "id": "crash-16-thin", "size": 16, "model": "Byzance Jazz 16\" Thin Crash", "variant": "Thin", "tone": "Extremely fast, articulate crash. Dark and complex. The definitive jazz crash.", "msrp": 329, "flagship": true },
+        { "id": "crash-18-thin", "size": 18, "model": "Byzance Jazz 18\" Thin Crash", "variant": "Thin", "tone": "Larger jazz crash. More body and sustain while retaining the dark, complex character.", "msrp": 379 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Byzance Jazz 10\" Splash", "variant": "Standard", "tone": "Warm, musical, and extremely quick. B20 complexity even in a small splash.", "msrp": 189 },
+        { "id": "splash-12", "size": 12, "model": "Byzance Jazz 12\" Splash", "variant": "Standard", "tone": "Slightly fuller. Dark, warm accent with jazz character.", "msrp": 219 }
+      ],
+      "chinas": [
+        { "id": "china-16", "size": 16, "model": "Byzance Jazz 16\" China", "variant": "Standard", "tone": "Trashy but refined. Darker and more musical than most chinas — works in jazz and fusion contexts.", "msrp": 349 }
+      ]
+    },
+
+    {
+      "id": "byzance-extra-dry",
+      "name": "Byzance Extra Dry",
+      "tier": "professional",
+      "target": "Modern rock, fusion, post-rock, studio — players wanting dry, focused tones",
+      "madeIn": "Gutenstetten, Bavaria, Germany",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Raw / Unlathed",
+      "toneProfile": "Meinl's most influential modern innovation. Extra Dry cymbals are left completely unlathed — no tonal grooves cut into the surface. The raw, unfinished bronze reduces sustain dramatically, creating a short, dry, focused sound with a raw, organic texture. Hits punch in and decay quickly, making the kit sound tight and articulate without stacking in dense mixes.",
+      "notes": "Launched in the 2000s, the Extra Dry concept was revolutionary. Benny Greb is the most famous proponent. These cymbals have influenced an entire generation of modern rock and fusion cymbal design across all brands. The 14\" Extra Dry Hi-Hat and 22\" Extra Dry Ride are modern classics.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Byzance Extra Dry 13\" Hi-Hats", "variant": "Standard", "tone": "Short, dry chick. Punchy and defined. Very little sustain — tight and articulate.", "msrp": 459 },
+        { "id": "hh-14", "size": 14, "model": "Byzance Extra Dry 14\" Hi-Hats", "variant": "Standard", "tone": "Dry, focused, and punchy. The Extra Dry flagship hi-hat. Cuts through dense mixes without washing out.", "msrp": 499, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Byzance Extra Dry 15\" Hi-Hats", "variant": "Standard", "tone": "More body than the 14\" with the same dry character. Suited for louder rock and fusion settings.", "msrp": 579 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Byzance Extra Dry 20\" Ride", "variant": "Standard", "tone": "Short, defined stick attack. Minimal wash. Controlled bell. Perfect for dense production where ride needs to punch.", "msrp": 479 },
+        { "id": "ride-22", "size": 22, "model": "Byzance Extra Dry 22\" Ride", "variant": "Standard", "tone": "Benny Greb's signature ride. Dry, articulate, and focused. Short decay. Punches through without dominating the mix.", "msrp": 549, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Byzance Extra Dry 16\" Thin Crash", "variant": "Thin", "tone": "Fast, dry crash. Short decay. Articulate attack. Sits cleanly in a busy modern mix.", "msrp": 329 },
+        { "id": "crash-18", "size": 18, "model": "Byzance Extra Dry 18\" Thin Crash", "variant": "Thin", "tone": "More body and slightly longer decay than the 16\". Still very dry and focused.", "msrp": 379, "flagship": true }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Byzance Extra Dry 10\" Splash", "variant": "Standard", "tone": "Short, dry pop. Very little sustain — great for modern production.", "msrp": 199 }
+      ],
+      "chinas": [
+        { "id": "china-16", "size": 16, "model": "Byzance Extra Dry 16\" China", "variant": "Standard", "tone": "Trashy china with dry character. Short decay, raw sound. Modern and aggressive.", "msrp": 339 },
+        { "id": "china-18", "size": 18, "model": "Byzance Extra Dry 18\" China", "variant": "Standard", "tone": "Bigger, louder china with the Extra Dry signature dryness. Punchy and focused.", "msrp": 399 }
+      ]
+    },
+
+    {
+      "id": "byzance-vintage",
+      "name": "Byzance Vintage",
+      "tier": "professional",
+      "target": "Vintage jazz, blues, country, singer-songwriter, low-volume",
+      "madeIn": "Gutenstetten, Bavaria, Germany",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Vintage (Raw / Aged Patina)",
+      "toneProfile": "Aged, raw-looking finish that evokes the classic cymbals of the 1950s–60s. Warm, dark, and complex — intentionally vintage in character. Lower pitches, more controlled overtones, and a slightly drier, more muted sound than the Traditional line. Perfect for recordings and live settings where a classic, organic sound is required.",
+      "notes": "Designed for players who want the sound of old, played-in cymbals without hunting vintage shops. The aged patina finish looks and sounds like decades-old bronze. Popular with jazz musicians and vintage-sound enthusiasts.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Byzance Vintage 13\" Hi-Hats", "variant": "Standard", "tone": "Dark, warm, quick chick. Vintage character — sounds like a 1960s classic.", "msrp": 449 },
+        { "id": "hh-14", "size": 14, "model": "Byzance Vintage 14\" Hi-Hats", "variant": "Standard", "tone": "Warm, dark, and musical. Aged patina finish. Complex overtones with vintage voicing.", "msrp": 499, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Byzance Vintage 15\" Hi-Hats", "variant": "Standard", "tone": "Fuller, lower-pitched hi-hat. More body and wash. Great for vintage jazz or country.", "msrp": 579 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Byzance Vintage 20\" Pure Ride", "variant": "Pure", "tone": "Dark, warm, and dry. Minimal wash. Very 1960s in character — subtle ping, rich undertones.", "msrp": 479 },
+        { "id": "ride-22", "size": 22, "model": "Byzance Vintage 22\" Pure Ride", "variant": "Pure", "tone": "The centrepiece of the Vintage line. Dark, warm, and complex. Beautiful old-school ride character.", "msrp": 539, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Byzance Vintage 16\" Sand Crash", "variant": "Sand", "tone": "Warm, controlled crash. Short decay, dark tone. Very musical — doesn't overpower.", "msrp": 329 },
+        { "id": "crash-18", "size": 18, "model": "Byzance Vintage 18\" Sand Crash", "variant": "Sand", "tone": "More body than the 16\". Dark, warm, vintage crash character.", "msrp": 369 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Byzance Vintage 10\" Splash", "variant": "Standard", "tone": "Dark, warm, tiny splash. Very old-school character.", "msrp": 189 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "Byzance Vintage 18\" China", "variant": "Standard", "tone": "Dark, trashy china with vintage warmth. Less aggressive than modern chinas.", "msrp": 389 }
+      ]
+    },
+
+    {
+      "id": "classics-custom",
+      "name": "Classics Custom",
+      "tier": "intermediate",
+      "target": "Intermediate to professional — versatile gigging and recording",
+      "madeIn": "Germany",
+      "alloy": "B10 Bronze",
+      "manufacturing": "machine-hammered",
+      "finish": "Brilliant",
+      "toneProfile": "Cast B10 bronze with a brilliant (mirror) finish. Bright, cutting, and focused with medium sustain. More complex than B8 sheet cymbals but more affordable than B20 cast. A solid all-purpose workhorse line for gigging drummers who want quality at a reasonable price point.",
+      "notes": "One of Meinl's most popular intermediate lines. The brilliant finish gives them a visually impressive appearance on stage. Widely used by touring drummers at club and theatre level.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "Classics Custom 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, cutting, defined chick. Good projection for smaller kits.", "msrp": 219 },
+        { "id": "hh-14", "size": 14, "model": "Classics Custom 14\" Hi-Hats", "variant": "Standard", "tone": "Versatile, bright, and punchy. The flagship of the series. Works for rock, pop, and country.", "msrp": 249, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Classics Custom 15\" Hi-Hats", "variant": "Standard", "tone": "Bigger, fuller hi-hat. More body and projection for louder settings.", "msrp": 299 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Classics Custom 20\" Ride", "variant": "Standard", "tone": "Bright, defined ping. Good bell. Moderate wash. An all-purpose gigging ride.", "msrp": 269 },
+        { "id": "ride-22", "size": 22, "model": "Classics Custom 22\" Ride", "variant": "Standard", "tone": "Fuller, louder ride with great projection. Well-suited for rock and loud settings.", "msrp": 319, "flagship": true }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Classics Custom 16\" Crash", "variant": "Standard", "tone": "Bright, fast crash. Good projection and quick decay.", "msrp": 179 },
+        { "id": "crash-18", "size": 18, "model": "Classics Custom 18\" Crash", "variant": "Standard", "tone": "Bigger, louder crash. Full projection for medium-to-loud settings.", "msrp": 219, "flagship": true },
+        { "id": "crash-20", "size": 20, "model": "Classics Custom 20\" Crash", "variant": "Standard", "tone": "Large crash with great volume. Works as a crash-ride in loud settings.", "msrp": 249 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Classics Custom 10\" Splash", "variant": "Standard", "tone": "Bright, quick splash. Good projection. Value for gigging drummers.", "msrp": 99 },
+        { "id": "splash-12", "size": 12, "model": "Classics Custom 12\" Splash", "variant": "Standard", "tone": "Slightly larger, fuller splash character.", "msrp": 119 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "Classics Custom 18\" China", "variant": "Standard", "tone": "Bright, cutting china with good projection. Classic trash sound.", "msrp": 219 }
+      ]
+    },
+
+    {
+      "id": "hcs",
+      "name": "HCS (Hand Crafted Series)",
+      "tier": "student",
+      "target": "Students, beginners, practice kits",
+      "madeIn": "Germany",
+      "alloy": "B8 Bronze",
+      "manufacturing": "sheet",
+      "finish": "Natural",
+      "toneProfile": "Entry-level B8 sheet bronze cymbals. Designed for beginners and students. Bright, consistent, and durable. Limited tonal complexity but reliable performance for practice and learning. Great value for complete starter packs.",
+      "notes": "Meinl's most affordable line and their best-selling entry-level offering. Available in sets and individually. Used worldwide in schools, music programmes, and beginner kits.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "HCS 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, consistent, entry-level hi-hat. Good for learning and practice.", "msrp": 79 },
+        { "id": "hh-14", "size": 14, "model": "HCS 14\" Hi-Hats", "variant": "Standard", "tone": "Standard entry-level hi-hat. Reliable and durable. Widely used in starter packs.", "msrp": 89, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "HCS 20\" Ride", "variant": "Standard", "tone": "Bright, functional ride. Good bell and moderate wash for learning ride patterns.", "msrp": 89 }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "HCS 16\" Crash", "variant": "Standard", "tone": "Bright, fast crash. Reliable and durable for beginner use.", "msrp": 59 },
+        { "id": "crash-18", "size": 18, "model": "HCS 18\" Crash", "variant": "Standard", "tone": "Larger entry-level crash. More volume and body.", "msrp": 69 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "HCS 10\" Splash", "variant": "Standard", "tone": "Entry-level splash. Bright and functional.", "msrp": 39 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "HCS 18\" China", "variant": "Standard", "tone": "Entry-level china. Bright trash sound for beginner use.", "msrp": 79 }
+      ]
+    }
+
+  ],
+
+  "percussion": {
+
+    "congas": [
+      {
+        "id": "headliner-natural",
+        "name": "Headliner Conga Set — Natural",
+        "series": "Headliner",
+        "material": "Poplar",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Entry-level poplar conga set with comfortable synthetic heads and chrome hardware. Great starting point for beginners wanting to add Latin percussion.",
+        "sizes": [{ "diameter": 11, "depth": 26, "label": "11\"" }, { "diameter": 11.75, "depth": 28, "label": "11.75\"" }],
+        "msrp": 299
+      },
+      {
+        "id": "headliner-tumba",
+        "name": "Headliner Tumba",
+        "series": "Headliner",
+        "material": "Poplar",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Headliner tumba (largest conga). Deep bass voice, ideal for completing a three-piece conga setup.",
+        "sizes": [{ "diameter": 12.5, "depth": 30, "label": "12.5\"" }],
+        "msrp": 199
+      },
+      {
+        "id": "marathon-classic-fibre",
+        "name": "Marathon Classic Fiberglass Conga Set",
+        "series": "Marathon Classic",
+        "material": "Fiberglass",
+        "finish": "Various",
+        "tuning": "lug",
+        "description": "Mid-level fiberglass shell congas. Bright, loud, and durable — excellent for outdoor and loud live performances. Very consistent tone, unaffected by humidity.",
+        "sizes": [{ "diameter": 11, "depth": 26, "label": "11\"" }, { "diameter": 11.75, "depth": 28, "label": "11.75\"" }],
+        "msrp": 449,
+        "flagship": true
+      },
+      {
+        "id": "artist-nino-brown",
+        "name": "Artist Series Conga Set — Nino Brown",
+        "series": "Artist",
+        "material": "Maple",
+        "finish": "Nino Brown",
+        "tuning": "lug",
+        "description": "Professional maple-shell congas. Warm, resonant, natural tone. Comfortable synthetic head, chrome hardware. The standard Meinl professional conga.",
+        "sizes": [{ "diameter": 11, "depth": 26, "label": "11\" Quinto" }, { "diameter": 11.75, "depth": 28, "label": "11.75\" Conga" }],
+        "msrp": 649,
+        "flagship": true
+      },
+      {
+        "id": "artist-walnut",
+        "name": "Artist Series Tumba — Walnut",
+        "series": "Artist",
+        "material": "Walnut",
+        "finish": "Natural Satin",
+        "tuning": "lug",
+        "description": "Walnut-shell professional tumba. Dark, warm, full bass voice. Natural satin finish.",
+        "sizes": [{ "diameter": 12.5, "depth": 30, "label": "12.5\"" }],
+        "msrp": 399
+      }
+    ],
+
+    "bongos": [
+      {
+        "id": "headliner-natural",
+        "name": "Headliner Bongo Set — Natural",
+        "series": "Headliner",
+        "material": "Poplar",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Entry-level bongo set. Comfortable synthetic heads, chrome hardware. Good for beginners and students.",
+        "sizes": [{ "diameter": 6.5, "depth": 6, "label": "6.5\" Macho" }, { "diameter": 8, "depth": 7.5, "label": "8\" Hembra" }],
+        "msrp": 99
+      },
+      {
+        "id": "artist-natural",
+        "name": "Artist Series Bongo Set — Natural",
+        "series": "Artist",
+        "material": "Mahogany",
+        "finish": "Natural",
+        "tuning": "lug",
+        "description": "Professional mahogany bongo set. Warm, resonant tone. Comfortable buffalo skin heads. Slightly larger than Headliner for more volume.",
+        "sizes": [{ "diameter": 7, "depth": 6.5, "label": "7\" Macho" }, { "diameter": 8.5, "depth": 7.75, "label": "8.5\" Hembra" }],
+        "msrp": 229,
+        "flagship": true
+      },
+      {
+        "id": "marathon-classic-fibre",
+        "name": "Marathon Classic Fiberglass Bongo Set",
+        "series": "Marathon Classic",
+        "material": "Fiberglass",
+        "finish": "Various",
+        "tuning": "lug",
+        "description": "Mid-level fiberglass bongos. Loud, durable, consistent. Excellent for outdoor and high-volume use.",
+        "sizes": [{ "diameter": 7, "depth": 6.5, "label": "7\" Macho" }, { "diameter": 8.5, "depth": 7.75, "label": "8.5\" Hembra" }],
+        "msrp": 179
+      }
+    ],
+
+    "cajons": [
+      {
+        "id": "headliner-string",
+        "name": "Headliner String Cajon",
+        "series": "Headliner",
+        "material": "Birch",
+        "finish": "Natural",
+        "description": "Entry-level cajon with guitar string snare mechanism. Warm bass, crisp slap, adjustable snare buzz. The most accessible Meinl cajon.",
+        "sizes": [{ "diameter": 12, "depth": 12, "label": "12×12×18\"" }],
+        "msrp": 89
+      },
+      {
+        "id": "headliner-maple-snare",
+        "name": "Headliner Maple Snare Cajon",
+        "series": "Headliner",
+        "material": "Birch / Maple front",
+        "finish": "Natural",
+        "description": "Headliner cajon with maple front plate and integrated snare wires. Brighter slap than the String model, more snare sensitivity.",
+        "sizes": [{ "diameter": 12, "depth": 12, "label": "12×12×18\"" }],
+        "msrp": 129
+      },
+      {
+        "id": "marathon-walnut",
+        "name": "Marathon Walnut Cajon",
+        "series": "Marathon",
+        "material": "Birch body, Walnut front",
+        "finish": "Natural Satin",
+        "description": "Mid-professional cajon with walnut front plate. Dark, warm bass response. Guitar string snare. A favourite for acoustic sessions and recording.",
+        "sizes": [{ "diameter": 12, "depth": 12, "label": "12×12×19\"" }],
+        "msrp": 249,
+        "flagship": true
+      },
+      {
+        "id": "artisan-maple",
+        "name": "Artisan Edition Maple Cajon",
+        "series": "Artisan Edition",
+        "material": "Maple",
+        "finish": "Natural",
+        "description": "Premium all-maple cajon. Very warm, resonant, articulate. Snare wire system. For professional performing cajoneers who demand the best tone.",
+        "sizes": [{ "diameter": 12, "depth": 12, "label": "12×12×19\"" }],
+        "msrp": 399,
+        "flagship": true
+      },
+      {
+        "id": "jumbo-bass",
+        "name": "Jumbo Bass Cajon",
+        "series": "Jumbo Bass",
+        "material": "Birch",
+        "finish": "Natural",
+        "description": "Oversized cajon body designed to maximise low-end bass response. Much deeper fundamental than a standard cajon. Often used as a second cajon alongside a standard model for bass-heavy grooves.",
+        "sizes": [{ "diameter": 14, "depth": 14, "label": "14×14×22\"" }],
+        "msrp": 299
+      },
+      {
+        "id": "subkick",
+        "name": "Subkick Cajon",
+        "series": "Subkick",
+        "material": "Birch",
+        "finish": "Black",
+        "description": "Cajon with a built-in subwoofer-style bass driver inside the body. Produces extremely deep bass frequencies beyond the range of a standard cajon. Designed for electronic or hybrid setups.",
+        "sizes": [{ "diameter": 12, "depth": 12, "label": "12×12×18\"" }],
+        "msrp": 349
+      }
+    ],
+
+    "cowbells": [
+      {
+        "id": "cowbell-low",
+        "name": "Cowbell — Low Pitch",
+        "series": "Standard",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "Low-pitched cowbell. Deep, mellow tone. Suitable for mambo and Afro-Cuban grooves in the bass register.",
+        "sizes": [],
+        "msrp": 39
+      },
+      {
+        "id": "cowbell-mid",
+        "name": "Cowbell — Medium Pitch",
+        "series": "Standard",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "Medium-pitched cowbell. The most versatile pitch — works in rock, Latin, and pop.",
+        "sizes": [],
+        "msrp": 39
+      },
+      {
+        "id": "cowbell-high",
+        "name": "Cowbell — High Pitch",
+        "series": "Standard",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "High-pitched cowbell. Cutting, bright, and fast. Salsa, timba, and bright rock accents.",
+        "sizes": [],
+        "msrp": 39
+      },
+      {
+        "id": "samba-cowbell",
+        "name": "Samba Cowbell",
+        "series": "Samba",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "Wide-mouth, large cowbell designed for the Samba tradition. Very loud, deep fundamental. Often mounted on a stand or bass drum hoop.",
+        "sizes": [],
+        "msrp": 59
+      },
+      {
+        "id": "bongo-bell",
+        "name": "Bongo Bell",
+        "series": "Standard",
+        "material": "Steel",
+        "finish": "Chrome",
+        "description": "Small, tight cowbell tuned for bongo playing. Mounted on the bongo hardware or a stand. High, sharp, cutting tone.",
+        "sizes": [],
+        "msrp": 29
+      }
+    ],
+
+    "djembes": [
+      {
+        "id": "headliner-10-synthetic",
+        "name": "Headliner Djembe 10\" — Synthetic",
+        "series": "Headliner",
+        "material": "Synthetic shell",
+        "finish": "Various",
+        "tuning": "rope",
+        "description": "Entry-level djembe with synthetic shell and pre-tuned synthetic head. Lightweight, weather-resistant, and durable. Good starting instrument for students.",
+        "sizes": [{ "diameter": 10, "depth": 24, "label": "10\"" }],
+        "msrp": 99
+      },
+      {
+        "id": "headliner-12-synthetic",
+        "name": "Headliner Djembe 12\" — Synthetic",
+        "series": "Headliner",
+        "material": "Synthetic shell",
+        "finish": "Various",
+        "tuning": "rope",
+        "description": "Larger Headliner djembe. More bass and volume. Still lightweight and weather-resistant.",
+        "sizes": [{ "diameter": 12, "depth": 26, "label": "12\"" }],
+        "msrp": 139
+      },
+      {
+        "id": "earth-artisan-10",
+        "name": "Earth Artisan Djembe 10\"",
+        "series": "Earth Artisan",
+        "material": "Hardwood (Lingué)",
+        "finish": "Natural",
+        "tuning": "rope",
+        "description": "Professional rope-tuned djembe with natural hardwood shell and genuine goat skin head. Warm, complex, authentic West African tone. Hand-finished.",
+        "sizes": [{ "diameter": 10, "depth": 24, "label": "10\"" }],
+        "msrp": 249,
+        "flagship": true
+      },
+      {
+        "id": "earth-artisan-12",
+        "name": "Earth Artisan Djembe 12\"",
+        "series": "Earth Artisan",
+        "material": "Hardwood (Lingué)",
+        "finish": "Natural",
+        "tuning": "rope",
+        "description": "Larger Earth Artisan — more bass and projection. Genuine goat skin. Professional concert quality.",
+        "sizes": [{ "diameter": 12, "depth": 26, "label": "12\"" }],
+        "msrp": 329,
+        "flagship": true
+      },
+      {
+        "id": "artist-padj-14",
+        "name": "Artist Djembe 14\"",
+        "series": "Artist",
+        "material": "Lemon tree (hardwood)",
+        "finish": "Natural",
+        "tuning": "rope",
+        "description": "Top-level artist djembe. 14\" playing diameter — very loud and deep. Traditionally carved lemon tree shell, genuine goat skin. Concert and professional performance instrument.",
+        "sizes": [{ "diameter": 14, "depth": 30, "label": "14\"" }],
+        "msrp": 499
+      }
+    ],
+
+    "tambourines": [
+      {
+        "id": "headliner-8",
+        "name": "Headliner Tambourine 8\"",
+        "series": "Headliner",
+        "material": "Plastic frame",
+        "finish": "Various",
+        "description": "Entry-level 8\" tambourine with steel jingles. Bright, cutting sound. Good for practice and general use.",
+        "sizes": [{ "diameter": 8, "depth": 2, "label": "8\"" }],
+        "msrp": 19
+      },
+      {
+        "id": "headliner-10",
+        "name": "Headliner Tambourine 10\"",
+        "series": "Headliner",
+        "material": "Plastic frame",
+        "finish": "Various",
+        "description": "10\" headliner tambourine. More jingles, fuller sound.",
+        "sizes": [{ "diameter": 10, "depth": 2, "label": "10\"" }],
+        "msrp": 25
+      },
+      {
+        "id": "slap-8",
+        "name": "Slap Tambourine 8\"",
+        "series": "Slap",
+        "material": "Plastic frame",
+        "finish": "Black",
+        "description": "Professional-grade slap tambourine with a pre-tuned nylon head. Can be played as a standalone instrument (slapping the head) or mounted. Very bright, cutting jingle response. Stave construction prevents warping.",
+        "sizes": [{ "diameter": 8, "depth": 2, "label": "8\"" }],
+        "msrp": 39,
+        "flagship": true
+      },
+      {
+        "id": "slap-10",
+        "name": "Slap Tambourine 10\"",
+        "series": "Slap",
+        "material": "Wood frame",
+        "finish": "Natural",
+        "description": "10\" slap tambourine. Wooden frame, nylon head, steel jingles. Full, bright, musical sound. Standard for live performance and session work.",
+        "sizes": [{ "diameter": 10, "depth": 2, "label": "10\"" }],
+        "msrp": 59,
+        "flagship": true
+      }
+    ]
+
+  },
+
+  "hardware": {
+    "bassDrumPedals": [
+      {
+        "id": "mpcp",
+        "name": "Cajon Kick Pedal",
+        "series": "Percussion Accessories",
+        "tier": "professional",
+        "type": "single",
+        "notes": "Bass drum-style kick pedal designed to strike the front plate of a cajon. Allows a seated player to operate the cajon with their foot while keeping both hands free for hand drumming. Attaches to any standard cajon via adjustable strap. Single chain drive, adjustable beater angle and spring tension.",
+        "msrp": 99
+      }
+    ],
+    "hiHatStands": [],
+    "snareStands": [],
+    "cymbalStands": [],
+    "thrones": []
+  }
+
+}

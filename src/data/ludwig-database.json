@@ -1,0 +1,777 @@
+{
+  "_meta": {
+    "brand": "Ludwig",
+    "founded": 1909,
+    "hq": "Monroe, North Carolina, USA",
+    "website": "https://www.ludwig-drums.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "America's oldest drum manufacturer. Founded in Chicago by William F. Ludwig Sr. and Theo Ludwig. Home of the Supraphonic, the Black Beauty, and the sound of the Beatles, Ringo Starr, and John Bonham."
+  },
+
+  "shellTechnology": {
+    "threePly": {
+      "name": "3-Ply Shell Construction",
+      "description": "Ludwig's defining construction. Three thick plies of wood (vs the standard 6–9 thin plies used by other manufacturers) produce a fundamentally different acoustic character: a lower fundamental pitch, longer sustain, greater warmth, and a rounder overall tone. Used on all Classic Maple, Legacy Mahogany, and Keystone series drums.",
+      "plies": 3,
+      "approxThickness_mm": "6.5–8.0 (thicker than multi-ply but with fewer layers)"
+    },
+    "reinforcementRings": {
+      "name": "Reinforcement Rings (Re-rings)",
+      "description": "Internal maple hoops glued to the inside of 3-ply shells at the bearing edges. Re-rings stiffen the edge area, keeping thin shells perfectly round and stable under tension, without adding mass to the resonating body of the shell. A defining feature of vintage-spec Ludwig drums.",
+      "usedOn": "Classic Maple, Legacy Mahogany, Keystone series"
+    },
+    "bearingEdges": {
+      "toms":     "45° cut — clean fundamental and sustain",
+      "bassDrum": "30° outer / 45° inner — warm, rounded low end",
+      "snare":    "45° outer with centred snare bed"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "accent",
+      "name": "Accent",
+      "tier": "entry",
+      "target": "Beginner / student / school band",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.5mm triple-flanged steel",
+        "lugs":     "Standard steel",
+        "tomMount": "Ludwig tom arm clamp (bass-drum-mounted)",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "black",       "name": "Black",       "hex": "#1A1A1A", "type": "wrap"     },
+        { "id": "white",       "name": "White",       "hex": "#F2F0EB", "type": "wrap"     },
+        { "id": "red",         "name": "Red",         "hex": "#B01810", "type": "wrap"     },
+        { "id": "blue_sparkle","name": "Blue Sparkle","hex": "#1A3A70", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "LA220BG",
+          "config": "5pc + hardware",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 9 }, { "d": 12, "h": 10 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5 }]
+          },
+          "includes": ["Bass drum pedal", "Hi-hat stand", "Snare stand", "Cymbal stand x2"],
+          "msrp": 499
+        }
+      ],
+      "notes": "Ludwig's starter kit. Complete hardware included. Popular choice for school band programs."
+    },
+
+    {
+      "id": "element_evolution",
+      "name": "Element Evolution",
+      "tier": "entry",
+      "target": "Beginner → advancing drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Maple",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Die-cast",
+        "tomMount": "Tom arm clamp (bass-drum-mounted)",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "silver_sparkle",   "name": "Silver Sparkle",   "hex": "#A8A8B0", "type": "sparkle" },
+        { "id": "black",            "name": "Black",            "hex": "#1A1A1A", "type": "wrap"    },
+        { "id": "white",            "name": "White",            "hex": "#F2F0EB", "type": "wrap"    },
+        { "id": "blue_sparkle",     "name": "Blue Sparkle",     "hex": "#1A3A70", "type": "sparkle" }
+      ],
+      "shellPacks": [
+        {
+          "sku": "EVO522FX",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 9 }, { "d": 12, "h": 10 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 799
+        }
+      ],
+      "toneProfile": "Entry-level maple tone — brighter and more resonant than poplar.",
+      "notes": "Step up from the Accent. Maple shells bring improved clarity and tuning range."
+    },
+
+    {
+      "id": "breakbeats",
+      "name": "Breakbeats by Questlove",
+      "tier": "entry",
+      "target": "Small-venue gigging / jazz / hip-hop / home studio",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "note": "Compact sizes designed for tight rooms, low-volume stages, and easy transport."
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Die-cast",
+        "tomMount": "Tom arm clamp (bass-drum-mounted)",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "white_sparkle",      "name": "White Sparkle",      "hex": "#E8E8E0", "type": "sparkle"  },
+        { "id": "silver_sparkle",     "name": "Silver Sparkle",     "hex": "#A8A8B0", "type": "sparkle"  },
+        { "id": "black",              "name": "Black",              "hex": "#1A1A1A", "type": "wrap"     },
+        { "id": "blue_oyster",        "name": "Blue Oyster",        "hex": "#2A4A6C", "type": "wrap"     },
+        { "id": "red_sparkle",        "name": "Red Sparkle",        "hex": "#901808", "type": "sparkle"  },
+        { "id": "gold_sparkle",       "name": "Gold Sparkle",       "hex": "#B89820", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "LC179X016",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 16, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 7 }],
+            "floorToms": [{ "d": 13, "h": 11 }],
+            "snare":     [{ "d": 14, "h": 5 }]
+          },
+          "msrp": 599
+        }
+      ],
+      "toneProfile": "Compact, punchy, surprisingly loud for its size. Snappy poplar with quick decay.",
+      "notes": "Designed in collaboration with Questlove. The 16\" bass drum defines the Breakbeats character — perfect for apartments, small stages, and session work where space and volume matter."
+    },
+
+    {
+      "id": "classic_maple",
+      "name": "Classic Maple",
+      "tier": "professional",
+      "target": "Working professional / vintage-tone seeker",
+      "madeIn": "USA (Monroe, North Carolina)",
+      "shellConstruction": {
+        "material": "100% North American Maple",
+        "plies": 3,
+        "thickness_mm": 7.0,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "reinforcementRings": true,
+        "description": "3-ply maple with internal reinforcement rings at the bearing edges. Ludwig's flagship production shell. Thin construction yields a lower fundamental pitch, exceptional warmth, and long sustain — the definitive 'Ludwig sound' played by Ringo Starr and countless rock legends."
+      },
+      "hardware": {
+        "hoops":    "Triple-flanged steel",
+        "lugs":     "Classic Ludwig Imperial lug (iconic elongated design)",
+        "tomMount": "Atlas Classic tom bracket (single-point, low-mass)",
+        "bdClaws":  "Standard claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "blue_oyster_pearl",      "name": "Blue Oyster Pearl",      "hex": "#2A4A6C", "type": "wrap"     },
+        { "id": "silver_sparkle",         "name": "Silver Sparkle",         "hex": "#A8A8B0", "type": "sparkle"  },
+        { "id": "white_marine_pearl",     "name": "White Marine Pearl",     "hex": "#E8E8E2", "type": "wrap"     },
+        { "id": "red_sparkle",            "name": "Red Sparkle",            "hex": "#901808", "type": "sparkle"  },
+        { "id": "black_oyster_pearl",     "name": "Black Oyster Pearl",     "hex": "#1A1A1E", "type": "wrap"     },
+        { "id": "natural_maple",          "name": "Natural Maple",          "hex": "#C49060", "type": "natural"  },
+        { "id": "vintage_white",          "name": "Vintage White",          "hex": "#EDEAE0", "type": "lacquer"  },
+        { "id": "citrus_mod",             "name": "Citrus Mod",             "hex": "#D4881A", "type": "lacquer"  },
+        { "id": "sky_blue",               "name": "Sky Blue",               "hex": "#3A6090", "type": "lacquer"  },
+        { "id": "champagne_sparkle",      "name": "Champagne Sparkle",      "hex": "#C8B070", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "LC22423XX",
+          "config": "3pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 8 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1799
+        },
+        {
+          "sku": "LC22423XX-4",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2199
+        },
+        {
+          "sku": "LC22423XX-5",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2699
+        },
+        {
+          "sku": "LC24423XX-4",
+          "config": "4pc (24\" BD)",
+          "sizes": {
+            "bassDrum":  [{ "d": 24, "h": 14 }],
+            "toms":      [{ "d": 13, "h": 9 }, { "d": 16, "h": 16 }],
+            "floorToms": [{ "d": 18, "h": 18 }],
+            "snare":     []
+          },
+          "note": "Large-format vintage configuration. 24\" BD is a Classic Maple hallmark size.",
+          "msrp": 2999
+        }
+      ],
+      "toneProfile": "Warm, fat, and rounded. Long sustain with a pronounced low fundamental. The 3-ply construction gives drums a vintage character that sits perfectly in a mix with room to breathe.",
+      "notes": "Ludwig's most celebrated production kit. The blue/silver badge identifies it as American-made. Available with larger BD sizes (24\", 26\") that suit the Classic Maple's character especially well."
+    },
+
+    {
+      "id": "legacy_mahogany",
+      "name": "Legacy Mahogany",
+      "tier": "professional",
+      "target": "Studio / vintage / jazz professional",
+      "madeIn": "USA (Monroe, North Carolina)",
+      "shellConstruction": {
+        "material": "100% Mahogany",
+        "plies": 3,
+        "thickness_mm": 7.5,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "reinforcementRings": true,
+        "description": "3-ply mahogany shells with reinforcement rings. Mahogany is a denser, darker wood than maple — the resulting tone is warmer, with more pronounced mid-range and less high-frequency shimmer than Classic Maple."
+      },
+      "hardware": {
+        "hoops":    "Triple-flanged steel",
+        "lugs":     "Classic Ludwig Imperial lug",
+        "tomMount": "Atlas Classic tom bracket",
+        "bdClaws":  "Standard claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "natural_mahogany",    "name": "Natural Mahogany",    "hex": "#7C3820", "type": "natural"  },
+        { "id": "vintage_black",       "name": "Vintage Black",       "hex": "#181818", "type": "lacquer"  },
+        { "id": "antique_white",       "name": "Antique White",       "hex": "#EDEAE0", "type": "lacquer"  },
+        { "id": "mahogany_burst",      "name": "Mahogany Burst",      "hex": "#5C2810", "type": "burst"    }
+      ],
+      "shellPacks": [
+        {
+          "sku": "LLM422XX",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2299
+        },
+        {
+          "sku": "LLM522XX",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2799
+        }
+      ],
+      "toneProfile": "Dark, warm, and punchy. Mahogany's density adds weight to the low-mid range. Less bright than maple, more focused. Beloved in jazz, soul, and vintage R&B contexts.",
+      "notes": "The Legacy Mahogany shares the same 3-ply construction philosophy as Classic Maple but brings a fundamentally different tonal palette."
+    },
+
+    {
+      "id": "keystone_x",
+      "name": "Keystone X",
+      "tier": "professional",
+      "target": "Versatile professional — studio and live",
+      "madeIn": "USA (Monroe, North Carolina)",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 5.5,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "description": "Six-ply maple construction — a more conventional multi-ply shell compared to Classic Maple. More attack and projection than the 3-ply series, with a tighter, more focused tone well-suited to modern recording and live applications."
+      },
+      "hardware": {
+        "hoops":    "Triple-flanged steel",
+        "lugs":     "Low-mass lug",
+        "tomMount": "Atlas Classic tom bracket",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "natural_maple",    "name": "Natural Maple",    "hex": "#C49060", "type": "natural"  },
+        { "id": "vintage_white",    "name": "Vintage White",    "hex": "#EDEAE0", "type": "lacquer"  },
+        { "id": "black",            "name": "Black",            "hex": "#181818", "type": "lacquer"  },
+        { "id": "blue_sparkle",     "name": "Blue Sparkle",     "hex": "#1A3A70", "type": "sparkle"  },
+        { "id": "silver_sparkle",   "name": "Silver Sparkle",   "hex": "#A8A8B0", "type": "sparkle"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "KX522XX",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 1899
+        }
+      ],
+      "toneProfile": "Focused, punchy maple with more attack than Classic Maple. Sits well in modern genres — rock, pop, and R&B.",
+      "notes": "The Keystone X offers American-made quality with a more modern tonal profile. The Keystone badge remains Ludwig's iconic identifier."
+    },
+
+    {
+      "id": "neusonic",
+      "name": "NeuSonic",
+      "tier": "professional",
+      "target": "Modern professional — high-attack, high-definition",
+      "madeIn": "USA (Monroe, North Carolina)",
+      "shellConstruction": {
+        "material": "Maple + internal aluminium reinforcement strip",
+        "plies": 6,
+        "thickness_mm": 5.5,
+        "bearingEdge": "45°",
+        "interior": "natural",
+        "description": "Six-ply maple shell with an internal aluminium edge strip bonded at the bearing edge. The aluminium provides rigidity, precise intonation, and adds attack without changing the acoustic character of the wood. The result is fast, defined, articulate — maple warmth with metal-like precision."
+      },
+      "hardware": {
+        "hoops":    "Die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "Low-mass aluminium lug",
+        "tomMount": "Atlas ISS (Iso-Suspension System) — single-point rubber mount",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",   "name": "Gloss Natural",   "hex": "#C49060", "type": "natural"  },
+        { "id": "piano_black",     "name": "Piano Black",     "hex": "#181818", "type": "lacquer"  },
+        { "id": "satin_natural",   "name": "Satin Natural",   "hex": "#C49060", "type": "satin_lacquer" },
+        { "id": "white",           "name": "White",           "hex": "#EEEDEA", "type": "lacquer"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "NS422XX",
+          "config": "4pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2499
+        },
+        {
+          "sku": "NS522XX",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 14, "h": 14 }, { "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2999
+        }
+      ],
+      "toneProfile": "Fast, articulate, defined. Aluminium-reinforced edges add attack and sustain control. Maple core keeps the tone warm and musical. Outstanding for modern recording.",
+      "notes": "Atlas ISS mount gives NeuSonic drums noticeably more resonance than previous Ludwig tom mount systems."
+    },
+
+    {
+      "id": "vistalite",
+      "name": "Vistalite",
+      "tier": "specialist",
+      "target": "Stage performer / visual artist / Bonham devotee",
+      "madeIn": "USA (Monroe, North Carolina)",
+      "shellConstruction": {
+        "material": "Acrylic (polycarbonate / PETG)",
+        "plies": 1,
+        "thickness_mm": 6.0,
+        "bearingEdge": "45°",
+        "interior": "clear",
+        "description": "Single-ply acrylic shells. Transparent or translucent in various colours. Originally introduced in 1973 — famously played by John Bonham during the Led Zeppelin 1973–1977 tours. Extremely loud and visually distinctive. The acrylic shell produces a very bright, cutting, attack-forward tone."
+      },
+      "hardware": {
+        "hoops":    "Triple-flanged steel",
+        "lugs":     "Classic Ludwig Imperial lug",
+        "tomMount": "Atlas Classic tom bracket",
+        "bdClaws":  "Standard claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "clear",       "name": "Clear",          "hex": "#D8E8F0", "type": "acrylic" },
+        { "id": "amber",       "name": "Amber",          "hex": "#C08820", "type": "acrylic" },
+        { "id": "blue",        "name": "Blue",           "hex": "#1A3A70", "type": "acrylic" },
+        { "id": "green",       "name": "Green",          "hex": "#1A5A28", "type": "acrylic" },
+        { "id": "red",         "name": "Red",            "hex": "#A01010", "type": "acrylic" },
+        { "id": "pink",        "name": "Pink",           "hex": "#D05080", "type": "acrylic" },
+        { "id": "purple",      "name": "Purple",         "hex": "#4A1868", "type": "acrylic" },
+        { "id": "tequila_sunrise","name":"Tequila Sunrise","hex":"#C04010","type":"acrylic"  }
+      ],
+      "shellPacks": [
+        {
+          "sku": "VTL522XX",
+          "config": "5pc (Bonham configuration)",
+          "sizes": {
+            "bassDrum":  [{ "d": 26, "h": 14 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 13, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "note": "26\" BD + 10\"/13\" toms replicates Bonham's iconic late-1970s setup.",
+          "msrp": 3499
+        },
+        {
+          "sku": "VTL422XX",
+          "config": "4pc (standard)",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 14 }],
+            "toms":      [{ "d": 13, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 2999
+        }
+      ],
+      "toneProfile": "Loud, cutting, and visually striking. Acrylic produces extreme attack and projection with minimal warmth — a very unique sonic character that has defined the sound of hard rock. Bonham's 26\" Vistalite kit is one of the most recognisable drum sounds in recorded history.",
+      "notes": "The Vistalite is a statement as much as an instrument. No other drum kit looks or sounds like it. Extremely popular for live performance where visual impact matters."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Supraphonic — Aluminium",
+      "description": "Ludwig's most iconic snare drum. Introduced in 1963, the Supraphonic (LM400) has been used on more recordings than almost any other snare drum in history. John Bonham's studio snare for Led Zeppelin IV ('When the Levee Breaks') was a Supraphonic. Aluminium shell with a distinctive ringing crack.",
+      "shellMaterial": "Seamless aluminium",
+      "thickness_mm": 1.2,
+      "strainer": "P85 throw-off (Ludwig's standard — reliable, simple, time-tested)",
+      "hoops": "2.3mm die-cast aluminium",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "lm400",   "name": "Supraphonic LM400",   "material": "Aluminium", "d": 14, "h": 5.0, "tone": "Bright, open, singing ring. Iconic crack. The studio snare. Every rim-shot pops and projects.", "hex": "#C0C0C8", "msrp": 499 },
+        { "id": "lm402",   "name": "Supraphonic LM402",   "material": "Aluminium", "d": 14, "h": 6.5, "tone": "Deeper version — more body, bigger fundamental, longer sustain. Especially powerful live.", "hex": "#C0C0C8", "msrp": 549 },
+        { "id": "lm400bk", "name": "Supraphonic LM400 (Black)",  "material": "Aluminium (black chrome)", "d": 14, "h": 5.0, "tone": "Same aluminium character, stealth black finish.", "hex": "#2A2A30", "msrp": 549 }
+      ]
+    },
+
+    {
+      "series": "Black Beauty — Brass",
+      "description": "Ludwig's premium metal snare. Hammered brass shell with black chrome plating. The hammering adds density variation across the shell, slightly darkening the tone and adding complexity. One of the most coveted snare drums ever made.",
+      "shellMaterial": "Hammered brass, black chrome plated",
+      "thickness_mm": 1.2,
+      "strainer": "P85 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "lb416",  "name": "Black Beauty LB416",  "material": "Hammered Brass (Black Chrome)", "d": 14, "h": 6.5, "tone": "Warm, dark crack with mid-range richness. More depth and complexity than standard brass. One of the most recorded snares in history.", "hex": "#1E1A10", "msrp": 749 },
+        { "id": "lb400",  "name": "Black Beauty LB400",  "material": "Hammered Brass (Black Chrome)", "d": 14, "h": 5.0, "tone": "Tighter and snappier. Same warmth with a faster decay.", "hex": "#1E1A10", "msrp": 699 },
+        { "id": "lb552",  "name": "Black Beauty LB552",  "material": "Hammered Brass (Black Chrome)", "d": 14, "h": 8.0, "tone": "Power snare. Deep, booming, loud. Dark and authoritative.", "hex": "#1E1A10", "msrp": 799 }
+      ]
+    },
+
+    {
+      "series": "Acrolite — Aluminium",
+      "description": "Ludwig's affordable aluminium icon. The Acrolite has been a staple of drum kits worldwide since the 1960s. Lighter construction than the Supraphonic but with a similar aluminium brightness at a lower price.",
+      "shellMaterial": "Seamless aluminium",
+      "thickness_mm": 1.0,
+      "strainer": "P85 throw-off",
+      "hoops": "1.6mm triple-flanged steel",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "la404k",  "name": "Acrolite LA404K",  "material": "Aluminium", "d": 14, "h": 5.0, "tone": "Crisp, bright aluminium. Open and ringy. Fast attack. The people's snare — professional tone at an accessible price.", "hex": "#B8B8C0", "msrp": 279 },
+        { "id": "la404kbk","name": "Acrolite LA404K (Black)", "material": "Aluminium (black)", "d": 14, "h": 5.0, "tone": "Same Acrolite character in a black shell.", "hex": "#2A2A2E", "msrp": 299 }
+      ]
+    },
+
+    {
+      "series": "Classic Maple Snare",
+      "shellMaterial": "3-ply Maple",
+      "plies": 3,
+      "thickness_mm": 7.0,
+      "strainer": "P85 throw-off",
+      "hoops": "Triple-flanged steel",
+      "bearingEdge": "45°",
+      "reinforcementRings": true,
+      "models": [
+        { "id": "cls_1455_nat",  "material": "Classic Maple", "d": 14, "h": 5.5, "finish": "Natural Maple",       "hex": "#C49060", "tone": "Warm, full, fat. Classic Ludwig wood snap with long sustain and pronounced mid-range.", "msrp": 499 },
+        { "id": "cls_1465_blk",  "material": "Classic Maple", "d": 14, "h": 6.5, "finish": "Black",               "hex": "#181818", "tone": "Fuller character. More power and depth. Black lacquer.",                             "msrp": 549 },
+        { "id": "cls_1465_slvsp","material": "Classic Maple", "d": 14, "h": 6.5, "finish": "Silver Sparkle",      "hex": "#A8A8B0", "tone": "Classic finish on a deep maple snare.",                                            "msrp": 549 }
+      ]
+    },
+
+    {
+      "series": "Legacy Mahogany Snare",
+      "shellMaterial": "3-ply Mahogany",
+      "plies": 3,
+      "thickness_mm": 7.5,
+      "strainer": "P85 throw-off",
+      "hoops": "Triple-flanged steel",
+      "bearingEdge": "45°",
+      "reinforcementRings": true,
+      "models": [
+        { "id": "lgm_1455_nat",  "material": "Legacy Mahogany", "d": 14, "h": 5.5, "finish": "Natural Mahogany", "hex": "#7C3820", "tone": "Dark, warm, musical. Mahogany adds mid-range depth and rounds off the high-end crack.", "msrp": 549 },
+        { "id": "lgm_1465_nat",  "material": "Legacy Mahogany", "d": 14, "h": 6.5, "finish": "Natural Mahogany", "hex": "#7C3820", "tone": "Deeper mahogany body. Full, dark, powerful.",                                      "msrp": 599 }
+      ]
+    },
+
+    {
+      "series": "Hammered Copper",
+      "description": "Hand-hammered copper shell. Each drum is individually hammered, making every snare unique. Copper produces a distinctly warm, musical tone with a unique decay character.",
+      "shellMaterial": "Hammered copper",
+      "thickness_mm": 1.2,
+      "strainer": "P85 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "lhc_1455",  "material": "Hammered Copper", "d": 14, "h": 5.5, "tone": "Warm, musical crack. The hammering creates subtle pitch variation across the shell. Unique decay and character. Every shell is different.", "hex": "#A86040", "msrp": 849 },
+        { "id": "lhc_1465",  "material": "Hammered Copper", "d": 14, "h": 6.5, "tone": "Deeper copper character. More body. Particularly beautiful in studio settings.",                                                         "hex": "#A86040", "msrp": 899 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "sp446",
+        "name": "Speed King SP446",
+        "series": "Speed King",
+        "tier": "entry",
+        "type": "single",
+        "drive": "Spring-driven",
+        "description": "Descended from the original 1937 Ludwig Speed King — America's first spring-loaded bass drum pedal. The flat, sprung footboard and direct-drive-like spring feel is unlike any chain or strap pedal.",
+        "features": [
+          "Sprung footboard — direct feel with spring assist",
+          "Compact flat-base design",
+          "Interchangeable beater angles",
+          "Memory lock on base"
+        ],
+        "msrp": 149
+      },
+      {
+        "id": "atlas_bp150",
+        "name": "Atlas Pro BP150",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "type": "single",
+        "drive": "Double chain",
+        "features": [
+          "Double chain drive",
+          "Three-position cam (slow/medium/fast feel)",
+          "Ball-bearing hinge",
+          "Adjustable footboard angle",
+          "Interchangeable dual-surface beater",
+          "Memory lock"
+        ],
+        "msrp": 249
+      },
+      {
+        "id": "atlas_bp250",
+        "name": "Atlas Pro BP250",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "type": "double",
+        "drive": "Double chain",
+        "features": [
+          "All BP150 features on both sides",
+          "Precision linkage with Red U-joints",
+          "Single post casting — secondary pedal closer to hi-hat",
+          "Nylon carry case included"
+        ],
+        "msrp": 449
+      },
+      {
+        "id": "atlas_bp350",
+        "name": "Atlas Pro BP350",
+        "series": "Atlas Pro",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Direct drive",
+        "features": [
+          "Direct drive: 1:1 footboard-to-beater transfer",
+          "Adjustable link length for feel tuning",
+          "Interchangeable beater weights",
+          "All ball-bearing construction",
+          "Includes semi-hard case"
+        ],
+        "msrp": 549
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "atlas_hs550",
+        "name": "Atlas Pro HS550",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Memory locks throughout",
+          "Adjustable spring tension",
+          "Rotating legs"
+        ],
+        "msrp": 179
+      },
+      {
+        "id": "atlas_hs550d",
+        "name": "Atlas Pro HS550D",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "2-leg open base for double-pedal clearance",
+          "Memory locks throughout",
+          "Adjustable spring tension"
+        ],
+        "msrp": 199
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "atlas_ss550",
+        "name": "Atlas Pro SS550",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Ball & socket — infinite tilt angle",
+        "heightRange_in": "15–24",
+        "features": [
+          "Ball & socket basket tilter",
+          "Heavy-duty double-braced",
+          "Memory locks",
+          "3 rubber basket arms"
+        ],
+        "msrp": 129
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "atlas_cs550_straight",
+        "name": "Atlas Pro CS550 Straight",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "type": "straight",
+        "bracing": "Double",
+        "features": ["Memory lock", "Infinite tilter", "Heavy-duty tubing"],
+        "msrp": 119
+      },
+      {
+        "id": "atlas_cs550b_boom",
+        "name": "Atlas Pro CS550B Boom",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Memory lock", "Infinite tilter", "Counterweighted boom arm", "Heavy-duty tubing"],
+        "msrp": 139
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "atlas_hw_pack",
+        "name": "Ludwig Atlas Pro Hardware Pack",
+        "series": "Atlas Pro",
+        "tier": "professional",
+        "includes": ["Atlas HS550 hi-hat stand", "Atlas BP150 single pedal", "Atlas SS550 snare stand", "Atlas CS550B boom stand x2"],
+        "msrp": 599
+      }
+    ],
+
+    "thrones": [
+      { "id": "lp508", "name": "LP508", "series": "500",  "tier": "entry",        "top": "Round 13\"",          "base": "Tripod",              "msrp": 89  },
+      { "id": "lp558", "name": "LP558", "series": "Atlas","tier": "professional", "top": "Round 14\" contoured","base": "Double-braced", "features": ["Velcro height lock", "Heavy-gauge"], "msrp": 159 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "ThreePlyShell": {
+      "name": "3-Ply Shell Construction",
+      "description": "Three thick plies of wood rather than the conventional 6–9 thin plies. A 3-ply shell resonates at a lower frequency, with longer sustain and more warmth than a multi-ply shell of the same diameter. This is the defining construction of Ludwig's Classic Maple and Legacy Mahogany kits — and the source of the 'Ludwig sound' that permeates rock recordings from the 1960s onwards.",
+      "usedOn": "Classic Maple, Legacy Mahogany"
+    },
+    "ReinforcementRings": {
+      "name": "Reinforcement Rings (Re-rings)",
+      "description": "Internal maple hoops bonded to the inside of the shell at the bearing edge. Prevent a thin 3-ply shell from warping under string tension and humidity changes, while maintaining the acoustic freedom of the thin shell body. Standard on all vintage-spec Ludwig shells.",
+      "usedOn": "Classic Maple, Legacy Mahogany, Keystone series"
+    },
+    "P85ThrowOff": {
+      "name": "P85 Throw-Off",
+      "description": "Ludwig's standard snare strainer. A simple, no-frills lever mechanism with a proven reliability record spanning decades. Three positions: full engage, half-snare (for buzz/ghost notes), full disengage. Beloved by session drummers for its predictability and ease of repair.",
+      "usedOn": "All Ludwig snare drums"
+    },
+    "SpeedKing": {
+      "name": "Speed King Pedal",
+      "description": "Invented by William F. Ludwig Jr. in 1937 — America's first spring-loaded bass drum pedal. The Speed King uses a sprung footboard rather than a chain or strap, giving a direct, responsive feel unlike any other pedal design. Used by Ginger Baker, Keith Moon, and John Bonham in their formative years.",
+      "invented": 1937,
+      "usedOn": "Speed King SP446 and all historical Speed King models"
+    },
+    "AtlasMount": {
+      "name": "Atlas Classic Tom Mount",
+      "description": "Ludwig's modular tom mounting system. Bracket attaches to bass drum or floor tom legs and accommodates Ludwig's standard tom post. Designed for fast setup, positive lock, and minimal shell contact.",
+      "usedOn": "Classic Maple, Legacy Mahogany, Keystone X, Vistalite"
+    },
+    "AtlasISS": {
+      "name": "Atlas ISS (Iso-Suspension System)",
+      "description": "Single-point rubber-isolated tom mount on NeuSonic series. The tom hangs from a single rubber-insulated post — minimising hardware contact with the shell and maximising resonance. Ludwig's answer to YESS, STM, and other professional isolation systems.",
+      "usedOn": "NeuSonic"
+    },
+    "ImperialLug": {
+      "name": "Imperial Lug",
+      "description": "Ludwig's iconic long, cylindrical lug design. The Imperial lug is the most visually recognisable element of a Ludwig drum — instantly identifiable even from across a stage. Used continuously since the 1960s on Classic Maple, Legacy, and Vistalite series drums.",
+      "usedOn": "Classic Maple, Legacy Mahogany, Vistalite"
+    },
+    "KeystoneBadge": {
+      "name": "Keystone Badge",
+      "description": "Ludwig's logo badge in the shape of a keystone (architectural arch piece). The blue-and-silver badge has identified American-made Ludwig drums since the 1960s and is one of the most recognisable brand marks in musical instrument history.",
+      "note": "The badge colour and shape varied by era — vintage drums feature different badge styles that collectors use to date instruments."
+    }
+  },
+
+  "finishTypes": {
+    "wrap":          { "description": "PVC oyster or sparkle wrap. Durable road finish. Ludwig's most traditional presentation.", "roughness": 0.65, "metalness": 0.00 },
+    "sparkle":       { "description": "Large-particle metallic/glitter wrap. Ludwig's iconic silver and blue sparkle are among the most recognisable drum finishes ever.", "roughness": 0.50, "metalness": 0.12 },
+    "lacquer":       { "description": "High-gloss sprayed lacquer. Mirror-like surface.", "roughness": 0.50, "metalness": 0.02 },
+    "satin_lacquer": { "description": "Lower-sheen satin lacquer. Warmer, more understated look.", "roughness": 0.72, "metalness": 0.01 },
+    "natural":       { "description": "Sealed natural wood grain — no colour coating.", "roughness": 0.88, "metalness": 0.00 },
+    "burst":         { "description": "Colour fade / sunburst — dark-to-natural or colour-to-colour edge transition.", "roughness": 0.55, "metalness": 0.01 },
+    "acrylic":       { "description": "Clear or translucent polycarbonate/acrylic shell. Vistalite exclusive. Visually striking; extreme projection.", "roughness": 0.30, "metalness": 0.00 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name": "Chrome",       "hex": "#C8C8C8", "roughness": 0.06, "metalness": 1.00 },
+    "black_chrome": { "name": "Black Chrome", "hex": "#262628", "roughness": 0.22, "metalness": 0.88 },
+    "gold":         { "name": "Gold",         "hex": "#C0982A", "roughness": 0.18, "metalness": 0.96 }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "_meta": {
+    "brand": "Zildjian",
+    "founded": 1623,
+    "hq": "Norwell, Massachusetts, USA",
+    "website": "https://zildjian.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in Constantinople in 1623 by Avedis Zildjian. The oldest family-owned business in the USA. Zildjian's B20 bronze alloy formula — copper, tin, and a trace of silver — has been passed down across 15 generations and is the benchmark against which every other cymbal alloy is measured. The A Series is the most recorded cymbal in history."
+  },
+
+  "alloyTechnology": {
+    "B20": {
+      "name": "B20 Bronze (80% Copper, 20% Tin)",
+      "description": "Zildjian's foundational alloy. 80% copper and 20% tin, with a trace amount of silver added to the melt — the proportions of that final element have been a closely guarded secret for 400 years. B20 produces a warm, complex, overtone-rich sound with a slower, richer attack than B8. The higher tin content makes the alloy harder and more resonant, producing a fuller fundamental and longer sustain. Used on all A, K, Z Custom, and professional-tier lines.",
+      "composition": { "copper": 80, "tin": 20 },
+      "character": "Warm, rich, complex. Long sustain. Broad frequency range.",
+      "usedOn": "A Zildjian, A Custom, K Zildjian, K Custom, Z Custom"
+    },
+    "B8": {
+      "name": "B8 Bronze (92% Copper, 8% Tin)",
+      "description": "A harder, brighter alloy used on Zildjian's S Family and entry-level lines. 92% copper and 8% tin. B8 is rolled into sheets and then hammered (sheet bronze), rather than cast. The result is a brighter, more focused sound — less complex than B20 but more consistent in manufacturing, and significantly lower in cost. B8 cymbals are typically louder and more cutting, making them suitable for high-volume rock and beginners.",
+      "composition": { "copper": 92, "tin": 8 },
+      "character": "Bright, cutting, focused. Shorter sustain. Less complex overtones.",
+      "usedOn": "S Family"
+    }
+  },
+
+  "manufacturingProcesses": {
+    "cast": {
+      "name": "Cast Bronze",
+      "description": "The traditional process used for B20 cymbals. Raw alloy is melted, poured into moulds, and slowly cooled. The resulting bronze blank is then hammered (by hand or machine), lathed to create tonal grooves, and bell-pressed. Casting produces an irregular, crystalline grain structure in the metal that gives B20 cymbals their complex overtone character — each cast cymbal is subtly unique."
+    },
+    "sheet": {
+      "name": "Sheet Bronze",
+      "description": "B8 alloy is rolled into thin, uniform sheets under high pressure. Sheet bronze has a consistent, predictable grain structure that produces a brighter, more uniform sound across the series. Easier and cheaper to manufacture at scale than casting. Used for S Family and student lines."
+    }
+  },
+
+  "cymbalLines": [
+
+    {
+      "id": "a",
+      "name": "A Zildjian",
+      "tier": "professional",
+      "target": "All-around — rock, pop, country, R&B, worship",
+      "madeIn": "Norwell, MA, USA",
+      "alloy": "B20 Bronze",
+      "manufacturing": "cast",
+      "finish": "Traditional",
+      "toneProfile": "Bright, warm, cutting. The definitive all-purpose professional cymbal. Strong fundamental with controlled complexity. Cuts through any mix without being harsh.",
+      "notes": "The world's most recorded cymbal series. Introduced in 1968 by Lennie DiMuzio for Avedis Zildjian. Ringo Starr, Stewart Copeland, Chad Smith. The New Beat Hi-Hat (14\") is arguably the most popular hi-hat ever made.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "A Zildjian 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, quick chick. Tight and cutting for smaller kits.", "msrp": 319 },
+        { "id": "hh-14-nb", "size": 14, "model": "A Zildjian 14\" New Beat Hi-Hats", "variant": "New Beat", "tone": "The most popular hi-hat ever made. Heavy bottom, medium top. Defined chick, full body, cuts through everything.", "msrp": 389, "flagship": true },
+        { "id": "hh-14-med", "size": 14, "model": "A Zildjian 14\" Medium Hi-Hats", "variant": "Medium", "tone": "Medium top and bottom. More open and washy than New Beat. Balanced, versatile.", "msrp": 369 },
+        { "id": "hh-14-pt", "size": 14, "model": "A Zildjian 14\" Paper Thin Hi-Hats", "variant": "Paper Thin", "tone": "Very thin top. Extremely fast, airy, responsive. Jazz and light playing specialist.", "msrp": 399 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "A Zildjian 20\" Medium Ride", "variant": "Medium", "tone": "Warm, defined stick attack. Full bell. Moderate wash. The studio workhorse.", "msrp": 369, "flagship": true },
+        { "id": "ride-21-rock", "size": 21, "model": "A Zildjian 21\" Rock Ride", "variant": "Rock", "tone": "Heavier, louder. Bright, cutting stick sound with a loud, projecting bell.", "msrp": 409 },
+        { "id": "ride-22-med", "size": 22, "model": "A Zildjian 22\" Medium Ride", "variant": "Medium", "tone": "Bigger body. Warmer wash, more resonant bell. Classic jazz and rock ride.", "msrp": 449 },
+        { "id": "ride-23", "size": 23, "model": "A Zildjian 23\" Sweet Ride", "variant": "Sweet", "tone": "Large, warm, complex wash. Deep bell. Jazz and orchestral specialist.", "msrp": 549 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "A Zildjian 14\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Fast, bright, cutting. Short decay. Perfect accent crash.", "msrp": 179 },
+        { "id": "crash-16", "size": 16, "model": "A Zildjian 16\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Bright, fast response. Classic crash tone. The most popular size.", "msrp": 199, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "A Zildjian 17\" Medium Thin Crash", "variant": "Medium Thin", "tone": "More body than 16\". Slightly slower response. Versatile.", "msrp": 219 },
+        { "id": "crash-18", "size": 18, "model": "A Zildjian 18\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Full body. Longer sustain. Powerful crash for louder settings.", "msrp": 239 },
+        { "id": "crash-19", "size": 19, "model": "A Zildjian 19\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Big, loud crash. Deep, trashy edge. For high-volume rock.", "msrp": 259 },
+        { "id": "crash-20", "size": 20, "model": "A Zildjian 20\" Medium Thin Crash", "variant": "Medium Thin", "tone": "Large, dark crash. Almost ride-like. Huge wash.", "msrp": 289 }
+      ],
+      "splashes": [
+        { "id": "splash-8",  "size": 8,  "model": "A Zildjian 8\" Splash",  "tone": "Bright, fast, staccato accent. Very short decay.", "msrp": 69 },
+        { "id": "splash-10", "size": 10, "model": "A Zildjian 10\" Splash", "tone": "Quick, cutting splash. A little more body than 8\".", "msrp": 79 },
+        { "id": "splash-12", "size": 12, "model": "A Zildjian 12\" Splash", "tone": "Warmer, slightly longer splash. More musical in the mix.", "msrp": 89 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "A Zildjian 14\" China", "tone": "Small, trashy, quick. Cutting accent.", "msrp": 189 },
+        { "id": "china-18", "size": 18, "model": "A Zildjian 18\" China", "tone": "Classic trash sound. Punchy, cutting, fast. Classic rock china.", "msrp": 289 },
+        { "id": "china-20", "size": 20, "model": "A Zildjian 20\" China", "tone": "Large, powerful, full trash. Heavy hitter china.", "msrp": 349 }
+      ]
+    },
+
+    {
+      "id": "a-custom",
+      "name": "A Custom",
+      "tier": "professional",
+      "target": "Modern rock, pop, fusion — player needing more cut and brightness",
+      "madeIn": "Norwell, MA, USA",
+      "alloy": "B20 Bronze",
+      "manufacturing": "cast",
+      "finish": "Brilliant",
+      "toneProfile": "Brighter, more focused, and faster-responding than standard A Series. The Brilliant finish adds projection and reduces complexity, resulting in a cleaner, more cutting sound across all types. Excels in loud modern settings.",
+      "notes": "The A Custom line was developed in the 1990s for players who found the standard A Series too dark or washy for modern rock and fusion applications. The Brilliant polish removes surface texture, increasing projection and reducing harmonic complexity.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "A Custom 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, tight chick. Fast, articulate. Great for tight grooves.", "msrp": 349 },
+        { "id": "hh-14-med", "size": 14, "model": "A Custom 14\" Hi-Hats", "variant": "Medium", "tone": "Bright, cutting. More focused than A New Beat. Cuts through loud bands.", "msrp": 419, "flagship": true },
+        { "id": "hh-14-hidef", "size": 14, "model": "A Custom 14\" Hi-Def New Beat Hi-Hats", "variant": "Hi-Def New Beat", "tone": "Combination of heavy bottom (New Beat style) and brilliant-finish top. Extremely bright and cutting.", "msrp": 449 }
+      ],
+      "rides": [
+        { "id": "ride-20-ping", "size": 20, "model": "A Custom 20\" Ping Ride", "variant": "Ping", "tone": "Very defined, cutting ping. Fast, consistent stick response. Minimal wash. Modern rock workhorse.", "msrp": 449 },
+        { "id": "ride-21-ping", "size": 21, "model": "A Custom 21\" Ping Ride", "variant": "Ping", "tone": "Bigger version of the 20\" Ping. More body and bell volume.", "msrp": 499, "flagship": true },
+        { "id": "ride-22-med", "size": 22, "model": "A Custom 22\" Medium Ride", "variant": "Medium", "tone": "Brighter than A Series medium ride. Controlled wash, projecting bell.", "msrp": 549 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "A Custom 14\" Fast Crash", "variant": "Fast", "tone": "Extremely fast, bright, cutting accent. Very short decay.", "msrp": 199 },
+        { "id": "crash-16", "size": 16, "model": "A Custom 16\" Fast Crash", "variant": "Fast", "tone": "Bright, cutting, fast response. The benchmark modern rock crash.", "msrp": 229, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "A Custom 17\" Fast Crash", "variant": "Fast", "tone": "More body than 16\". Still very fast and bright.", "msrp": 249 },
+        { "id": "crash-18", "size": 18, "model": "A Custom 18\" Medium Crash", "variant": "Medium", "tone": "Fuller body. Bright, controlled. Versatile crash.", "msrp": 279 },
+        { "id": "crash-19", "size": 19, "model": "A Custom 19\" Medium Crash", "variant": "Medium", "tone": "Big, bright, full crash. Loud and projecting.", "msrp": 299 },
+        { "id": "crash-20", "size": 20, "model": "A Custom 20\" Medium Crash", "variant": "Medium", "tone": "Maximum projection. Almost ride-weight crash.", "msrp": 329 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "A Custom 10\" Splash", "tone": "Quick, bright splash. Clean and precise.", "msrp": 89 },
+        { "id": "splash-12", "size": 12, "model": "A Custom 12\" Splash", "tone": "Slightly warmer and fuller. Musical accent.", "msrp": 99 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "A Custom 14\" China", "tone": "Bright, focused trash. Fast attack, short decay.", "msrp": 209 },
+        { "id": "china-18", "size": 18, "model": "A Custom 18\" China", "tone": "Brilliant finish china. Extra bright and cutting. Modern rock trash.", "msrp": 319 },
+        { "id": "china-20", "size": 20, "model": "A Custom 20\" China", "tone": "Large, loud, brilliant trash. Maximum presence.", "msrp": 389 }
+      ]
+    },
+
+    {
+      "id": "k",
+      "name": "K Zildjian",
+      "tier": "professional",
+      "target": "Jazz, fusion, studio — player needing dark, complex, nuanced sound",
+      "madeIn": "Norwell, MA, USA",
+      "alloy": "B20 Bronze",
+      "manufacturing": "cast",
+      "finish": "Traditional (partially unlathed)",
+      "toneProfile": "Dark, complex, washy, and deeply musical. The unlathed sections of K cymbals leave the rough cast-bronze surface exposed, which introduces more complex overtones and a darker overall character. Lower fundamental, slower attack, richer wash — the opposite of cutting. The K Series is the jazz drummer's palette.",
+      "notes": "The K Series was originally made in Istanbul (Constantinople) by the Zildjian family before the company moved to the USA. The Turkish manufacturing heritage gives K cymbals their distinctive dark character. Tony Williams, Jack DeJohnette, Elvin Jones, Bill Stewart. The K Light Ride is one of the most celebrated jazz cymbals ever made.",
+      "hiHats": [
+        { "id": "hh-13-lt", "size": 13, "model": "K Zildjian 13\" Light Hi-Hats", "variant": "Light", "tone": "Dark, airy, complex. Very washy chick — almost a full sound when closed. Jazz specialist.", "msrp": 399 },
+        { "id": "hh-14-dark", "size": 14, "model": "K Zildjian 14\" Dark Hi-Hats", "variant": "Dark", "tone": "Dark, trashy chick. Complex overtones, fast response. The quintessential jazz hi-hat.", "msrp": 479, "flagship": true },
+        { "id": "hh-14-mt", "size": 14, "model": "K Zildjian 14\" Medium Thin Hi-Hats", "variant": "Medium Thin", "tone": "Dark but with more definition than Dark Hi-Hats. Versatile jazz/studio option.", "msrp": 459 },
+        { "id": "hh-15-lt", "size": 15, "model": "K Zildjian 15\" Light Hi-Hats", "variant": "Light", "tone": "Larger, darker, more open wash. Big sound for louder jazz and orchestral work.", "msrp": 539 }
+      ],
+      "rides": [
+        { "id": "ride-19-lt", "size": 19, "model": "K Zildjian 19\" Light Ride", "variant": "Light", "tone": "Small, fast, crashable ride. High-energy jazz and fusion.", "msrp": 449 },
+        { "id": "ride-20-lt", "size": 20, "model": "K Zildjian 20\" Light Ride", "variant": "Light", "tone": "The legendary K Light Ride. Dark, complex wash, subtle bell. The jazz ride standard.", "msrp": 499, "flagship": true },
+        { "id": "ride-20-vint", "size": 20, "model": "K Zildjian 20\" Vintage Ride", "variant": "Vintage", "tone": "Even darker and older-sounding than the Light. Vintage jazz tone — very complex, almost no ping.", "msrp": 549 },
+        { "id": "ride-21-lt", "size": 21, "model": "K Zildjian 21\" Light Ride", "variant": "Light", "tone": "More body and volume than 20\". Big, dark jazz ride with excellent stick definition.", "msrp": 559 },
+        { "id": "ride-22-lt", "size": 22, "model": "K Zildjian 22\" Light Ride", "variant": "Light", "tone": "Maximum body. Grand, dark wash. Orchestral and big-band specialist.", "msrp": 619 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "K Zildjian 14\" Dark Thin Crash", "variant": "Dark Thin", "tone": "Fast, dark, complex crash. Very trashy. Jazz accent specialist.", "msrp": 219 },
+        { "id": "crash-16", "size": 16, "model": "K Zildjian 16\" Dark Thin Crash", "variant": "Dark Thin", "tone": "Dark, washy crash. More complexity than A. Excellent studio crash.", "msrp": 269, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "K Zildjian 17\" Dark Thin Crash", "variant": "Dark Thin", "tone": "Richer body. Dark and expressive.", "msrp": 299 },
+        { "id": "crash-18", "size": 18, "model": "K Zildjian 18\" Dark Thin Crash", "variant": "Dark Thin", "tone": "Full, dark crash. Long decay. Studio and orchestral use.", "msrp": 329 },
+        { "id": "crash-19", "size": 19, "model": "K Zildjian 19\" Dark Thin Crash", "variant": "Dark Thin", "tone": "Large, dark, powerful. Low fundamental. Big-stage jazz or fusion.", "msrp": 359 },
+        { "id": "crash-20", "size": 20, "model": "K Zildjian 20\" Dark Thin Crash", "variant": "Dark Thin", "tone": "Very large. Almost a second dark ride. Extremely washy.", "msrp": 399 }
+      ],
+      "splashes": [
+        { "id": "splash-8",  "size": 8,  "model": "K Zildjian 8\" Splash",  "tone": "Dark, complex micro-splash. More character than A Splash of same size.", "msrp": 89 },
+        { "id": "splash-10", "size": 10, "model": "K Zildjian 10\" Splash", "tone": "Dark, musical splash. More complexity and sustain than A Series.", "msrp": 99 },
+        { "id": "splash-12", "size": 12, "model": "K Zildjian 12\" Splash", "tone": "Dark, full-bodied splash. Very musical in jazz and studio contexts.", "msrp": 119 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "K Zildjian 14\" China", "tone": "Dark, complex trash. Slow build — more musical than standard china.", "msrp": 219 },
+        { "id": "china-17", "size": 17, "model": "K Zildjian 17\" China", "tone": "Mid-size dark china. Dirty, complex, musical trash.", "msrp": 299 },
+        { "id": "china-19", "size": 19, "model": "K Zildjian 19\" China", "tone": "Large, dark, full china. Deep fundamental, long trashy wash.", "msrp": 369 },
+        { "id": "china-20", "size": 20, "model": "K Zildjian 20\" China", "tone": "Very large, full, dark trash. Low, complex, powerful.", "msrp": 419 }
+      ]
+    },
+
+    {
+      "id": "k-custom",
+      "name": "K Custom",
+      "tier": "professional",
+      "target": "Specialist — dark (Dark line), hybrid tones (Hybrid line), or dry staccato (Special Dry line)",
+      "madeIn": "Norwell, MA, USA",
+      "alloy": "B20 Bronze",
+      "manufacturing": "cast",
+      "finish": "Various (Dark, Brilliant, or Dry depending on variant)",
+      "toneProfile": "Specialist extensions of the K Series philosophy. The Dark line takes the K character further — more overtones, darker fundamental. The Special Dry line features holes and a rough surface for an extremely dry, staccato response. The Hybrid line bridges K darkness and A brightness for modern fusion.",
+      "notes": "The K Custom family was designed in collaboration with professional touring and studio drummers who needed specific sonic qualities not available in the standard K Series. Dave Weckl (Hybrid), Carter Beauford (Special Dry), Steve Jordan.",
+      "hiHats": [
+        { "id": "hh-14-dark", "size": 14, "model": "K Custom 14\" Dark Hi-Hats", "variant": "Dark", "tone": "Darker and more complex than K Dark Hi-Hats. Very washy, expressive chick. Ultimate jazz hi-hat.", "msrp": 529, "flagship": true },
+        { "id": "hh-14-hybrid", "size": 14, "model": "K Custom 14\" Hybrid Hi-Hats", "variant": "Hybrid", "tone": "Brilliant top, unlathed bottom. Combines K darkness with A brightness — cuts more than standard K but more complex than A. Studio favourite.", "msrp": 549 },
+        { "id": "hh-14-dry", "size": 14, "model": "K Custom 14\" Special Dry Hi-Hats", "variant": "Special Dry", "tone": "Holes and rough surface. Extremely dry, short chick. Very quick and focused. No wash at all.", "msrp": 569 },
+        { "id": "hh-15-dark", "size": 15, "model": "K Custom 15\" Dark Hi-Hats", "variant": "Dark", "tone": "Large, dark, complex. Even more open wash. For big-band and orchestral jazz.", "msrp": 589 }
+      ],
+      "rides": [
+        { "id": "ride-20-dark", "size": 20, "model": "K Custom 20\" Dark Ride", "variant": "Dark", "tone": "Very dark, complex wash. Almost no stick definition at normal playing volume. Expressive jazz ride.", "msrp": 529 },
+        { "id": "ride-21-dark", "size": 21, "model": "K Custom 21\" Dark Ride", "variant": "Dark", "tone": "More body than 20\". Deep, dark, complex wash. The studio-dark ride standard.", "msrp": 579, "flagship": true },
+        { "id": "ride-22-dark", "size": 22, "model": "K Custom 22\" Dark Ride", "variant": "Dark", "tone": "Maximum dark body. Very low fundamental, huge complex wash.", "msrp": 639 },
+        { "id": "ride-20-hybrid", "size": 20, "model": "K Custom 20\" Hybrid Ride", "variant": "Hybrid", "tone": "Brilliant surface. Dark body but more defined stick attack. Fusion specialist.", "msrp": 549 },
+        { "id": "ride-21-hybrid", "size": 21, "model": "K Custom 21\" Hybrid Ride", "variant": "Hybrid", "tone": "More body, same hybrid character. Favourite of fusion players.", "msrp": 599 }
+      ],
+      "crashes": [
+        { "id": "crash-14-dark", "size": 14, "model": "K Custom 14\" Dark Crash", "variant": "Dark", "tone": "Very fast, dark, complex. Exceptionally expressive accent cymbal.", "msrp": 239 },
+        { "id": "crash-16-dark", "size": 16, "model": "K Custom 16\" Dark Crash", "variant": "Dark", "tone": "Dark, complex, musical. The definitive dark crash at the classic size.", "msrp": 299, "flagship": true },
+        { "id": "crash-17-dark", "size": 17, "model": "K Custom 17\" Dark Crash", "variant": "Dark", "tone": "More body. Darker fundamental.", "msrp": 329 },
+        { "id": "crash-18-dark", "size": 18, "model": "K Custom 18\" Dark Crash", "variant": "Dark", "tone": "Full, dark, powerful. Long, complex decay.", "msrp": 359 },
+        { "id": "crash-19-dark", "size": 19, "model": "K Custom 19\" Dark Crash", "variant": "Dark", "tone": "Large, dark, trashy. Very expressive.", "msrp": 389 },
+        { "id": "crash-14-dry", "size": 14, "model": "K Custom 14\" Special Dry Crash", "variant": "Special Dry", "tone": "Holes and rough surface. Extremely dry, staccato crash. No sustain — pure attack.", "msrp": 259 },
+        { "id": "crash-16-dry", "size": 16, "model": "K Custom 16\" Special Dry Crash", "variant": "Special Dry", "tone": "Dry, staccato 16\". The clean studio crash with zero wash.", "msrp": 319 },
+        { "id": "crash-18-dry", "size": 18, "model": "K Custom 18\" Special Dry Crash", "variant": "Special Dry", "tone": "Larger dry crash. More volume, same short decay.", "msrp": 369 },
+        { "id": "crash-16-hybrid", "size": 16, "model": "K Custom 16\" Hybrid Crash", "variant": "Hybrid", "tone": "Brilliant surface. Dark body, slightly more projection. Fusion crash.", "msrp": 309 },
+        { "id": "crash-18-hybrid", "size": 18, "model": "K Custom 18\" Hybrid Crash", "variant": "Hybrid", "tone": "Full, hybrid crash. More cutting than standard K Custom Dark.", "msrp": 359 }
+      ],
+      "splashes": [
+        { "id": "splash-10-dark", "size": 10, "model": "K Custom 10\" Dark Splash", "variant": "Dark", "tone": "Dark, musical splash. Very expressive.", "msrp": 119 },
+        { "id": "splash-12-dark", "size": 12, "model": "K Custom 12\" Dark Splash", "variant": "Dark", "tone": "Full, dark splash. Rich and complex.", "msrp": 139 }
+      ],
+      "chinas": [
+        { "id": "china-18-dark", "size": 18, "model": "K Custom 18\" Dark China", "variant": "Dark", "tone": "Dark, complex, musical trash. More musical than standard china.", "msrp": 329 },
+        { "id": "china-20-dark", "size": 20, "model": "K Custom 20\" Dark China", "variant": "Dark", "tone": "Large, dark, powerful. Very expressive trash.", "msrp": 389 }
+      ]
+    },
+
+    {
+      "id": "s-family",
+      "name": "S Family",
+      "tier": "intermediate",
+      "target": "Intermediate / working drummer — great tone at accessible price",
+      "madeIn": "USA",
+      "alloy": "B8 Bronze",
+      "manufacturing": "sheet",
+      "finish": "Traditional",
+      "toneProfile": "Bright, cutting, and focused. B8 sheet bronze produces a consistent, reliable sound across the series — less complex than B20 but still musical and highly giggable. Designed for players who want a Zildjian on their kit without the premium A or K price.",
+      "notes": "Formerly the 'A' line at the entry level before the S Family brand was established. B8 cymbals are used widely in educational settings, regional touring, and by intermediate players who want consistent, high-quality sound.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "S Family 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, quick, cutting. Compact response for smaller setups.", "msrp": 199 },
+        { "id": "hh-14", "size": 14, "model": "S Family 14\" Hi-Hats", "variant": "Standard", "tone": "Bright, full-body, cutting chick. Reliable all-purpose hi-hat at an accessible price.", "msrp": 229, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "S Family 20\" Medium Ride", "variant": "Medium", "tone": "Bright, consistent ride. Defined stick, controlled wash. B8 directness.", "msrp": 229 },
+        { "id": "ride-22", "size": 22, "model": "S Family 22\" Medium Ride", "variant": "Medium", "tone": "Bigger body. More volume. All-purpose larger ride.", "msrp": 269 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "S Family 14\" Crash", "variant": "Standard", "tone": "Fast, bright accent crash. Short decay.", "msrp": 109 },
+        { "id": "crash-16", "size": 16, "model": "S Family 16\" Crash", "variant": "Standard", "tone": "Bright, cutting, reliable crash. The most versatile S Family crash.", "msrp": 129, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "S Family 17\" Crash", "variant": "Standard", "tone": "More body, same bright character.", "msrp": 139 },
+        { "id": "crash-18", "size": 18, "model": "S Family 18\" Crash", "variant": "Standard", "tone": "Full crash. Loud, bright, cutting.", "msrp": 159 },
+        { "id": "crash-19", "size": 19, "model": "S Family 19\" Crash", "variant": "Standard", "tone": "Large, bright crash. For louder environments.", "msrp": 179 },
+        { "id": "crash-20", "size": 20, "model": "S Family 20\" Crash", "variant": "Standard", "tone": "Very large, loud, bright crash.", "msrp": 199 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "S Family 10\" Splash", "tone": "Bright, fast, consistent splash.", "msrp": 59 },
+        { "id": "splash-12", "size": 12, "model": "S Family 12\" Splash", "tone": "Slightly more body. Reliable accent.", "msrp": 69 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "S Family 18\" China", "tone": "Bright, cutting trash. Consistent B8 trash character.", "msrp": 189 }
+      ]
+    },
+
+    {
+      "id": "z-custom",
+      "name": "Z Custom",
+      "tier": "professional",
+      "target": "Heavy metal, hard rock — extreme volume, maximum aggression",
+      "madeIn": "Norwell, MA, USA",
+      "alloy": "B20 Bronze",
+      "manufacturing": "cast",
+      "finish": "Brilliant",
+      "toneProfile": "Loud, aggressive, and cutting. The Z Custom line was designed specifically for hard-hitting heavy metal and hard rock players who need maximum volume and projection. Thick, heavy bronze with a brilliant finish maximises surface projection. The loudest cast B20 cymbals Zildjian makes.",
+      "notes": "Developed in partnership with heavy metal drummers. Dave Lombardo (Slayer) and Lars Ulrich (Metallica) were key collaborators. The Z Custom ride is one of the heaviest production rides available from any manufacturer.",
+      "hiHats": [
+        { "id": "hh-14", "size": 14, "model": "Z Custom 14\" Hi-Hats", "variant": "Standard", "tone": "Heavy, loud, aggressive chick. Maximum cut in a loud mix.", "msrp": 399, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Z Custom 20\" Ride", "variant": "Standard", "tone": "Heavy, loud, aggressive. Strong stick attack, loud bell. For heavy metal and hard rock.", "msrp": 449 },
+        { "id": "ride-21", "size": 21, "model": "Z Custom 21\" Ride", "variant": "Standard", "tone": "The definitive metal ride. Loud, cutting, defined. Used by Lars Ulrich.", "msrp": 499, "flagship": true },
+        { "id": "ride-22", "size": 22, "model": "Z Custom 22\" Ride", "variant": "Standard", "tone": "Maximum size, maximum aggression. Thunderous bell.", "msrp": 549 }
+      ],
+      "crashes": [
+        { "id": "crash-16", "size": 16, "model": "Z Custom 16\" Crash", "variant": "Standard", "tone": "Loud, cutting crash. Very bright, very aggressive.", "msrp": 239 },
+        { "id": "crash-18", "size": 18, "model": "Z Custom 18\" Crash", "variant": "Standard", "tone": "The workhorse Z crash. Loud, cutting, with a powerful wash.", "msrp": 279, "flagship": true },
+        { "id": "crash-19", "size": 19, "model": "Z Custom 19\" Crash", "variant": "Standard", "tone": "Larger, louder. For high-volume stages.", "msrp": 299 },
+        { "id": "crash-20", "size": 20, "model": "Z Custom 20\" Crash", "variant": "Standard", "tone": "Maximum crash. Huge, aggressive, powerful.", "msrp": 329 }
+      ],
+      "splashes": [],
+      "chinas": [
+        { "id": "china-20", "size": 20, "model": "Z Custom 20\" China", "tone": "Loud, aggressive trash. Maximum china projection. For very loud settings.", "msrp": 399 }
+      ]
+    }
+
+  ],
+
+  "finishTypes": {
+    "traditional": {
+      "name": "Traditional",
+      "description": "The natural cast bronze surface with light lathing. The rough texture left by casting and partial lathing creates a warm, complex sound with subtle darkness in the overtones.",
+      "roughness": 0.5,
+      "metalness": 0.7
+    },
+    "brilliant": {
+      "name": "Brilliant",
+      "description": "A high-polish mirror finish applied after lathing. The smooth surface maximises projection and reduces harmonic complexity — producing a brighter, more cutting, and more 'modern' sound compared to Traditional.",
+      "roughness": 0.05,
+      "metalness": 0.95
+    },
+    "unlathed": {
+      "name": "Unlathed (Partial)",
+      "description": "K Series cymbals leave sections of the surface unlathed — the rough cast surface exposed. This adds dark overtones, reduces sustain in those areas, and creates the complex, dry character of the K sound.",
+      "roughness": 0.8,
+      "metalness": 0.6
+    },
+    "dry": {
+      "name": "Special Dry",
+      "description": "Used on K Custom Special Dry models. The surface is left rough and holes are drilled through the cymbal body — dramatically reducing sustain and creating the driest, most staccato sound in the Zildjian range.",
+      "roughness": 0.9,
+      "metalness": 0.55
+    }
+  },
+
+  "keyTechnologies": {
+    "secretAlloy": {
+      "name": "Secret Alloy Formula",
+      "description": "Passed down from Avedis Zildjian (1623) through 15 generations. The exact proportions of the B20 alloy — particularly the trace silver addition — remain the most closely guarded trade secret in the music industry. The formula produces a consistency of tone across the entire Zildjian range that competitor alloys cannot fully replicate."
+    },
+    "handHammering": {
+      "name": "Hand Hammering",
+      "description": "High-end Zildjian cymbals are hammer-finished by hand, creating irregular bell and surface patterns that vary slightly from cymbal to cymbal. The uneven hammer marks affect how the bronze vibrates, introducing more harmonic complexity and preventing any two cymbals from being identical. This is intentional — the variation is a sonic feature, not a defect."
+    },
+    "lathing": {
+      "name": "Lathe Grooving",
+      "description": "After hammering, cymbals are mounted on a lathe and grooves are cut into the surface. The depth, width, and pattern of these grooves directly affect the cymbal's tonal character — affecting sustain, brightness, and overtone complexity. K Series cymbals deliberately leave sections unlathed for a darker, dirtier sound."
+    }
+  }
+}

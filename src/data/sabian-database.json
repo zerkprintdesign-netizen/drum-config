@@ -1,0 +1,358 @@
+{
+  "_meta": {
+    "brand": "Sabian",
+    "founded": 1981,
+    "hq": "Meductic, New Brunswick, Canada",
+    "website": "https://sabian.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in 1981 when the Zildjian family split — Robert Zildjian took the Canadian facility and founded Sabian (named from his children SAra, BIlly, ANdy). Built around the same B20 hand-hammered heritage. Famous for the HH and AA series, hand-hammered manufacturing, and close artist relationships including Neil Peart, Dave Weckl, and Chad Smith."
+  },
+
+  "alloyTechnology": {
+    "B20": {
+      "name": "B20 Bronze (80% Copper, 20% Tin)",
+      "description": "Sabian's core alloy for professional lines. Cast B20 produces a warm, complex, overtone-rich sound with a slower attack and longer sustain than B8. The higher tin content creates a harder, more resonant metal. Sabian melts and casts their own B20 in Meductic, Canada, giving them full control over alloy consistency across the entire professional range.",
+      "composition": { "copper": 80, "tin": 20 },
+      "character": "Warm, complex, rich. Full sustain. Broad harmonic range.",
+      "usedOn": "Artisan, HH, HHX, AA, AAX, Xs20"
+    },
+    "B8": {
+      "name": "B8 Bronze (92% Copper, 8% Tin)",
+      "description": "Used on entry and intermediate lines. B8 is rolled into sheets, producing a brighter, more uniform sound than cast B20. Less overtone complexity but more consistent and affordable to manufacture. Common in educational and beginner contexts.",
+      "composition": { "copper": 92, "tin": 8 },
+      "character": "Bright, cutting, consistent. Shorter sustain.",
+      "usedOn": "B8X"
+    }
+  },
+
+  "manufacturingProcesses": {
+    "handHammered": {
+      "name": "Hand Hammered (HH)",
+      "description": "Sabian's signature process and the origin of the HH name. After casting, each cymbal blank is hand-hammered by a craftsperson — thousands of individual hammer blows applied to the surface. The uneven, irregular hammer patterns introduce unique variations in metal density across the cymbal, creating complex, non-repeating overtone patterns. No two hand-hammered cymbals are identical. This process defines the Artisan, HH, and HHX lines."
+    },
+    "machineHammered": {
+      "name": "Machine Hammered",
+      "description": "AA and AAX cymbals are cast and machine-hammered, producing a more consistent and uniform hammer pattern across the surface. Machine hammering is faster and more reproducible than hand hammering, resulting in lower cost and more predictable tonal characteristics — valuable for series consistency."
+    },
+    "sheet": {
+      "name": "Sheet Bronze",
+      "description": "B8X cymbals are made from sheet B8 bronze. The alloy is rolled flat under pressure, stamped into shape, and then hammered and lathed. Consistent and economical. Used exclusively on entry-level lines."
+    }
+  },
+
+  "cymbalLines": [
+
+    {
+      "id": "artisan",
+      "name": "Artisan",
+      "tier": "flagship",
+      "target": "Elite professional — jazz, studio, acoustic, and orchestral",
+      "madeIn": "Meductic, New Brunswick, Canada",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "The most refined, complex, and musical cymbals Sabian makes. Small-batch hand-hammered production. Extremely nuanced overtones — dark, warm, and deeply complex without being muddy. Each cymbal is a unique instrument. Built for players who perform in dynamic, acoustic, or studio settings where every detail of the cymbal's voice matters.",
+      "notes": "Sabian's top-tier production series, made in extremely limited numbers. Used by elite jazz and orchestral performers worldwide. The Artisan line exists at the intersection of instrument-making and craft. No two cymbals sound exactly alike.",
+      "hiHats": [
+        { "id": "hh-14", "size": 14, "model": "Artisan 14\" Hi-Hats", "variant": "Standard", "tone": "Exceptionally refined chick. Dark, warm, complex — extremely musical response. For acoustic and studio jazz.", "msrp": 649, "flagship": true },
+        { "id": "hh-15", "size": 15, "model": "Artisan 15\" Hi-Hats", "variant": "Standard", "tone": "Larger, fuller, richer wash. For big-band, orchestral, and loud acoustic settings.", "msrp": 749 }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Artisan 20\" Ride", "variant": "Standard", "tone": "Subtle, dark, nuanced stick response. Complex wash, refined bell. Every note sings.", "msrp": 649 },
+        { "id": "ride-21", "size": 21, "model": "Artisan 21\" Ride", "variant": "Standard", "tone": "The benchmark Artisan ride. Broad, dark, complex. Musical in every register.", "msrp": 699, "flagship": true },
+        { "id": "ride-22", "size": 22, "model": "Artisan 22\" Ride", "variant": "Standard", "tone": "Maximum body. Grand, orchestral wash and bell. For large ensembles.", "msrp": 779 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Artisan 14\" Crash", "variant": "Standard", "tone": "Fast, nuanced, dark. Expressive accent for quiet to medium-volume playing.", "msrp": 329 },
+        { "id": "crash-16", "size": 16, "model": "Artisan 16\" Crash", "variant": "Standard", "tone": "Dark, warm, complex crash. Musical and expressive.", "msrp": 389, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "Artisan 17\" Crash", "variant": "Standard", "tone": "More body. Rich, complex decay.", "msrp": 429 },
+        { "id": "crash-18", "size": 18, "model": "Artisan 18\" Crash", "variant": "Standard", "tone": "Full, dark, powerful — but still nuanced.", "msrp": 469 },
+        { "id": "crash-19", "size": 19, "model": "Artisan 19\" Crash", "variant": "Standard", "tone": "Large, dark crash. Deep fundamental, long complex wash.", "msrp": 519 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Artisan 10\" Splash", "tone": "Dark, complex micro-splash. Extremely musical.", "msrp": 199 },
+        { "id": "splash-12", "size": 12, "model": "Artisan 12\" Splash", "tone": "Fuller, dark splash. Rich and expressive.", "msrp": 229 }
+      ],
+      "chinas": []
+    },
+
+    {
+      "id": "hh",
+      "name": "HH (Hand Hammered)",
+      "tier": "professional",
+      "target": "Professional jazz, studio, and all-around — player needing dark complexity with definition",
+      "madeIn": "Meductic, New Brunswick, Canada",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Dark, warm, and complex with more definition than the Artisan line. The HH series is Sabian's original cast line — foundational to their reputation. Warm fundamental, rich overtones, and excellent dynamic sensitivity. The Raw Bell variants add an unlathed bell for extra complexity and vintage character.",
+      "notes": "The HH line is what Sabian built its name on after the 1981 split from Zildjian. Neil Peart's association with HH cymbals throughout the 1980s–90s defined the line's profile in progressive rock and jazz-fusion. The HH Medium Hi-Hat is one of the most popular jazz hi-hats in the world.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "HH 13\" Medium Hi-Hats", "variant": "Medium", "tone": "Tight, dark, warm chick. Quick and musical. Compact jazz response.", "msrp": 399 },
+        { "id": "hh-14-med", "size": 14, "model": "HH 14\" Medium Hi-Hats", "variant": "Medium", "tone": "Dark, warm, balanced chick. The HH standard — excellent jazz and studio hi-hat. Complex but defined.", "msrp": 449, "flagship": true },
+        { "id": "hh-14-rbd", "size": 14, "model": "HH 14\" Raw Bell Dry Hi-Hats", "variant": "Raw Bell Dry", "tone": "Dry, short, staccato chick. Unlathed sections add extra grit. Very focused.", "msrp": 479 },
+        { "id": "hh-15", "size": 15, "model": "HH 15\" Medium Hi-Hats", "variant": "Medium", "tone": "Fuller, richer wash. More open chick. Loud acoustic and big-band use.", "msrp": 529 }
+      ],
+      "rides": [
+        { "id": "ride-20-med", "size": 20, "model": "HH 20\" Medium Ride", "variant": "Medium", "tone": "Warm, complex wash. Defined stick, musical bell. Classic jazz and studio ride.", "msrp": 449, "flagship": true },
+        { "id": "ride-21-rbd", "size": 21, "model": "HH 21\" Raw Bell Dry Ride", "variant": "Raw Bell Dry", "tone": "Dry, focused stick attack. Unlathed Raw Bell — extra complexity and vintage character in the bell tone.", "msrp": 529 },
+        { "id": "ride-22-med", "size": 22, "model": "HH 22\" Medium Ride", "variant": "Medium", "tone": "Large, warm, full ride. More body and wash than 20\". Big-band standard.", "msrp": 549 },
+        { "id": "ride-22-duo", "size": 22, "model": "HH 22\" Duo Ride", "variant": "Duo", "tone": "Two-piece design — top lathed, bottom unlathed. Combines defined stick response with complex, dark undertones.", "msrp": 599 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "HH 14\" Thin Crash", "variant": "Thin", "tone": "Fast, dark, complex accent. Short decay. Expressive for jazz.", "msrp": 219 },
+        { "id": "crash-16", "size": 16, "model": "HH 16\" Medium Crash", "variant": "Medium", "tone": "Dark, warm crash with good body. The essential HH crash size.", "msrp": 249, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "HH 17\" Medium Crash", "variant": "Medium", "tone": "More body, same warm HH character.", "msrp": 279 },
+        { "id": "crash-18", "size": 18, "model": "HH 18\" Medium Crash", "variant": "Medium", "tone": "Full, dark, powerful. Long complex decay.", "msrp": 309 },
+        { "id": "crash-19", "size": 19, "model": "HH 19\" Medium Crash", "variant": "Medium", "tone": "Large, expressive crash. Very dark and musical.", "msrp": 349 },
+        { "id": "crash-20", "size": 20, "model": "HH 20\" Thin Crash", "variant": "Thin", "tone": "Very large, open crash — crashable ride territory. Dark, complex wash.", "msrp": 389 }
+      ],
+      "splashes": [
+        { "id": "splash-7",  "size": 7,  "model": "HH 7\" Splash",  "tone": "Tiny, staccato, dark. Very fast micro-accent.", "msrp": 89 },
+        { "id": "splash-8",  "size": 8,  "model": "HH 8\" Splash",  "tone": "Dark, musical, fast. More character than AA Splash of same size.", "msrp": 99 },
+        { "id": "splash-10", "size": 10, "model": "HH 10\" Splash", "tone": "Dark, warm splash with good sustain.", "msrp": 119 },
+        { "id": "splash-12", "size": 12, "model": "HH 12\" Splash", "tone": "Full, dark splash. Very musical for jazz accents.", "msrp": 139 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "HH 14\" China", "tone": "Dark, complex, musical trash. More nuanced than AA China.", "msrp": 219 },
+        { "id": "china-18", "size": 18, "model": "HH 18\" China", "tone": "Full, dark china. Long, complex trashy wash.", "msrp": 319 },
+        { "id": "china-20", "size": 20, "model": "HH 20\" China", "tone": "Large, dark, powerful. Very expressive trash character.", "msrp": 389 }
+      ]
+    },
+
+    {
+      "id": "hhx",
+      "name": "HHX",
+      "tier": "professional",
+      "target": "Modern jazz, fusion, and progressive — player needing HH complexity with more brightness or variety",
+      "madeIn": "Meductic, New Brunswick, Canada",
+      "alloy": "B20 Bronze",
+      "manufacturing": "hand-hammered",
+      "finish": "Various (Brilliant, Traditional — variant dependent)",
+      "toneProfile": "HHX extends the HH hand-hammered platform with specialist variants. The Complex line uses extra-wide lathing for more overtone complexity. The Evolution line adds a Brilliant finish for added brightness and projection. The Legacy line is dark and unlathed — for jazz players who want maximum complexity.",
+      "notes": "HHX was developed in close collaboration with studio and touring artists. The HHX Evolution line became a benchmark modern cymbal set. The HHX Complex series is a more specialist option for players who want the most overtone-rich sound possible within a giggable context. Dave Weckl and Jojo Mayer have used HHX extensively.",
+      "hiHats": [
+        { "id": "hh-13-evo", "size": 13, "model": "HHX 13\" Evolution Hi-Hats", "variant": "Evolution", "tone": "Bright, cutting, complex. Brilliant finish. Fast response — modern fusion and pop.", "msrp": 429 },
+        { "id": "hh-14-cmplx", "size": 14, "model": "HHX 14\" Complex Hi-Hats", "variant": "Complex", "tone": "Extra-wide lathing. The most overtone-rich hi-hat in the Sabian range. Dark and complex — for players who want maximum sonic character.", "msrp": 499 },
+        { "id": "hh-14-evo", "size": 14, "model": "HHX 14\" Evolution Hi-Hats", "variant": "Evolution", "tone": "Bright, brilliant-finish hand-hammered hi-hat. Cuts through modern mixes with more warmth than AAX.", "msrp": 479, "flagship": true },
+        { "id": "hh-14-legacy", "size": 14, "model": "HHX 14\" Legacy Hi-Hats", "variant": "Legacy", "tone": "Dark, unlathed, very complex. Traditional finish with extra complexity — close to Artisan territory.", "msrp": 529 }
+      ],
+      "rides": [
+        { "id": "ride-20-evo", "size": 20, "model": "HHX 20\" Evolution Ride", "variant": "Evolution", "tone": "Brilliant, bright, complex. Very musical stick response with controlled but complex wash. Modern fusion benchmark.", "msrp": 519, "flagship": true },
+        { "id": "ride-21-cmplx", "size": 21, "model": "HHX 21\" Complex Ride", "variant": "Complex", "tone": "Extra-wide lathing. Maximum overtone complexity — musical and expressive. Requires touch control.", "msrp": 599 },
+        { "id": "ride-22-evo", "size": 22, "model": "HHX 22\" Evolution Ride", "variant": "Evolution", "tone": "Larger brilliant ride. More body and wash with the Evolution brightness.", "msrp": 569 },
+        { "id": "ride-21-legacy", "size": 21, "model": "HHX 21\" Legacy Ride", "variant": "Legacy", "tone": "Very dark, unlathed ride. Complex, washy, vintage-inspired. Jazz specialist.", "msrp": 579 }
+      ],
+      "crashes": [
+        { "id": "crash-16-cmplx", "size": 16, "model": "HHX 16\" Complex Crash", "variant": "Complex", "tone": "Very complex, overtone-rich crash. Dark but expressive.", "msrp": 299 },
+        { "id": "crash-17-cmplx", "size": 17, "model": "HHX 17\" Complex Crash", "variant": "Complex", "tone": "More body, same complex character.", "msrp": 329 },
+        { "id": "crash-16-evo", "size": 16, "model": "HHX 16\" Evolution Crash", "variant": "Evolution", "tone": "Bright, brilliant, complex. Fast response with more warmth than AAX.", "msrp": 309, "flagship": true },
+        { "id": "crash-17-evo", "size": 17, "model": "HHX 17\" Evolution Crash", "variant": "Evolution", "tone": "More body. Bright and complex.", "msrp": 339 },
+        { "id": "crash-18-evo", "size": 18, "model": "HHX 18\" Evolution Crash", "variant": "Evolution", "tone": "Full, bright, complex crash. Loud and expressive.", "msrp": 369 },
+        { "id": "crash-19-evo", "size": 19, "model": "HHX 19\" Evolution Crash", "variant": "Evolution", "tone": "Large, brilliant crash. Maximum Evolution presence.", "msrp": 399 },
+        { "id": "crash-18-stage", "size": 18, "model": "HHX 18\" Stage Crash", "variant": "Stage", "tone": "Loud, cutting, complex. Traditional finish but maximum projection for live stages.", "msrp": 359 }
+      ],
+      "splashes": [
+        { "id": "splash-10-evo", "size": 10, "model": "HHX 10\" Evolution Splash", "variant": "Evolution", "tone": "Bright, fast, complex splash. Brilliant finish.", "msrp": 129 },
+        { "id": "splash-12-evo", "size": 12, "model": "HHX 12\" Evolution Splash", "variant": "Evolution", "tone": "Fuller Evolution splash. More body.", "msrp": 149 }
+      ],
+      "chinas": [
+        { "id": "china-17-evo", "size": 17, "model": "HHX 17\" Evolution China", "variant": "Evolution", "tone": "Bright, complex, brilliant trash. Fast, cutting, with harmonic complexity.", "msrp": 339 },
+        { "id": "china-18-evo", "size": 18, "model": "HHX 18\" Evolution China", "variant": "Evolution", "tone": "Fuller Evolution china. Loud, complex trash.", "msrp": 369 },
+        { "id": "china-20-evo", "size": 20, "model": "HHX 20\" Evolution China", "variant": "Evolution", "tone": "Large, brilliant, complex trash. Maximum Evolution presence.", "msrp": 429 }
+      ]
+    },
+
+    {
+      "id": "aa",
+      "name": "AA",
+      "tier": "professional",
+      "target": "All-around professional — rock, pop, R&B, country, worship",
+      "madeIn": "Meductic, New Brunswick, Canada",
+      "alloy": "B20 Bronze",
+      "manufacturing": "machine-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Sabian's versatile all-purpose professional line. Machine hammering produces a consistent, reliable sound across the series — warm and musical with good definition. Slightly brighter than HH but less complex. Excellent value-to-quality ratio. The AA is the workhorse of the Sabian range — used on stages and in studios worldwide.",
+      "notes": "AA stands for 'All Around'. It's Sabian's volume line — the most widely distributed professional cymbal in their catalogue. The AA Rock Hi-Hat is one of the most popular rock hi-hats on the market. Neil Peart used AA cymbals alongside HH throughout his career.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "AA 13\" Medium Hi-Hats", "variant": "Medium", "tone": "Compact, warm, focused. Quick chick with good definition.", "msrp": 309 },
+        { "id": "hh-14-med", "size": 14, "model": "AA 14\" Medium Hi-Hats", "variant": "Medium", "tone": "Warm, balanced, reliable. The AA all-purpose hi-hat. Cuts without being harsh.", "msrp": 349, "flagship": true },
+        { "id": "hh-14-rock", "size": 14, "model": "AA 14\" Rock Hi-Hats", "variant": "Rock", "tone": "Heavier, louder, more cutting. Punchy chick with extra power for loud rock.", "msrp": 369 },
+        { "id": "hh-14-vhvy", "size": 14, "model": "AA 14\" Very Heavy Hi-Hats", "variant": "Very Heavy", "tone": "Very heavy top and bottom. Extremely loud, powerful chick. For high-volume stages.", "msrp": 389 }
+      ],
+      "rides": [
+        { "id": "ride-20-med", "size": 20, "model": "AA 20\" Medium Ride", "variant": "Medium", "tone": "Warm, consistent, versatile ride. Defined stick, full bell, moderate wash. The standard pro ride.", "msrp": 349, "flagship": true },
+        { "id": "ride-20-rock", "size": 20, "model": "AA 20\" Rock Ride", "variant": "Rock", "tone": "Heavier, louder. Very defined stick, loud bell. For rock and higher-volume settings.", "msrp": 369 },
+        { "id": "ride-21-rock", "size": 21, "model": "AA 21\" Rock Ride", "variant": "Rock", "tone": "Bigger version of the Rock Ride. Maximum presence.", "msrp": 399 },
+        { "id": "ride-22-med", "size": 22, "model": "AA 22\" Medium Ride", "variant": "Medium", "tone": "Large, warm ride. More body and wash. Jazz and big-band use.", "msrp": 429 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "AA 14\" Medium Crash", "variant": "Medium", "tone": "Fast, warm crash. Short decay. Ideal accent crash.", "msrp": 179 },
+        { "id": "crash-16", "size": 16, "model": "AA 16\" Medium Crash", "variant": "Medium", "tone": "Warm, versatile, reliable. The benchmark AA crash. Works in any genre.", "msrp": 199, "flagship": true },
+        { "id": "crash-17", "size": 17, "model": "AA 17\" Medium Crash", "variant": "Medium", "tone": "More body. Same warm AA character.", "msrp": 219 },
+        { "id": "crash-18", "size": 18, "model": "AA 18\" Medium Crash", "variant": "Medium", "tone": "Full crash. Warm, powerful, with longer sustain.", "msrp": 249 },
+        { "id": "crash-19", "size": 19, "model": "AA 19\" Medium Crash", "variant": "Medium", "tone": "Large, loud crash. Deep fundamental, long wash.", "msrp": 279 },
+        { "id": "crash-20", "size": 20, "model": "AA 20\" Medium Crash", "variant": "Medium", "tone": "Very large crash. Almost ride weight. Huge, musical wash.", "msrp": 309 }
+      ],
+      "splashes": [
+        { "id": "splash-8",  "size": 8,  "model": "AA 8\" Splash",  "tone": "Bright, fast, staccato accent. Short decay.", "msrp": 79 },
+        { "id": "splash-10", "size": 10, "model": "AA 10\" Splash", "tone": "Warm, quick splash. Musical and reliable.", "msrp": 89 },
+        { "id": "splash-12", "size": 12, "model": "AA 12\" Splash", "tone": "Full splash. More body. Musical accent.", "msrp": 99 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "AA 14\" China", "tone": "Warm, cutting trash. Fast, consistent china.", "msrp": 189 },
+        { "id": "china-18", "size": 18, "model": "AA 18\" China", "tone": "Full, warm china. Punchy, cutting, reliable trash.", "msrp": 269 },
+        { "id": "china-20", "size": 20, "model": "AA 20\" China", "tone": "Large, loud china. Powerful, warm, cutting.", "msrp": 329 }
+      ]
+    },
+
+    {
+      "id": "aax",
+      "name": "AAX",
+      "tier": "professional",
+      "target": "Modern rock, pop, metal — player needing bright, cutting, aggressive sound",
+      "madeIn": "Meductic, New Brunswick, Canada",
+      "alloy": "B20 Bronze",
+      "manufacturing": "machine-hammered",
+      "finish": "Brilliant",
+      "toneProfile": "AA character with a Brilliant polish for extra brightness, projection, and cut. Loud, modern, and aggressive — designed for players who need maximum presence in loud mixes. The X-Plosion variants use extra-wide lathing for an even louder, more explosive attack. Standard for modern rock, metal, pop, and country stages.",
+      "notes": "AAX became Sabian's primary rock cymbal line in the 2000s–2010s. The X-Plosion Crash is one of the most widely used live rock crashes on the market. Chad Smith used AAX extensively throughout his career. The Stage Hi-Hat is a popular choice for touring rock and pop drummers.",
+      "hiHats": [
+        { "id": "hh-13-stage", "size": 13, "model": "AAX 13\" Stage Hi-Hats", "variant": "Stage", "tone": "Bright, cutting, fast. Brilliant finish. Compact rock hi-hat.", "msrp": 339 },
+        { "id": "hh-14-stage", "size": 14, "model": "AAX 14\" Stage Hi-Hats", "variant": "Stage", "tone": "Bright, cutting, powerful chick. The benchmark AAX hi-hat for rock and pop.", "msrp": 399, "flagship": true },
+        { "id": "hh-14-xplosion", "size": 14, "model": "AAX 14\" X-Plosion Hi-Hats", "variant": "X-Plosion", "tone": "Extra-wide lathing. Louder, more aggressive, more explosive. Maximum rock presence.", "msrp": 419 },
+        { "id": "hh-14-v", "size": 14, "model": "AAX 14\" V-Hi Hi-Hats", "variant": "V-Hi", "tone": "Shaped for cleaner closed sound. Consistent chick at any angle.", "msrp": 409 }
+      ],
+      "rides": [
+        { "id": "ride-20-stage", "size": 20, "model": "AAX 20\" Stage Ride", "variant": "Stage", "tone": "Bright, cutting, defined. Brilliant finish. The standard AAX rock ride.", "msrp": 399 },
+        { "id": "ride-21-stage", "size": 21, "model": "AAX 21\" Stage Ride", "variant": "Stage", "tone": "More body. Loud and cutting.", "msrp": 449, "flagship": true },
+        { "id": "ride-22-stage", "size": 22, "model": "AAX 22\" Stage Ride", "variant": "Stage", "tone": "Maximum AAX body. Loud, bright, projecting.", "msrp": 499 },
+        { "id": "ride-20-metal", "size": 20, "model": "AAX 20\" Metal Ride", "variant": "Metal", "tone": "Heavy, very loud. Extreme cutting power. Designed specifically for metal.", "msrp": 429 }
+      ],
+      "crashes": [
+        { "id": "crash-14-stage", "size": 14, "model": "AAX 14\" Stage Crash", "variant": "Stage", "tone": "Fast, bright, cutting accent. Short decay.", "msrp": 199 },
+        { "id": "crash-16-stage", "size": 16, "model": "AAX 16\" Stage Crash", "variant": "Stage", "tone": "Bright, cutting, reliable. The standard AAX rock crash.", "msrp": 229, "flagship": true },
+        { "id": "crash-17-stage", "size": 17, "model": "AAX 17\" Stage Crash", "variant": "Stage", "tone": "More body. Same bright AAX character.", "msrp": 249 },
+        { "id": "crash-18-stage", "size": 18, "model": "AAX 18\" Stage Crash", "variant": "Stage", "tone": "Full, loud, brilliant crash.", "msrp": 279 },
+        { "id": "crash-19-stage", "size": 19, "model": "AAX 19\" Stage Crash", "variant": "Stage", "tone": "Large, loud, powerful stage crash.", "msrp": 299 },
+        { "id": "crash-16-xplosion", "size": 16, "model": "AAX 16\" X-Plosion Crash", "variant": "X-Plosion", "tone": "Extra-wide lathing. More aggressive, more explosive attack. Louder than Stage at same size.", "msrp": 249 },
+        { "id": "crash-17-xplosion", "size": 17, "model": "AAX 17\" X-Plosion Crash", "variant": "X-Plosion", "tone": "Explosive, cutting, aggressive. High-energy rock crash.", "msrp": 269 },
+        { "id": "crash-18-xplosion", "size": 18, "model": "AAX 18\" X-Plosion Crash", "variant": "X-Plosion", "tone": "Full-body explosive crash. Extremely loud.", "msrp": 299 },
+        { "id": "crash-19-xplosion", "size": 19, "model": "AAX 19\" X-Plosion Crash", "variant": "X-Plosion", "tone": "Maximum X-Plosion energy. Huge, aggressive crash.", "msrp": 329 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "AAX 10\" Splash", "tone": "Bright, fast, cutting splash. Brilliant finish.", "msrp": 89 },
+        { "id": "splash-12", "size": 12, "model": "AAX 12\" Splash", "tone": "Fuller, bright splash. Quick attack.", "msrp": 99 }
+      ],
+      "chinas": [
+        { "id": "china-14", "size": 14, "model": "AAX 14\" China", "tone": "Bright, cutting, fast trash. Brilliant finish china.", "msrp": 209 },
+        { "id": "china-17", "size": 17, "model": "AAX 17\" Stage China", "variant": "Stage", "tone": "Loud, cutting trash. Standard stage china.", "msrp": 289 },
+        { "id": "china-19", "size": 19, "model": "AAX 19\" Stage China", "variant": "Stage", "tone": "Large, powerful, cutting trash. For big stages.", "msrp": 359 },
+        { "id": "china-21", "size": 21, "model": "AAX 21\" Chinese Crash", "variant": "Chinese Crash", "tone": "Very large china. Extreme presence. Double-function as crash and china.", "msrp": 429 }
+      ]
+    },
+
+    {
+      "id": "xs20",
+      "name": "Xs20",
+      "tier": "intermediate",
+      "target": "Intermediate / working drummer — B20 tone at an accessible price",
+      "madeIn": "Meductic, New Brunswick, Canada",
+      "alloy": "B20 Bronze",
+      "manufacturing": "machine-hammered",
+      "finish": "Traditional",
+      "toneProfile": "Cast B20 cymbals at a price accessible to intermediate players. The Xs20 gives real B20 warmth and complexity at a significantly lower price point than AA or AAX by simplifying the manufacturing process. A genuine step up in tonal quality from B8 sheet bronze alternatives.",
+      "notes": "The Xs20 (pronounced 'extra 20') is Sabian's entry into affordable B20. It's a good introduction to cast bronze for players who have been using B8 cymbals and want a more musical sound without the full AA price commitment.",
+      "hiHats": [
+        { "id": "hh-14", "size": 14, "model": "Xs20 14\" Hi-Hats", "variant": "Standard", "tone": "Warm B20 chick at an affordable price. More musical than B8 hi-hats.", "msrp": 249, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "Xs20 20\" Medium Ride", "variant": "Medium", "tone": "Warm, musical B20 ride. Good stick definition. Much better tone than B8 at similar price.", "msrp": 249 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "Xs20 14\" Medium Crash", "variant": "Medium", "tone": "Warm, musical B20 crash. Fast, versatile.", "msrp": 119 },
+        { "id": "crash-16", "size": 16, "model": "Xs20 16\" Medium Crash", "variant": "Medium", "tone": "Full, warm crash. B20 warmth at a great price.", "msrp": 139, "flagship": true },
+        { "id": "crash-18", "size": 18, "model": "Xs20 18\" Medium Crash", "variant": "Medium", "tone": "Full-body B20 crash. Powerful and warm.", "msrp": 159 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "Xs20 10\" Splash", "tone": "Warm, quick B20 splash.", "msrp": 69 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "Xs20 18\" China", "tone": "Warm, B20 trash sound at an accessible price.", "msrp": 169 }
+      ]
+    },
+
+    {
+      "id": "b8x",
+      "name": "B8X",
+      "tier": "entry",
+      "target": "Beginner / student / practice",
+      "madeIn": "Turkey",
+      "alloy": "B8 Bronze",
+      "manufacturing": "sheet",
+      "finish": "Traditional",
+      "toneProfile": "Reliable, affordable B8 sheet bronze cymbals. Consistent sound, built to withstand student playing. Bright, cutting tone typical of B8. A practical starting point for beginners who need a complete, functioning cymbal set.",
+      "notes": "B8X replaced the older B8 line. Common in drum kits as a bundle inclusion and in school/educational settings.",
+      "hiHats": [
+        { "id": "hh-13", "size": 13, "model": "B8X 13\" Hi-Hats", "variant": "Standard", "tone": "Bright, reliable B8 chick. Consistent and durable.", "msrp": 149 },
+        { "id": "hh-14", "size": 14, "model": "B8X 14\" Hi-Hats", "variant": "Standard", "tone": "Bright, cutting B8 hi-hat. Standard student hi-hat size.", "msrp": 169, "flagship": true }
+      ],
+      "rides": [
+        { "id": "ride-20", "size": 20, "model": "B8X 20\" Ride", "variant": "Standard", "tone": "Bright, consistent B8 ride. Defined stick, controlled wash.", "msrp": 149 }
+      ],
+      "crashes": [
+        { "id": "crash-14", "size": 14, "model": "B8X 14\" Crash", "variant": "Standard", "tone": "Fast, bright, reliable crash. Good for beginners.", "msrp": 79 },
+        { "id": "crash-16", "size": 16, "model": "B8X 16\" Crash", "variant": "Standard", "tone": "Full bright crash. The most common beginner crash size.", "msrp": 89, "flagship": true },
+        { "id": "crash-18", "size": 18, "model": "B8X 18\" Crash", "variant": "Standard", "tone": "Larger, louder crash. For higher-volume settings.", "msrp": 109 }
+      ],
+      "splashes": [
+        { "id": "splash-10", "size": 10, "model": "B8X 10\" Splash", "tone": "Quick, bright B8 splash.", "msrp": 49 }
+      ],
+      "chinas": [
+        { "id": "china-18", "size": 18, "model": "B8X 18\" China", "tone": "Bright, reliable B8 trash sound.", "msrp": 99 }
+      ]
+    }
+
+  ],
+
+  "finishTypes": {
+    "traditional": {
+      "name": "Traditional",
+      "description": "The natural cast bronze surface with lathing. Warm, slightly rough visual character. Traditional-finish cymbals are slightly darker-sounding than Brilliant, as the surface texture scatters some high-frequency content.",
+      "roughness": 0.5,
+      "metalness": 0.72
+    },
+    "brilliant": {
+      "name": "Brilliant",
+      "description": "High-polish mirror finish. The smooth surface maximises projection and reflectivity. Produces a brighter, more cutting sound with slightly less harmonic complexity than Traditional. Used on AAX and HHX Evolution lines.",
+      "roughness": 0.05,
+      "metalness": 0.95
+    },
+    "naturalBell": {
+      "name": "Raw Bell",
+      "description": "The bell is left unlathed — rough cast surface exposed. Raw Bell cymbals (HH Raw Bell Dry) have more complex, dirtier bell tones with extra overtones from the unlathed surface. The body is lathed normally while the bell retains its rough cast character.",
+      "roughness": 0.75,
+      "metalness": 0.65
+    }
+  },
+
+  "keyTechnologies": {
+    "handHammering": {
+      "name": "Hand Hammering",
+      "description": "Sabian's defining process. Applied to all HH, HHX, and Artisan cymbals. Each cymbal receives thousands of individually placed hammer blows by a craftsperson. The irregular, non-repeating patterns create complex, unique overtone series. No two hand-hammered cymbals sound exactly the same."
+    },
+    "rawBell": {
+      "name": "Raw Bell",
+      "description": "An innovation applied to select HH and HHX models. The bell area is left completely unlathed — the rough cast bronze surface exposed. This creates a richer, more complex bell tone with darker overtones and a slightly dry, vintage character compared to a fully lathed bell."
+    },
+    "duoConstruction": {
+      "name": "Duo Ride Construction",
+      "description": "Used on the HH 22\" Duo Ride. The cymbal is made in two sections — the top surface is lathed and brilliant, while the bottom remains traditionally finished and partly unlathed. The combination produces a ride with clearly defined stick response on top and complex, dark undertones from below."
+    },
+    "xplosionLathing": {
+      "name": "X-Plosion Extra-Wide Lathing",
+      "description": "Applied to AAX X-Plosion and HHX Complex models. Standard lathing cuts narrow grooves close together. X-Plosion lathing uses wider, deeper grooves spaced further apart. This increases the surface area in contact with the air during vibration, producing more volume, more overtones, and a more explosive attack and decay."
+    }
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "_meta": {
+    "brand": "Mapex",
+    "founded": 1989,
+    "hq": "Ningbo, China / Taipei, Taiwan (headquarters)",
+    "parent": "KHS Musical Instruments Co., Ltd.",
+    "website": "https://www.mapexdrums.com",
+    "lastUpdated": "2025-01",
+    "currency": "USD",
+    "note": "Founded in 1989. Known for engineering innovation at competitive prices. The SONIClear bearing edge and Tri-Tone shell construction are Mapex's defining technical contributions to drum design."
+  },
+
+  "shellTechnology": {
+    "SONIClear": {
+      "name": "SONIClear Bearing Edge",
+      "description": "Mapex's proprietary bearing edge profile. Unlike a standard 45° cut, the SONIClear edge uses a shallower outer angle that creates a more consistent bearing surface across the entire head — eliminating the dead spots and tuning inconsistencies that can occur with conventional edges. The result is a drum that is easier to tune, holds its tuning longer, and responds more evenly across the entire head surface.",
+      "usedOn": "Armory, Saturn V series"
+    },
+    "TriTone": {
+      "name": "Tri-Tone Shell (Saturn V MH)",
+      "description": "Mapex's hybrid shell construction used in the Saturn V MH series. Maple and walnut plies are combined in a single shell — maple providing brightness, projection, and articulation; walnut contributing warmth, depth, and a richer low-mid character. The blend of the two species produces a unique tonal identity that neither wood achieves alone.",
+      "usedOn": "Saturn V MH series"
+    },
+    "StudioeaseVsWorkhorse": {
+      "name": "Studioease vs Workhorse Bass Drum Depths",
+      "description": "Mapex offers their Saturn V in two bass drum depth configurations. Studioease uses a shallower bass drum depth (typically 14\") designed to sit lower on stage, improve microphone placement angles, and reduce the physical size of the kit. Workhorse uses the full traditional depth (18\") for maximum volume and projection. Both use the same shell construction.",
+      "depths": {
+        "Studioease": "14\" depth — lower profile, studio-friendly positioning, slightly warmer tone",
+        "Workhorse":  "18\" depth — full projection, traditional volume, suited to large stages"
+      },
+      "usedOn": "Saturn V series"
+    }
+  },
+
+  "shellSeries": [
+
+    {
+      "id": "tornado",
+      "name": "Tornado",
+      "tier": "entry",
+      "target": "Beginner / student",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.5mm triple-flanged steel",
+        "lugs":     "Standard steel",
+        "tomMount": "Single tom arm clamp (bass-drum-mounted)",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "black",          "name": "Black",          "hex": "#181818", "type": "wrap"    },
+        { "id": "white",          "name": "White",          "hex": "#F2F0EB", "type": "wrap"    },
+        { "id": "red",            "name": "Red",            "hex": "#B01810", "type": "wrap"    },
+        { "id": "blue",           "name": "Blue",           "hex": "#1A3060", "type": "wrap"    }
+      ],
+      "shellPacks": [
+        {
+          "sku": "TND5294FT",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 499
+        }
+      ],
+      "notes": "Mapex's most affordable starting point. Reliable construction and consistent hardware finish for the price."
+    },
+
+    {
+      "id": "mars",
+      "name": "Mars",
+      "tier": "entry",
+      "target": "Beginner → advancing drummer",
+      "madeIn": "China",
+      "shellConstruction": {
+        "material": "Poplar",
+        "plies": 9,
+        "bearingEdge": "45°",
+        "interior": "natural"
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel",
+        "lugs":     "Single-bolt die-cast",
+        "tomMount": "Rapid-Lock tom arm clamp — tool-free angle adjustment",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "matte_black",       "name": "Matte Black",        "hex": "#1E1E1E", "type": "lacquer"  },
+        { "id": "transparent_black", "name": "Transparent Black",  "hex": "#242424", "type": "lacquer"  },
+        { "id": "arctic_white",      "name": "Arctic White",       "hex": "#F0EDEA", "type": "lacquer"  },
+        { "id": "cherry_red",        "name": "Cherry Red",         "hex": "#901010", "type": "lacquer"  },
+        { "id": "blue_burst",        "name": "Blue Burst",         "hex": "#1A3060", "type": "burst"    }
+      ],
+      "shellPacks": [
+        {
+          "sku": "MR5295FTC",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 699
+        },
+        {
+          "sku": "MR5295FTC-HW",
+          "config": "5pc + hardware",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 16 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "includes": ["HP500 hi-hat stand", "P500 single pedal", "S500 snare stand", "B500 boom stand x2"],
+          "msrp": 999
+        }
+      ],
+      "toneProfile": "Solid, punchy poplar. Reliable tuning and good projection for the price.",
+      "notes": "Mapex Mars series is a step up from the Tornado with improved hardware and a more refined finish. Available with a complete hardware bundle for great value."
+    },
+
+    {
+      "id": "armory",
+      "name": "Armory",
+      "tier": "intermediate",
+      "target": "Advancing / semi-professional drummer",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "Maple",
+        "plies": 7,
+        "thickness_mm": 5.5,
+        "bearingEdge": "SONIClear — proprietary edge profile for even head contact and easier tuning",
+        "interior": "natural lacquer",
+        "description": "Seven-ply maple shells with the SONIClear bearing edge. The SONIClear profile creates a wider, more consistent bearing surface than a standard 45° edge — the head seats more evenly across its full diameter, improving tuning stability and tonal consistency."
+      },
+      "hardware": {
+        "hoops":    "1.6mm triple-flanged steel (toms/snare), wood BD hoops",
+        "lugs":     "Low-mass die-cast single-bolt lug",
+        "tomMount": "Rapid-Lock ISS tom mount — instant angle adjustment, single-point isolation",
+        "bdClaws":  "Die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "transparent_sky_blue_burst",   "name": "Transparent Sky Blue Burst",   "hex": "#1A4880", "type": "burst"         },
+        { "id": "blue_raspberry_burst",          "name": "Blue Raspberry Burst",          "hex": "#1A3068", "type": "burst"         },
+        { "id": "transparent_black",             "name": "Transparent Black",             "hex": "#242424", "type": "lacquer"       },
+        { "id": "matte_black",                   "name": "Matte Black",                  "hex": "#1E1E1E", "type": "lacquer"       },
+        { "id": "champagne_sparkle_burst",       "name": "Champagne Sparkle Burst",      "hex": "#C0A830", "type": "sparkle"       },
+        { "id": "sunflower_burst",               "name": "Sunflower Burst",               "hex": "#C08010", "type": "burst"         },
+        { "id": "arctic_white",                  "name": "Arctic White",                 "hex": "#F0EDEA", "type": "lacquer"       }
+      ],
+      "shellPacks": [
+        {
+          "sku": "AR529SFUS",
+          "config": "5pc",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     [{ "d": 14, "h": 5.5 }]
+          },
+          "msrp": 1099
+        },
+        {
+          "sku": "AR429SFUS",
+          "config": "4pc (without snare)",
+          "sizes": {
+            "bassDrum":  [{ "d": 22, "h": 18 }],
+            "toms":      [{ "d": 10, "h": 8 }, { "d": 12, "h": 9 }],
+            "floorToms": [{ "d": 16, "h": 16 }],
+            "snare":     []
+          },
+          "msrp": 899
+        }
+      ],
+      "toneProfile": "Warm, balanced maple. SONIClear edges give a noticeably more even response across the head — tuning is faster, more stable, and more consistent from drum to drum.",
+      "notes": "The Armory is Mapex's most popular series. The SONIClear bearing edge is immediately audible in its tuning stability and dynamic consistency. A true professional-quality kit at an intermediate price."
+    },
+
+    {
+      "id": "saturn_v_mh",
+      "name": "Saturn V MH (Maple/Walnut Hybrid)",
+      "tier": "professional",
+      "target": "Working professional — studio and live",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "Maple / Walnut hybrid (Tri-Tone)",
+        "description": "Maple and walnut plies combined in a single shell. Maple outer plies contribute brightness, attack, and projection. Walnut inner plies add warmth, depth, and a more complex low-mid character. The resulting Tri-Tone shell has a unique signature that sits between the clarity of pure maple and the richness of darker woods.",
+        "bearingEdge": "SONIClear — hand-finished",
+        "interior": "natural lacquer"
+      },
+      "hardware": {
+        "hoops":    "2.3mm die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "SONIClear low-mass die-cast lug",
+        "tomMount": "Rapid-Lock ISS (Iso-Suspension System) — single-point rubber isolation",
+        "bdClaws":  "Heavy-duty die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "natural_satin_walnut",   "name": "Natural Satin Walnut",    "hex": "#6A3C18", "type": "satin_lacquer" },
+        { "id": "dark_walnut",            "name": "Dark Walnut Burst",       "hex": "#3A1808", "type": "burst"         },
+        { "id": "piano_black",            "name": "Piano Black",             "hex": "#181818", "type": "lacquer"       },
+        { "id": "transparent_black",      "name": "Transparent Black Burst", "hex": "#242420", "type": "burst"         },
+        { "id": "autumn_red_burst",       "name": "Autumn Red Burst",        "hex": "#6A1008", "type": "burst"         }
+      ],
+      "configurations": {
+        "Studioease": {
+          "description": "Shallow 14\" bass drum depth. Lower stage profile, easier mic placement. Slightly more focused, contained tone.",
+          "shellPacks": [
+            { "sku": "MV52KSMH-M418", "config": "5pc Studioease", "sizes": { "bassDrum": [{"d": 22, "h": 14}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp": 2199 }
+          ]
+        },
+        "Workhorse": {
+          "description": "Full 18\" bass drum depth. Maximum projection and traditional stage volume.",
+          "shellPacks": [
+            { "sku": "MV52KSMH-M", "config": "5pc Workhorse", "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp": 2299 }
+          ]
+        }
+      },
+      "toneProfile": "Warm and bright simultaneously. The maple/walnut Tri-Tone shell produces a sound that is more complex and layered than pure maple — richer in the low-mids without losing clarity and articulation. Versatile across all genres.",
+      "notes": "The Saturn V MH is Mapex's flagship production kit. Studioease and Workhorse configurations give players genuine flexibility in how the kit sits on stage and how it projects. Natural walnut grain under satin finish is visually outstanding."
+    },
+
+    {
+      "id": "saturn_v_ma",
+      "name": "Saturn V MA (All Maple)",
+      "tier": "professional",
+      "target": "Professional — pure maple tone, precision construction",
+      "madeIn": "Taiwan",
+      "shellConstruction": {
+        "material": "100% Maple",
+        "plies": 6,
+        "thickness_mm": 5.4,
+        "bearingEdge": "SONIClear — hand-finished",
+        "interior": "natural lacquer",
+        "description": "Pure maple shells with SONIClear bearing edges. The Saturn V MA delivers classic maple tone — warm, bright, and versatile — with the engineering precision of Mapex's professional construction. The SONIClear edge ensures consistent response across the entire head."
+      },
+      "hardware": {
+        "hoops":    "2.3mm die-cast steel hoops (toms/snare), wood BD hoops",
+        "lugs":     "SONIClear low-mass die-cast lug",
+        "tomMount": "Rapid-Lock ISS — single-point rubber isolation",
+        "bdClaws":  "Heavy-duty die-cast claw hooks",
+        "color":    "chrome"
+      },
+      "finishes": [
+        { "id": "gloss_natural",          "name": "Gloss Natural",           "hex": "#C49060", "type": "natural"       },
+        { "id": "satin_natural",          "name": "Satin Natural",           "hex": "#C49060", "type": "satin_lacquer" },
+        { "id": "piano_black",            "name": "Piano Black",             "hex": "#181818", "type": "lacquer"       },
+        { "id": "transparent_sky_blue",   "name": "Transparent Sky Blue",    "hex": "#1A4880", "type": "burst"         },
+        { "id": "autumn_red_burst",       "name": "Autumn Red Burst",        "hex": "#6A1008", "type": "burst"         }
+      ],
+      "configurations": {
+        "Studioease": {
+          "shellPacks": [
+            { "sku": "MV52KSMA-M418", "config": "5pc Studioease", "sizes": { "bassDrum": [{"d": 22, "h": 14}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp": 1999 }
+          ]
+        },
+        "Workhorse": {
+          "shellPacks": [
+            { "sku": "MV52KSMA-M", "config": "5pc Workhorse", "sizes": { "bassDrum": [{"d": 22, "h": 18}], "toms": [{"d": 10, "h": 7}, {"d": 12, "h": 8}], "floorToms": [{"d": 16, "h": 16}], "snare": [] }, "msrp": 2099 }
+          ]
+        }
+      },
+      "toneProfile": "Pure, balanced maple with SONIClear precision. Warmer and more even-responding than conventional 45° maple kits. The SONIClear edge's tuning stability makes this a studio musician's preferred choice.",
+      "notes": "The Saturn V MA is the all-maple alternative to the MH. Players who want a conventional maple voice with Mapex's engineering precision over a hybrid tone will favour the MA."
+    }
+
+  ],
+
+  "snareDrums": [
+
+    {
+      "series": "Black Panther — Steel",
+      "description": "Mapex's Black Panther premium snare drum line. Each Black Panther snare uses a thin, highly resonant shell optimised for maximum character from its material. Steel delivers bright, explosive, cutting crack.",
+      "shellMaterial": "Steel",
+      "thickness_mm": 1.0,
+      "strainer": "BP-1000 throw-off (fine-tune snare tension)",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45° with SONIClear profile",
+      "models": [
+        { "id": "bp_jungle_1455",   "name": "Black Panther Jungle 14×5.5",  "material": "Steel", "d": 14, "h": 5.5, "tone": "Bright, cutting, explosive rimshot. The Jungle is one of Mapex's most popular snares — fast attack, strong crack, clear decay. Ideal for rock and live performance.", "hex": "#A8A8B0", "msrp": 349 },
+        { "id": "bp_jungle_1465",   "name": "Black Panther Jungle 14×6.5",  "material": "Steel", "d": 14, "h": 6.5, "tone": "Deeper steel fundamental. More body and projection. Power-snare character.", "hex": "#A8A8B0", "msrp": 399 }
+      ]
+    },
+
+    {
+      "series": "Black Panther — Brass",
+      "description": "Black Panther in brass. Warmer and darker than steel — mid-range richness, a rounder crack, and more complex overtones.",
+      "shellMaterial": "Brass",
+      "thickness_mm": 1.2,
+      "strainer": "BP-1000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "45°",
+      "models": [
+        { "id": "bp_brasscat_1455", "name": "Black Panther Brass Cat 14×5.5", "material": "Brass", "d": 14, "h": 5.5, "tone": "Warm, dark, mid-focused crack. Brass warmth with projection. Musical and versatile across rock, pop, and R&B.", "hex": "#C0952A", "msrp": 399 },
+        { "id": "bp_brasscat_1465", "name": "Black Panther Brass Cat 14×6.5", "material": "Brass", "d": 14, "h": 6.5, "tone": "Deeper brass character. More body and sustained warmth. Studio and stage favourite.", "hex": "#C0952A", "msrp": 449 }
+      ]
+    },
+
+    {
+      "series": "Black Panther — Maple",
+      "description": "Black Panther in thin-shell maple. Warm, full, and highly responsive. SONIClear bearing edge applied to the snare context.",
+      "shellMaterial": "Maple",
+      "plies": 8,
+      "strainer": "BP-1000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "SONIClear",
+      "models": [
+        { "id": "bp_maple_1455_nat", "material": "Maple", "d": 14, "h": 5.5, "finish": "Natural", "hex": "#C49060", "tone": "Warm, open, full maple character. SONIClear edge gives even head response and easy tuning. Wide dynamic range.", "msrp": 349 },
+        { "id": "bp_maple_1465_blk", "material": "Maple", "d": 14, "h": 6.5, "finish": "Black",   "hex": "#181818", "tone": "Deeper maple fundamental. More sustain and power. Black lacquer.", "msrp": 399 }
+      ]
+    },
+
+    {
+      "series": "Black Panther — Walnut",
+      "description": "Black Panther in walnut. Dark, warm, and complex — the wood-snare equivalent of the Saturn V MH's tonal character.",
+      "shellMaterial": "Walnut",
+      "plies": 8,
+      "strainer": "BP-1000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "SONIClear",
+      "models": [
+        { "id": "bp_tomahawk_1455", "name": "Black Panther Tomahawk 14×5.5", "material": "Walnut", "d": 14, "h": 5.5, "finish": "Natural Walnut", "hex": "#5A3818", "tone": "Dark, warm, rich. Walnut produces a lower fundamental than maple with more complex low-mid overtones. Musical and distinctive.", "msrp": 429 },
+        { "id": "bp_tomahawk_1465", "name": "Black Panther Tomahawk 14×6.5", "material": "Walnut", "d": 14, "h": 6.5, "finish": "Natural Walnut", "hex": "#5A3818", "tone": "Deeper walnut character. More power and body. Commanding and dark.", "msrp": 479 }
+      ]
+    },
+
+    {
+      "series": "Black Panther — Cherry",
+      "description": "Black Panther in cherry wood. Cherry sits between maple and mahogany tonally — warm and balanced, with a musical mid-range character and gentle top-end.",
+      "shellMaterial": "Cherry",
+      "plies": 8,
+      "strainer": "BP-1000 throw-off",
+      "hoops": "2.3mm die-cast",
+      "bearingEdge": "SONIClear",
+      "models": [
+        { "id": "bp_cherrybomb_1455", "name": "Black Panther Cherry Bomb 14×5.5", "material": "Cherry", "d": 14, "h": 5.5, "finish": "Natural Cherry", "hex": "#8C3020", "tone": "Warm, balanced, musical. Cherry sits between maple and mahogany — smooth, expressive, and versatile. Loved for jazz and studio work.", "msrp": 429 }
+      ]
+    },
+
+    {
+      "series": "Armory Snare",
+      "shellMaterial": "7-ply Maple",
+      "plies": 7,
+      "strainer": "Standard dual-position throw-off",
+      "hoops": "1.6mm triple-flanged",
+      "bearingEdge": "SONIClear",
+      "models": [
+        { "id": "ar_sd_1455_sky",  "material": "Armory Maple", "d": 14, "h": 5.5, "finish": "Transparent Sky Blue Burst", "hex": "#1A4880", "tone": "Warm, even maple. SONIClear edge gives consistent head contact and stable tuning across all dynamic levels.", "msrp": 299 },
+        { "id": "ar_sd_1455_mbl",  "material": "Armory Maple", "d": 14, "h": 5.5, "finish": "Matte Black",               "hex": "#1E1E1E", "tone": "Same Armory maple character in a flat black finish.", "msrp": 299 }
+      ]
+    }
+
+  ],
+
+  "hardware": {
+
+    "bassDrumPedals": [
+      {
+        "id": "p500tw",
+        "name": "P500TW",
+        "series": "500",
+        "tier": "entry",
+        "type": "single",
+        "drive": "Single chain",
+        "features": ["Basic spring tension", "Dual-surface beater", "Compact base"],
+        "msrp": 79
+      },
+      {
+        "id": "p800tw",
+        "name": "P800TW",
+        "series": "800",
+        "tier": "professional",
+        "type": "single",
+        "drive": "Double chain",
+        "features": [
+          "Double chain drive",
+          "Tri-Offset cam — three adjustable cam positions",
+          "Ball-bearing hinge",
+          "Adjustable footboard angle and spring tension",
+          "Dual-surface beater",
+          "Memory lock base"
+        ],
+        "msrp": 229
+      },
+      {
+        "id": "p800dtw",
+        "name": "P800DTW Double Pedal",
+        "series": "800",
+        "tier": "professional",
+        "type": "double",
+        "drive": "Double chain",
+        "features": [
+          "All P800TW features on both sides",
+          "Precision drive linkage",
+          "Independent spring tension per side",
+          "Carry bag included"
+        ],
+        "msrp": 399
+      },
+      {
+        "id": "p1000tw",
+        "name": "P1000TW",
+        "series": "1000",
+        "tier": "flagship",
+        "type": "single",
+        "drive": "Double chain (convertible to strap)",
+        "features": [
+          "Interchangeable drive: double chain or nylon strap included",
+          "Tri-Offset cam — infinite position adjustment",
+          "Full ball-bearing construction",
+          "Adjustable footboard angle, length, and spring tension",
+          "Interchangeable beater weights",
+          "Memory locks on all adjustment points",
+          "Semi-hard carry case"
+        ],
+        "msrp": 349
+      },
+      {
+        "id": "p1000dtw",
+        "name": "P1000DTW Double Pedal",
+        "series": "1000",
+        "tier": "flagship",
+        "type": "double",
+        "drive": "Double chain (convertible to strap)",
+        "features": [
+          "All P1000TW features on both sides",
+          "Precision direct linkage with Red U-joints",
+          "Semi-hard carry case included"
+        ],
+        "msrp": 549
+      }
+    ],
+
+    "hiHatStands": [
+      {
+        "id": "h500",
+        "name": "H500",
+        "series": "500",
+        "tier": "entry",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Single",
+        "features": ["Basic spring tension", "Adjustable height"],
+        "msrp": 79
+      },
+      {
+        "id": "h600",
+        "name": "H600",
+        "series": "600",
+        "tier": "intermediate",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": ["Adjustable spring tension", "Memory lock", "Rotating legs"],
+        "msrp": 119
+      },
+      {
+        "id": "h800",
+        "name": "H800",
+        "series": "800",
+        "tier": "professional",
+        "legs": 3,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "Heavy-duty double-braced",
+          "Memory locks throughout",
+          "Adjustable spring tension",
+          "Quick-release clutch"
+        ],
+        "msrp": 179
+      },
+      {
+        "id": "h800do",
+        "name": "H800DO (2-leg)",
+        "series": "800",
+        "tier": "professional",
+        "legs": 2,
+        "drive": "Chain",
+        "bracing": "Double",
+        "features": [
+          "2-leg open base for double-pedal clearance",
+          "All H800 features"
+        ],
+        "msrp": 199
+      }
+    ],
+
+    "snareStands": [
+      {
+        "id": "s500",
+        "name": "S500",
+        "series": "500",
+        "tier": "entry",
+        "bracing": "Double",
+        "tilter": "Standard basket tilt",
+        "features": ["3 basket arms", "Double-braced", "Basic height adjustment"],
+        "msrp": 59
+      },
+      {
+        "id": "s800",
+        "name": "S800",
+        "series": "800",
+        "tier": "professional",
+        "bracing": "Double",
+        "tilter": "Infinitely adjustable toothless tilter",
+        "features": [
+          "Toothless infinite tilter — smooth angle adjustment",
+          "Heavy-duty double-braced",
+          "Memory locks",
+          "3 rubber basket arms"
+        ],
+        "msrp": 109
+      }
+    ],
+
+    "cymbalStands": [
+      {
+        "id": "b500_boom",
+        "name": "B500 Boom",
+        "series": "500",
+        "tier": "entry",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Memory lock", "Standard tilter", "Adjustable boom arm"],
+        "msrp": 69
+      },
+      {
+        "id": "b800_boom",
+        "name": "B800 Boom",
+        "series": "800",
+        "tier": "professional",
+        "type": "boom",
+        "bracing": "Double",
+        "features": ["Heavy-duty", "Memory locks throughout", "Infinite tilter", "Counterweighted boom arm"],
+        "msrp": 129
+      },
+      {
+        "id": "b800_straight",
+        "name": "B800 Straight",
+        "series": "800",
+        "tier": "professional",
+        "type": "straight",
+        "bracing": "Double",
+        "features": ["Heavy-duty", "Memory lock", "Infinite tilter"],
+        "msrp": 109
+      }
+    ],
+
+    "hardwarePacks": [
+      {
+        "id": "500hw",
+        "name": "Mapex 500 Hardware Pack",
+        "series": "500",
+        "tier": "entry",
+        "includes": ["H500 hi-hat stand", "P500TW single pedal", "S500 snare stand", "B500 boom stand x2"],
+        "msrp": 279
+      },
+      {
+        "id": "800hw",
+        "name": "Mapex 800 Hardware Pack",
+        "series": "800",
+        "tier": "professional",
+        "includes": ["H800 hi-hat stand", "P800TW single pedal", "S800 snare stand", "B800 boom stand x2"],
+        "msrp": 599
+      }
+    ],
+
+    "thrones": [
+      { "id": "t470a",   "name": "T470A",    "series": "400",  "tier": "entry",        "top": "Round 13\"",           "base": "Tripod",              "msrp": 69  },
+      { "id": "t755a",   "name": "T755A",    "series": "700",  "tier": "intermediate", "top": "Round 14\"",           "base": "Double-braced",       "features": ["Velcro height lock"], "msrp": 119 },
+      { "id": "t950sa",  "name": "T950SA",   "series": "900",  "tier": "professional", "top": "Saddle seat",          "base": "Heavy double-braced", "features": ["Saddle ergonomic shape", "Extra foam density", "Wide height range"], "msrp": 199 }
+    ]
+
+  },
+
+  "keyTechnologies": {
+    "SONIClear": {
+      "name": "SONIClear Bearing Edge",
+      "description": "Mapex's proprietary bearing edge profile. The SONIClear uses a slightly wider contact angle than a standard 45° cut, creating a larger, more consistent surface for the drumhead to seat against. This eliminates the micro-gaps and dead spots that can occur with standard precision 45° edges. In practice, SONIClear drums are easier to tune evenly across all lugs, hold their tuning longer under playing stress, and respond more consistently across the full head diameter.",
+      "usedOn": "Armory, Saturn V series, Black Panther wood snares"
+    },
+    "TriTone": {
+      "name": "Tri-Tone Shell Construction",
+      "description": "Mapex's hybrid shell construction for the Saturn V MH. By combining maple and walnut plies in a single shell, the Tri-Tone produces a unique tonal signature. Maple contributes brightness, attack, and cut; walnut adds warmth, depth, and low-mid richness. The interaction between the species creates harmonic complexity that either wood alone cannot achieve.",
+      "usedOn": "Saturn V MH series"
+    },
+    "RapidLockISS": {
+      "name": "Rapid-Lock ISS (Iso-Suspension System)",
+      "description": "Mapex's professional tom mount for the Armory and Saturn V series. The ISS uses a rubber-isolated single-point bracket that suspends the tom shell with minimal contact. The 'Rapid-Lock' mechanism allows instant, tool-free angle adjustment with a single flip of a latch. The shell vibrates freely around the single rubber contact point.",
+      "usedOn": "Armory, Saturn V series"
+    },
+    "StudioeaseVsWorkhorse": {
+      "name": "Studioease / Workhorse Configurations",
+      "description": "Mapex's dual-configuration approach to the Saturn V bass drum. Studioease (14\" depth) sits lower on stage, makes microphone placement easier, and delivers a slightly more contained, focused tone. Workhorse (18\" depth) delivers maximum projection and the full body of the shell. Both use identical shell construction — only the depth changes.",
+      "usedOn": "Saturn V MH and Saturn V MA"
+    },
+    "BlackPanther": {
+      "name": "Black Panther Snare Line",
+      "description": "Mapex's premium individual snare drum series. Each Black Panther snare is built with a thin, resonant shell optimised for maximum character from its material. The range spans steel, brass, maple, walnut, and cherry — each with a distinct personality. The SONIClear bearing edge appears on all wood-shell Black Panther models.",
+      "usedOn": "All Black Panther snare drums"
+    }
+  },
+
+  "finishTypes": {
+    "natural":       { "description": "Clear-sealed natural wood grain. No colour coating.", "roughness": 0.88, "metalness": 0.00 },
+    "lacquer":       { "description": "High-gloss sprayed lacquer. Mirror-like surface.",    "roughness": 0.50, "metalness": 0.02 },
+    "satin_lacquer": { "description": "Satin lacquer. Lower sheen, warm and understated.",   "roughness": 0.72, "metalness": 0.01 },
+    "burst":         { "description": "Transparent colour fade over natural wood. Common on Mapex professional series.", "roughness": 0.55, "metalness": 0.01 },
+    "sparkle":       { "description": "Large-particle glitter/metallic flake wrap.",         "roughness": 0.50, "metalness": 0.12 },
+    "wrap":          { "description": "PVC wrap in solid or sparkle patterns.",              "roughness": 0.65, "metalness": 0.00 }
+  },
+
+  "hardwareFinishes": {
+    "chrome":       { "name": "Chrome",       "hex": "#C8C8C8", "roughness": 0.06, "metalness": 1.00 },
+    "black_chrome": { "name": "Black Chrome", "hex": "#262628", "roughness": 0.22, "metalness": 0.88 },
+    "gold":         { "name": "Gold",         "hex": "#C0982A", "roughness": 0.18, "metalness": 0.96 }
+  }
+}
