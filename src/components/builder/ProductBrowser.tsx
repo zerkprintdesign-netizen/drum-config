@@ -1,9 +1,9 @@
 "use client";
 
-import { useState, useMemo } from "react";
-import { PRODUCTS_WITH_RELATIONS, BRANDS, CATEGORIES } from "@/lib/mock-data";
+import { useState, useMemo, useEffect } from "react";
+import { getBrands, getCategories, getProducts } from "@/lib/data";
 import { useKit } from "@/hooks/useKit";
-import type { CategoryGroup, Product } from "@/types";
+import type { Brand, Category, CategoryGroup, Product } from "@/types";
 
 const TABS: { label: string; value: CategoryGroup }[] = [
   { label: "Drums", value: "drum" },
@@ -14,27 +14,42 @@ const TABS: { label: string; value: CategoryGroup }[] = [
 
 export function ProductBrowser() {
   const { addItem } = useKit();
+  const [products, setProducts] = useState<Product[]>([]);
+  const [brands, setBrands] = useState<Brand[]>([]);
+  const [allCategories, setAllCategories] = useState<Category[]>([]);
+  const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<CategoryGroup>("drum");
   const [search, setSearch] = useState("");
   const [selectedBrands, setSelectedBrands] = useState<Set<string>>(new Set());
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
 
+  useEffect(() => {
+    Promise.all([getProducts(), getBrands(), getCategories()]).then(
+      ([p, b, c]) => {
+        setProducts(p);
+        setBrands(b);
+        setAllCategories(c);
+        setLoading(false);
+      }
+    );
+  }, []);
+
   const categories = useMemo(
-    () => CATEGORIES.filter((c) => c.type === activeTab),
-    [activeTab]
+    () => allCategories.filter((c) => c.type === activeTab),
+    [allCategories, activeTab]
   );
 
   const brandsInTab = useMemo(() => {
     const ids = new Set(
-      PRODUCTS_WITH_RELATIONS.filter((p) => p.category?.type === activeTab).map(
+      products.filter((p) => p.category?.type === activeTab).map(
         (p) => p.brand_id
       )
     );
-    return BRANDS.filter((b) => ids.has(b.id));
-  }, [activeTab]);
+    return brands.filter((b) => ids.has(b.id));
+  }, [products, brands, activeTab]);
 
   const filtered = useMemo(() => {
-    return PRODUCTS_WITH_RELATIONS.filter((p) => {
+    return products.filter((p) => {
       if (p.category?.type !== activeTab) return false;
       if (selectedCategory && p.category_id !== selectedCategory) return false;
       if (selectedBrands.size > 0 && !selectedBrands.has(p.brand_id)) return false;
@@ -144,7 +159,9 @@ export function ProductBrowser() {
 
       {/* Product list */}
       <div className="flex-1 overflow-y-auto p-2 space-y-1.5">
-        {filtered.length === 0 ? (
+        {loading ? (
+          <p className="text-text-muted text-xs text-center py-10">Loading products…</p>
+        ) : filtered.length === 0 ? (
           <p className="text-text-muted text-xs text-center py-10">No products found.</p>
         ) : (
           filtered.map((product) => (
