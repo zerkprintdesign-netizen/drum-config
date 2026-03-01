@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "@/styles/tokens.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -18,8 +19,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-GB" className="dark">
-      <body className="min-h-screen bg-surface-0 text-text-primary antialiased">
+    <html lang="en-GB" data-theme="dark">
+      <body className="min-h-screen antialiased">
         {children}
       </body>
     </html>

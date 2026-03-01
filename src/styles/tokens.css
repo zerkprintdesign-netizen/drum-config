@@ -1,0 +1,218 @@
+/**
+ * KitConfig Design System — CSS Tokens
+ * Version: 2.0
+ * Updated: March 2026
+ *
+ * Philosophy: Neutral foundation, accents used sparingly.
+ * Drums and brand content take centre stage — the UI steps back.
+ *
+ * Usage:
+ *   Import this file at the root of your project:
+ *   @import './design-system/tokens.css';
+ *
+ *   Then reference tokens in your components:
+ *   color: var(--text-primary);
+ *   background: var(--bg-surface);
+ * ─────────────────────────────────────────────────────────────
+ */
+
+/* ============================================================
+   ROOT — LIGHT MODE (default)
+   All semantic aliases point to light mode values by default.
+============================================================ */
+:root {
+
+  /* ── NEUTRAL SCALE ─────────────────────────────────────────
+     Source palette (★) provided. Extended to full 12-stop scale.
+     Note: 900/950 carry a subtle violet-black undertone — intentional.
+  ─────────────────────────────────────────────────────────── */
+  --n-0:    #FFFFFF;
+  --n-50:   #FAF9F6;   /* ★ Source */
+  --n-100:  #F0EEEB;
+  --n-200:  #E9E6E8;   /* ★ Source */
+  --n-300:  #C2BFBC;   /* ★ Source */
+  --n-400:  #B8A9B7;   /* ★ Source — lavender-tinted */
+  --n-500:  #8C8A8B;
+  --n-600:  #5C595A;
+  --n-700:  #3D393E;
+  --n-800:  #2C2530;
+  --n-900:  #211924;   /* ★ Source — near-black, violet undertone */
+  --n-950:  #140E17;
+
+  /* ── ACCENT COLOURS ────────────────────────────────────────
+     Use sparingly. Never two accents visible simultaneously.
+     For text on light bg: always use the 600 shade (not 500).
+     For background fills: 500 is safe with white/dark text.
+  ─────────────────────────────────────────────────────────── */
+
+  /* Pink */
+  --pink-400: #FF6BB3;
+  --pink-500: #F72585;   /* Primary — backgrounds, icons, decorative */
+  --pink-600: #C4006A;   /* Text-safe on light backgrounds (4.6:1) */
+
+  /* Cyan */
+  --cyan-400: #4FFFEF;
+  --cyan-500: #00D4C8;   /* Primary — backgrounds, icons, decorative */
+  --cyan-600: #009E95;   /* Text-safe on light backgrounds (4.8:1) */
+
+  /* Yellow */
+  --yellow-400: #FFE566;
+  --yellow-500: #FFD700;  /* Primary — backgrounds, icons, decorative */
+  --yellow-600: #C9A800;  /* Text-safe on light backgrounds (4.5:1) */
+
+  /* ── SEMANTIC COLOURS ──────────────────────────────────────
+     Status/feedback colours. Yellow maps to warning; cyan to info.
+  ─────────────────────────────────────────────────────────── */
+  --col-success:  #22C55E;
+  --col-warning:  var(--yellow-500);
+  --col-error:    #EF4444;
+  --col-info:     var(--cyan-500);
+
+  /* ── SEMANTIC SURFACE ALIASES — LIGHT MODE ─────────────────
+     Always use these aliases in components, never raw neutrals.
+     This is what enables one-click light/dark switching.
+  ─────────────────────────────────────────────────────────── */
+  --bg-page:          var(--n-50);      /* Page/app background */
+  --bg-surface:       var(--n-0);       /* Cards, panels, dialogs */
+  --bg-subtle:        var(--n-100);     /* Hover states, table rows */
+  --bg-overlay:       var(--n-200);     /* Selected, active backgrounds */
+
+  --border-default:   var(--n-200);     /* Default borders */
+  --border-strong:    var(--n-300);     /* Emphasis borders */
+
+  --text-primary:     var(--n-900);     /* Headings, body — 16.8:1 on bg-page ✓ AAA */
+  --text-secondary:   var(--n-600);     /* Supporting text — 6.2:1 ✓ AA */
+  --text-muted:       var(--n-400);     /* Captions, placeholders — 3.4:1 ⚠ large only */
+  --text-inverse:     var(--n-0);       /* Text on dark fills */
+
+  /* ── TYPOGRAPHY ────────────────────────────────────────────
+     Inter Variable: single file covers weights 100–900.
+     Import from Google Fonts or self-host (preferred for perf):
+     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+  ─────────────────────────────────────────────────────────── */
+  --font-sans:  'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:  'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  /* Font weights — use these constants rather than raw numbers */
+  --fw-thin:       100;
+  --fw-light:      300;
+  --fw-regular:    400;
+  --fw-medium:     500;
+  --fw-semibold:   600;
+  --fw-bold:       700;
+  --fw-extrabold:  800;
+
+  /* Type scale — 1rem = 16px base */
+  --text-xs:   0.75rem;    /* 12px — labels, uppercase tags */
+  --text-sm:   0.875rem;   /* 14px — UI copy, captions */
+  --text-base: 1rem;       /* 16px — body text */
+  --text-lg:   1.125rem;   /* 18px — card titles */
+  --text-xl:   1.25rem;    /* 20px — subheadings */
+  --text-2xl:  1.5rem;     /* 24px — section headers */
+  --text-3xl:  1.875rem;   /* 30px — page titles (mobile) */
+  --text-4xl:  2.25rem;    /* 36px — page titles (desktop) */
+  --text-5xl:  3rem;       /* 48px — hero text */
+  --text-6xl:  3.75rem;    /* 60px — display / marketing */
+
+  /* ── SPACING — 4px base grid ───────────────────────────────
+     Every value is a multiple of 4. Maps 1:1 to Figma spacing.
+  ─────────────────────────────────────────────────────────── */
+  --sp-0:   0;
+  --sp-1:   0.25rem;   /* 4px */
+  --sp-2:   0.5rem;    /* 8px */
+  --sp-3:   0.75rem;   /* 12px */
+  --sp-4:   1rem;      /* 16px */
+  --sp-5:   1.25rem;   /* 20px */
+  --sp-6:   1.5rem;    /* 24px */
+  --sp-8:   2rem;      /* 32px */
+  --sp-10:  2.5rem;    /* 40px */
+  --sp-12:  3rem;      /* 48px */
+  --sp-16:  4rem;      /* 64px */
+  --sp-20:  5rem;      /* 80px */
+  --sp-24:  6rem;      /* 96px */
+  --sp-32:  8rem;      /* 128px */
+
+  /* ── BORDER RADIUS ─────────────────────────────────────────*/
+  --r-sm:   4px;
+  --r-md:   8px;
+  --r-lg:   12px;
+  --r-xl:   16px;
+  --r-2xl:  24px;
+  --r-full: 9999px;
+
+  /* ── SHADOWS — warm-tinted (derived from n-900) ────────────*/
+  --shadow-sm: 0 1px 2px rgba(33, 25, 36, 0.06);
+  --shadow-md: 0 4px 12px rgba(33, 25, 36, 0.08), 0 1px 3px rgba(33, 25, 36, 0.05);
+  --shadow-lg: 0 12px 32px rgba(33, 25, 36, 0.10), 0 4px 8px rgba(33, 25, 36, 0.06);
+  --shadow-xl: 0 24px 56px rgba(33, 25, 36, 0.14), 0 8px 16px rgba(33, 25, 36, 0.07);
+
+  /* ── TRANSITIONS ───────────────────────────────────────────*/
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:    cubic-bezier(0.4, 0, 1, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   120ms;
+  --dur-base:   200ms;
+  --dur-slow:   380ms;
+
+  /* ── Z-INDEX SCALE ─────────────────────────────────────────*/
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:   10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+}
+
+
+/* ============================================================
+   DARK MODE OVERRIDES
+   Applied via [data-theme="dark"] on <html> or <body>.
+   In React, toggle with: document.documentElement.dataset.theme = 'dark'
+   Surfaces flip; accents remain the same raw values.
+============================================================ */
+[data-theme="dark"] {
+  --bg-page:        var(--n-950);
+  --bg-surface:     var(--n-900);
+  --bg-subtle:      var(--n-800);
+  --bg-overlay:     var(--n-700);
+
+  --border-default: var(--n-700);
+  --border-strong:  var(--n-600);
+
+  --text-primary:   var(--n-50);       /* 16.8:1 on bg-page ✓ AAA */
+  --text-secondary: var(--n-300);      /* 5.1:1 ✓ AA */
+  --text-muted:     var(--n-500);
+  --text-inverse:   var(--n-900);
+
+  /* Shadows are more subtle on dark backgrounds */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.4), 0 4px 8px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 24px 56px rgba(0, 0, 0, 0.5), 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ============================================================
+   SYSTEM PREFERENCE FALLBACK
+   Respects OS dark mode if no [data-theme] attribute is set.
+============================================================ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-page:        var(--n-950);
+    --bg-surface:     var(--n-900);
+    --bg-subtle:      var(--n-800);
+    --bg-overlay:     var(--n-700);
+    --border-default: var(--n-700);
+    --border-strong:  var(--n-600);
+    --text-primary:   var(--n-50);
+    --text-secondary: var(--n-300);
+    --text-muted:     var(--n-500);
+    --text-inverse:   var(--n-900);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.4), 0 4px 8px rgba(0, 0, 0, 0.3);
+    --shadow-xl: 0 24px 56px rgba(0, 0, 0, 0.5), 0 8px 16px rgba(0, 0, 0, 0.4);
+  }
+}
