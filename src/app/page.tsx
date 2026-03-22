@@ -9,13 +9,13 @@ const BRANDS = [
 const STEPS = [
   {
     n: "01",
-    title: "Browse real products",
-    body: "931 pieces across 15 brands — shells, cymbals, hardware, and latin. Sizes, finishes, and specs all included.",
+    title: "Configure in 3D",
+    body: "Pick a brand, series, finish, and hardware colour. See your kit rendered live in photorealistic 3D — just like the manufacturer's own configurator.",
   },
   {
     n: "02",
     title: "Build your stage plot",
-    body: "Drag each piece onto a 2D overhead canvas. Auto-layout positions everything in seconds.",
+    body: "Send your configured kit to the 2D overhead canvas. Drag pieces into position and add cymbals, hardware, and latin percussion.",
   },
   {
     n: "03",
@@ -33,6 +33,10 @@ export default function HomePage() {
           KitPlanner
         </span>
         <div className="flex items-center gap-4 text-sm text-text-secondary">
+          <Link href="/configure" className="hover:text-text-primary transition-colors">
+            Configurator
+          </Link>
+          <span className="opacity-30">|</span>
           <Link href="/builder" className="hover:text-text-primary transition-colors">
             Builder
           </Link>
@@ -60,18 +64,24 @@ export default function HomePage() {
             your setup on a visual stage plot and export a professional backline
             sheet — free, no account required.
           </p>
-          <div className="flex items-center gap-4 flex-wrap">
+          <div className="flex items-center gap-3 flex-wrap">
             <Link
-              href="/builder"
+              href="/configure/yamaha"
               className="inline-flex items-center gap-2 bg-gold text-text-inverse px-7 py-3 text-sm font-semibold tracking-wide uppercase hover:bg-gold-light transition-colors"
             >
-              Open Builder
+              Configure in 3D
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                 <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </Link>
+            <Link
+              href="/builder"
+              className="inline-flex items-center gap-2 border border-[#333] text-text-secondary px-5 py-3 text-sm tracking-wide uppercase hover:border-gold hover:text-gold transition-colors"
+            >
+              Stage Builder
+            </Link>
             <span className="text-text-muted text-xs">
-              931 products · 15 brands
+              490+ products · 8 brands
             </span>
           </div>
         </div>

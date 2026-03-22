@@ -58,6 +58,15 @@ export function BuilderHeader({ title, onTitleChange, itemCount }: Props) {
 
       <span className="text-[#2a2a2a]">|</span>
 
+      <Link
+        href="/configure"
+        className="text-[10px] text-text-muted uppercase tracking-widest hover:text-gold transition-colors"
+      >
+        3D Configurator
+      </Link>
+
+      <span className="text-[#2a2a2a]">|</span>
+
       {/* Editable title */}
       {editing ? (
         <input
